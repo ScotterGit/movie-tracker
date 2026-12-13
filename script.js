@@ -1,3 +1,6 @@
+const TMDB_IMG = "https://image.tmdb.org/t/p";
+const MAX_THEMES_SHOWN = 6;
+
 let movies = [];
 let currentPage = 1;
 let rowsPerPage = 100;
@@ -13,6 +16,17 @@ function debounce(func, delay) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Click a poster thumbnail to see a larger version
+  document.addEventListener("click", e => {
+    const link = e.target.closest(".poster-link");
+    if (!link) return;
+    e.preventDefault();
+    openLightbox(link.href, link.dataset.title);
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") closeLightbox();
+  });
+
   fetch("movies.json")
     .then(res => res.json())
     .then(data => {
@@ -123,7 +137,6 @@ function populateSelect(id, values, sortType = "numeric") {
 let filteredMovies = [];
 
 function applyFilters() {
-  const reviewerSetting = document.getElementById("reviewer-filter").value;
   const genre = document.getElementById("genre-select").value;
   const year = document.getElementById("year-select").value;
   const director = document.getElementById("director-filter").value.toLowerCase();
@@ -131,12 +144,12 @@ function applyFilters() {
   const bearRating = document.getElementById("bear-rating-select").value;
   const hubbyRating = document.getElementById("hubby-rating-select").value;
   const actorQuery = document.getElementById("actor-filter").value.toLowerCase();
+  const producerQuery = document.getElementById("producer-filter").value.toLowerCase();
   const productionQuery = document.getElementById("production-filter").value.toLowerCase();
   const themeQuery = document.getElementById("theme-filter").value.toLowerCase();
   const startDate = document.getElementById("start-date").value;
   const endDate = document.getElementById("end-date").value;
   const searchQuery = document.getElementById("search-bar").value.toLowerCase();
-  const reviewSetting = document.getElementById("review-filter").value;
 
   filteredMovies = movies.filter(movie => {
     const matchesSearch =
@@ -144,24 +157,14 @@ function applyFilters() {
         movie.title?.toLowerCase().includes(searchQuery) ||
         movie.directors?.some(d => d.toLowerCase().includes(searchQuery)) ||
         movie.writers?.some(w => w.toLowerCase().includes(searchQuery)) ||
+        movie.producers?.some(p => p.toLowerCase().includes(searchQuery)) ||
         movie.actors?.some(a => a.toLowerCase().includes(searchQuery)) ||
         movie.productionCompanies?.some(p => p.toLowerCase().includes(searchQuery)) ||
         movie.themesKeywords?.some(t => t.toLowerCase().includes(searchQuery));
 
 
-    const matchesReview =
-      reviewSetting === "reviewed" ? movie.hasReview === true : true;
-    
-    const matchesReviewer =
-      reviewerSetting === ""
-        ? true
-        : movie.hasReview &&
-          movie.reviews.some(r => r.reviewedBy === reviewerSetting);
-    
     return (
       matchesSearch &&
-      matchesReview &&
-      matchesReviewer &&
       (!genre || movie.genre.includes(genre)) &&
       (!year || movie.year == year) &&
       (!bearRating || movie.bearHandsRating == bearRating) &&
@@ -169,6 +172,7 @@ function applyFilters() {
       (!director || movie.directors.some(d => d.toLowerCase().includes(director))) &&
       (!writer || movie.writers.some(w => w.toLowerCase().includes(writer))) &&
       (!actorQuery || movie.actors.some(a => a.toLowerCase().includes(actorQuery))) &&
+      (!producerQuery || movie.producers?.some(p => p.toLowerCase().includes(producerQuery))) &&
       (!productionQuery || movie.productionCompanies?.some(p => p.toLowerCase().includes(productionQuery))) &&
       (!themeQuery || movie.themesKeywords.some(t => t.toLowerCase().includes(themeQuery))) &&
       (!startDate || new Date(movie.dateWatched) >= new Date(startDate)) &&
@@ -202,17 +206,9 @@ function applyFilters() {
 }
 
 function formatDate(dateStr) {
-  const date = new Date(dateStr);
-  const year = date.getFullYear();
-  const month = date.toLocaleString("en-US", { month: "short" });
-  const day = date.getDate();
-
-  const suffix =
-    day >= 11 && day <= 13
-      ? "th"
-      : ["st", "nd", "rd"][((day % 10) - 1)] || "th";
-
-  return `${year} ${month} ${day}${suffix}`;
+  // "YYYY-MM-DD" -> "MM/DD/YYYY"
+  const [year, month, day] = dateStr.split("-");
+  return `${month.padStart(2, "0")}/${day.padStart(2, "0")}/${year}`;
 }
 
 function renderTable() {
@@ -225,30 +221,47 @@ function renderTable() {
   pageMovies.forEach(movie => {
     const row = document.createElement("tr");
     row.innerHTML = `
-      <td>
-        ${movie.hasReview
-          ? movie.reviews.map(r =>
-              `<a href="${r.reviewLink}" target="_blank">${r.reviewedBy}</a>`
-            ).join(" | ")
-          : `<span class="review-pending">—</span>`}
-      </td>
-      <td>${movie.title}</td>
+      <td class="poster-cell">${renderPoster(movie)}</td>
+      <td class="title-cell">${movie.title}</td>
       <td>${movie.year}</td>
       <td>${movie.genre.join(", ")}</td>
-      <td>${movie.bearHandsRating}</td>
-      <td>${movie.hubbyBearRating}</td>
+      <td class="rating">${movie.bearHandsRating}</td>
+      <td class="rating">${movie.hubbyBearRating}</td>
       <td>${renderExpandableCell(movie.actors)}</td>
       <td>${renderExpandableCell(movie.directors)}</td>
       <td>${renderExpandableCell(movie.writers)}</td>
+      <td>${renderExpandableCell(movie.producers)}</td>
       <td>${renderExpandableCell(movie.productionCompanies)}</td>
       <td>${formatDate(movie.dateWatched)}</td>
-      <td>${movie.themesKeywords.join(", ")}</td>
+      <td>${movie.themesKeywords.slice(0, MAX_THEMES_SHOWN).join(", ")}</td>
     `;
     tbody.appendChild(row);
   });
 
   const totalPages = Math.ceil(filteredMovies.length / rowsPerPage);
   document.getElementById("pageIndicator").textContent = `Page ${currentPage} of ${totalPages}`;
+}
+
+function renderPoster(movie) {
+  if (!movie.posterPath) return "";
+  const title = String(movie.title).replace(/"/g, "&quot;");
+  return `<a class="poster-link" href="${TMDB_IMG}/w500${movie.posterPath}" data-title="${title}" target="_blank" rel="noopener">` +
+    `<img class="poster" src="${TMDB_IMG}/w92${movie.posterPath}" alt="${title} poster" loading="lazy"></a>`;
+}
+
+function openLightbox(src, title) {
+  closeLightbox();
+  const box = document.createElement("div");
+  box.id = "lightbox";
+  box.innerHTML = `<img src="${src}" alt=""><div class="caption"></div>`;
+  box.querySelector(".caption").textContent = title || "";
+  box.addEventListener("click", closeLightbox);
+  document.body.appendChild(box);
+}
+
+function closeLightbox() {
+  const box = document.getElementById("lightbox");
+  if (box) box.remove();
 }
 
 function renderExpandableCell(items) {

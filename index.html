@@ -7,80 +7,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-  
-  <section id="controls">
-    <input type="text" id="search-bar" placeholder="Search title, actor, director, writer, production, themes..." />
 
-      <div class="filter-group">  
+  <h1>Bear Hands Movie Tracker</h1>
+
+  <section id="controls">
+    <input type="text" id="search-bar" placeholder="Search title, actor, director, writer, producer, production company, themes..." />
+
+      <div class="filter-group">
         <label for="genre-select">Genre:</label>
         <select id="genre-select"><option value="">All</option></select>
       </div>
 
-      <div class="filter-group">        
+      <div class="filter-group">
         <label for="year-select">Year:</label>
         <select id="year-select"><option value="">All</option></select>
       </div>
 
-      <div class="filter-group">  
-        <label for="director-select">Director:</label>
+      <div class="filter-group">
+        <label for="director-filter">Director:</label>
         <input type="text" id="director-filter" placeholder="Name...">
       </div>
 
-      <div class="filter-group">  
-        <label for="writer-select">Writer:</label>
+      <div class="filter-group">
+        <label for="writer-filter">Writer:</label>
         <input type="text" id="writer-filter" placeholder="Name...">
       </div>
 
-      <div class="filter-group">  
-        <label for="bear-rating-select">Bear Hands ⭐:</label>
+      <div class="filter-group">
+        <label for="bear-rating-select">J ⭐:</label>
         <select id="bear-rating-select"><option value="">All</option></select>
       </div>
 
-      <div class="filter-group">  
-        <label for="hubby-rating-select">Hubby Bear ⭐:</label>
+      <div class="filter-group">
+        <label for="hubby-rating-select">S ⭐:</label>
         <select id="hubby-rating-select"><option value="">All</option></select>
       </div>
 
-      <div class="filter-group">  
+      <div class="filter-group">
         <label for="actor-filter">Actor:</label>
         <input type="text" id="actor-filter" placeholder="Name..." />
       </div>
 
       <div class="filter-group">
-        <label for="production-filter">Production:</label>
+        <label for="producer-filter">Producer:</label>
+        <input type="text" id="producer-filter" placeholder="Name..." />
+      </div>
+
+      <div class="filter-group">
+        <label for="production-filter">Production Company:</label>
         <input type="text" id="production-filter" placeholder="Name..." />
       </div>
 
-      <div class="filter-group">  
+      <div class="filter-group">
         <label for="theme-filter">Theme/Keyword:</label>
         <input type="text" id="theme-filter" placeholder="Keyword..." />
       </div>
 
-      <div class="filter-group">  
+      <div class="filter-group">
         <label for="start-date">Watched After:</label>
         <input type="date" id="start-date" />
       </div>
 
-      <div class="filter-group">  
+      <div class="filter-group">
         <label for="end-date">Watched Before:</label>
         <input type="date" id="end-date" />
-      </div>
-
-      <div class="filter-group">
-        <label for="review-filter">Show:</label>
-        <select id="review-filter">
-          <option value="">All Movies</option>
-          <option value="reviewed">Only Reviewed</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label for="reviewer-filter">Reviewer:</label>
-        <select id="reviewer-filter">
-          <option value="">All</option>
-          <option value="BH">Bear Hands</option>
-          <option value="HB">Hubby Bear</option>
-        </select>
       </div>
 
     <button id="reset-filters">Reset Filters</button>
@@ -89,16 +79,17 @@
   <table id="movie-table">
     <thead>
       <tr>
-        <th data-key="hasReview">Review <span class="arrow">↕</span></th>
+        <th>Poster</th>
         <th data-key="title">Title <span class="arrow">↕</span></th>
         <th data-key="year">Year <span class="arrow">↕</span></th>
         <th>Genre </th>
-        <th data-key="bearHandsRating">Bear<br>Hands ⭐ <span class="arrow">↕</span></th>
-        <th data-key="hubbyBearRating">Hubby<br>Bear ⭐ <span class="arrow">↕</span></th>
-        <th data-key="actors">Actor</th>
+        <th data-key="bearHandsRating">J ⭐ <span class="arrow">↕</span></th>
+        <th data-key="hubbyBearRating">S ⭐ <span class="arrow">↕</span></th>
+        <th>Actor</th>
         <th>Director </th>
         <th>Writer </th>
-        <th>Production</th>
+        <th>Producer </th>
+        <th>Production Company </th>
         <th data-key="dateWatched">Date Watched <span class="arrow">↕</span></th>
         <th>Themes/Keywords </th>
       </tr>
@@ -122,6 +113,11 @@
     </select>
   </div>
 </div>
+
+  <footer id="credits">
+    Movie data and posters from <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>.
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+  </footer>
 
   <script src="script.js"></script>
 </body>

@@ -1,61 +1,266 @@
+:root {
+  --accent: #b3261e;        /* change this one color to re-theme the page */
+  --accent-dark: #8c1d18;
+  --bg: #f4f5f7;
+  --card: #ffffff;
+  --line: #e2e4e8;
+  --text: #22252a;
+  --muted: #6b7280;
+}
+
 body {
-  font-family: sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
   padding: 20px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.7rem;
+  color: var(--accent);
+}
+
+/* ---------- Search + filters ---------- */
+
+#controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 0.8rem 1rem;
+  align-items: end;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
 #search-bar {
+  grid-column: 1 / -1;
   width: 100%;
-  padding: 10px;
+  box-sizing: border-box;
+  padding: 10px 12px;
   font-size: 16px;
-  margin-bottom: 20px;
+  margin: 0 0 4px;
 }
+
+#controls label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+#controls select,
+#controls input {
+  height: 36px;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #c9ccd1;
+  background: #fff;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+#controls select:focus,
+#controls input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+  border-color: var(--accent);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #c9ccd1;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background: #f0f1f3;
+}
+
+#reset-filters {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+#reset-filters:hover {
+  background: var(--accent-dark);
+}
+
+/* ---------- Table ---------- */
 
 table {
   width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  font-size: 0.92rem;
 }
 
 th, td {
-  border: 1px solid #ccc;
-  padding: 10px;
+  border-bottom: 1px solid var(--line);
+  padding: 6px 8px;
   text-align: left;
+  vertical-align: middle;
 }
+
+tbody tr:nth-child(even) {
+  background: #fafafb;
+}
+
+tbody tr:hover {
+  background: #fdeeee;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: #2b2f36;
+  color: #fff;
+  font-size: 0.85rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+thead th:first-child { border-top-left-radius: 8px; }
+thead th:last-child  { border-top-right-radius: 8px; }
 
 /* Sortable headers */
 th[data-key] {
-  vertical-align: middle;
-  background-color: #f0f0f0;
   cursor: pointer;
   user-select: none;
 }
 
 /* Unsortable headers */
 th:not([data-key]) {
-  vertical-align: middle;
-  background-color: #f0f0f0;
   cursor: default;
   user-select: none;
 }
 
 /* Hover only on sortable headers */
 th[data-key]:hover {
-  background-color: #e0e0e0;
+  background-color: #444a54;
 }
 
 /* Sort arrow */
 .arrow {
-  margin-left: 6px;
-  font-size: 14px;
-  color: #333;
+  margin-left: 4px;
+  font-size: 13px;
+  color: #cfd3da;
   display: inline-block;
-  width: 16px;
+  width: 14px;
 }
 
-/* Hide arrows unless actively sorted 
-th:not(.sorted) .arrow {
-  visibility: hidden;
-}*/
+/* Column touches */
+.title-cell {
+  font-weight: 600;
+}
+
+td.rating {
+  text-align: center;
+  font-weight: 600;
+}
+
+th:nth-child(5), th:nth-child(6) {
+  text-align: center;
+}
+
+/* Give the cast and crew columns room so rows stay short */
+td:nth-child(7), td:nth-child(8), td:nth-child(9),
+td:nth-child(10), td:nth-child(11) {
+  white-space: normal;
+  word-break: break-word;
+  min-width: 92px;
+}
+
+td:nth-child(2) { min-width: 110px; }
+td:nth-child(13) { min-width: 150px; }
+
+/* Poster thumbnails: small, click for a bigger version */
+.poster-cell {
+  width: 44px;
+  padding: 4px 6px;
+}
+
+.poster {
+  display: block;
+  width: 40px;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.poster-link {
+  display: block;
+  cursor: zoom-in;
+}
+
+.poster-link:hover .poster {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* Click-to-enlarge poster */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: zoom-out;
+}
+
+#lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  border-radius: 6px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.6);
+}
+
+#lightbox .caption {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Expand / collapse links in the cast and crew cells */
+.toggle-wrapper a {
+  color: #0077cc;
+  font-weight: 500;
+  font-size: 0.9em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.toggle-wrapper a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Pagination ---------- */
 
 #pagination-controls {
   display: flex;
@@ -85,112 +290,36 @@ th:not(.sorted) .arrow {
 #rows-selector select {
   padding: 6px;
   font-size: 14px;
-  border-radius: 4px;
-  border: 1px solid #ccc;
+  border-radius: 6px;
+  border: 1px solid #c9ccd1;
 }
 
-#controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  align-items: center;
-  margin-bottom: 1.5rem;
+/* ---------- Credits ---------- */
+
+#credits {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-align: center;
 }
 
-#controls label {
-  font-weight: bold;
-  margin-right: 0.5rem;
+#credits a {
+  color: var(--muted);
 }
 
-#controls select,
-#controls input {
-  padding: 0.4rem 0.6rem;
-  border-radius: 4px;
-  border: 1px solid #ccc;
-  min-width: 150px;
-}
+/* ---------- Mobile ---------- */
 
-.filter-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.05rem;
-  min-width: 150px;
-}
-
-.actor-preview,
-.actor-full {
-  display: block;
-  line-height: 1.4;
-}
-
-.expand-link,
-.collapse-link {
-  color: #0077cc;
-  cursor: pointer;
-  margin-left: 6px;
-  font-weight: 500;
-  font-size: 0.9em;
-}
-
-.expand-link:hover,
-.collapse-link:hover {
-  text-decoration: underline;
-}
-
-.review-pending {
-  color: #999;
-  font-style: italic;
-}
-
-a.review-link {
-  color: green;
-  font-weight: bold;
-  text-decoration: none;
-}
-a.review-link:hover {
-  text-decoration: underline;
-}
-
-td:nth-child(7), td:nth-child(8) {
-  white-space: normal;
-  word-break: break-word;
-  max-width: 40ch;
-}
-
-thead th {
-  position: sticky;
-  top: 0;
-  background-color: #fff; /* or match your table background */
-  z-index: 2;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* optional polish */
-}
-
-
-/* Mobile-friendly column hiding */
 @media (max-width: 768px) {
-  /* Hide Actor column */
-  #movie-table th:nth-child(7),
-  #movie-table td:nth-child(7) {
-    display: none;
+  body {
+    padding: 10px;
   }
 
-  /* Hide Director column */
-  #movie-table th:nth-child(8),
-  #movie-table td:nth-child(8) {
+  /* Hide Actor, Director, Writer, Producer and Production Company columns */
+  #movie-table th:nth-child(7),  #movie-table td:nth-child(7),
+  #movie-table th:nth-child(8),  #movie-table td:nth-child(8),
+  #movie-table th:nth-child(9),  #movie-table td:nth-child(9),
+  #movie-table th:nth-child(10), #movie-table td:nth-child(10),
+  #movie-table th:nth-child(11), #movie-table td:nth-child(11) {
     display: none;
   }
-
-  /* Hide Writer column */
-  #movie-table th:nth-child(9),
-  #movie-table td:nth-child(9) {
-    display: none;
-  }
-
-  /* Hide Production column */
-  #movie-table th:nth-child(10),
-  #movie-table td:nth-child(10) {
-    display: none;
-  }
-
-  
 }
