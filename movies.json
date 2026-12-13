@@ -1,21 +1,35 @@
 [
-
-
-
+{
+  "hasReview": false,
+  "reviewLink": null,
+  "title": "Breeder",
+  "year": 2026,
+  "genre": ["Horror", "Thriller"],
+  "bearHandsRating": 9,
+  "hubbyBearRating": 9,
+  "actors": ["Daniel Doheny", "Dot-Marie Jones", "Maddie Phillips", "Tanaya Beatty", "Lillian Doucet-Roche", "Isla Spencer", "Paige McGarvin", "John Murphy", "Rochelle Greenwood", "Carmen Moore"],
+  "directors": ["Alex Goyette"],
+  "writers": ["Alex Goyette"],
+  "producers": ["Chris Wilkinson", "Byron Austen Ashley", "K. Asher Levin", "Brian Mitchell", "Ian Start"],
+  "productionCompanies": ["Rabbits Black", "Hadron Films", "Mitchell & Start Films", "Four J Films"],
+  "posterPath": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+  "dateWatched": "2026-12-13",
+  "themesKeywords": ["sperm", "rape", "manipulation", "survival", "infertility", "psychological thriller", "dog", "held captive", "captive", "survival horror", "trapped in a house", "psychological", "independent film", "body horror", "pregnant", "psychological horror", "survival thriller"]
+},
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Resident Evil",
   "year": 2026,
-  "genre": ["Horror","Dark Comedy"],
+  "genre": ["Horror", "Dark Comedy"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "actors": ["Austin Abrams","Zach Cherry","Kali Reis","Paul Walter Hauser","Will Merrick"],
+  "actors": ["Austin Abrams", "Zach Cherry", "Kali Reis", "Paul Walter Hauser", "Will Merrick"],
   "directors": ["Zach Cregger"],
-  "writers": ["Zach Cregger","Shay Hatten"],
-  "productionCompanies": ["Constantin Film","PlayStation Productions","Miri Yoon Productions","Vertigo Entertainment"],
+  "writers": ["Zach Cregger", "Shay Hatten"],
+  "productionCompanies": ["Constantin Film", "PlayStation Productions", "Miri Yoon Productions", "Vertigo Entertainment"],
   "dateWatched": "2026-11-05",
-  "themesKeywords": ["zombies","viral outbreak","based on a video game","bioweapons","corporate conspiracy","apocalypse"]
+  "themesKeywords": ["zombies", "viral outbreak", "based on a video game", "bioweapons", "corporate conspiracy", "apocalypse"]
 },
 {
   "hasReview": false,
@@ -25,42 +39,42 @@
   "genre": ["Horror"],
   "bearHandsRating": 10,
   "hubbyBearRating": 7,
-  "actors": ["Amelia Eve","Island Austin","Lin Shaye","Sam Spruell","Brandon Perea"],
+  "actors": ["Amelia Eve", "Island Austin", "Lin Shaye", "Sam Spruell", "Brandon Perea"],
   "directors": ["Jacob Chase"],
-  "writers": ["Jacob Chase","David Leslie Johnson-McGoldrick","Leigh Whannell"],
-  "productionCompanies": ["Blumhouse Productions","Screen Gems","Stage 6 Films","Atomic Monster"],
+  "writers": ["Jacob Chase", "David Leslie Johnson-McGoldrick", "Leigh Whannell"],
+  "productionCompanies": ["Blumhouse Productions", "Screen Gems", "Stage 6 Films", "Atomic Monster"],
   "dateWatched": "2026-10-11",
-  "themesKeywords": ["psychic medium","demonic entities","haunted family","astral projection","possession","supernatural","paranormal investigation"]
+  "themesKeywords": ["psychic medium", "demonic entities", "haunted family", "astral projection", "possession", "supernatural", "paranormal investigation"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Spider-Man: Brand New Day",
   "year": 2026,
-  "genre": ["Superhero","Action"],
+  "genre": ["Superhero", "Action"],
   "bearHandsRating": 7,
   "hubbyBearRating": 10,
-  "actors": ["Tom Holland","Zendaya","Mark Ruffalo","Jon Bernthal","Jacob Batalon"],
+  "actors": ["Tom Holland", "Zendaya", "Mark Ruffalo", "Jon Bernthal", "Jacob Batalon"],
   "directors": ["Destin Daniel Cretton"],
-  "writers": ["Chris McKenna","Erik Sommers","Stan Lee"],
-  "productionCompanies": ["Marvel Studios","Columbia Pictures","Pascal Pictures"],
+  "writers": ["Chris McKenna", "Erik Sommers", "Stan Lee"],
+  "productionCompanies": ["Marvel Studios", "Columbia Pictures", "Pascal Pictures"],
   "dateWatched": "2026-10-10",
-  "themesKeywords": ["vigilante","new beginning","marvel","crime fighting","secret identity","MCU"]
+  "themesKeywords": ["vigilante", "new beginning", "marvel", "crime fighting", "secret identity", "MCU"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Cabin in the Woods",
   "year": 2011,
-  "genre": ["Horror","Dark Comedy"],
+  "genre": ["Horror", "Dark Comedy"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "actors": ["Kristen Connolly","Chris Hemsworth","Anna Hutchison","Fran Kranz","Jesse Williams","Richard Jenkins","Bradley Whitford"],
+  "actors": ["Kristen Connolly", "Chris Hemsworth", "Anna Hutchison", "Fran Kranz", "Jesse Williams", "Richard Jenkins", "Bradley Whitford"],
   "directors": ["Drew Goddard"],
-  "writers": ["Joss Whedon","Drew Goddard"],
-  "productionCompanies": ["Mutant Enemy Productions","Lionsgate"],
+  "writers": ["Joss Whedon", "Drew Goddard"],
+  "productionCompanies": ["Mutant Enemy Productions", "Lionsgate"],
   "dateWatched": "2026-10-03",
-  "themesKeywords": ["cabin","meta horror","monsters","sacrifice","secret organization","dark comedy","surprse twist","ancient gods","gender bending"]
+  "themesKeywords": ["cabin", "meta horror", "monsters", "sacrifice", "secret organization", "dark comedy", "surprse twist", "ancient gods", "gender bending"]
 },
 {
   "hasReview": false,
@@ -70,27 +84,27 @@
   "genre": ["Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "actors": ["Drew Barrymore","Sara Gilbert","Tom Skerritt","Cheryl Ladd","Alan Stock"],
+  "actors": ["Drew Barrymore", "Sara Gilbert", "Tom Skerritt", "Cheryl Ladd", "Alan Stock"],
   "directors": ["Katt Shea"],
-  "writers": ["Melissa Goddard","Andy Ruben","Katt Shea"],
+  "writers": ["Melissa Goddard", "Andy Ruben", "Katt Shea"],
   "productionCompanies": ["New Line Cinema"],
   "dateWatched": "2026-09-23",
-  "themesKeywords": ["seduction","manipulation","family secrets","teen rebellion","obsession","deception","underage"]
+  "themesKeywords": ["seduction", "manipulation", "family secrets", "teen rebellion", "obsession", "deception", "underage"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Whispering Man",
   "year": 2026,
-  "genre": ["Crime","Thriller"],
+  "genre": ["Crime", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 9,
-  "actors": ["Robert De Niro","Adam Scott","Michelle Monaghan","Michael Keaton","Acston Luca Porto","Owen Teague","Hamish Linklater"],
+  "actors": ["Robert De Niro", "Adam Scott", "Michelle Monaghan", "Michael Keaton", "Acston Luca Porto", "Owen Teague", "Hamish Linklater"],
   "directors": ["James Ashcroft"],
-  "writers": ["Ben Jacoby","Chase Palmer","Alex North"],
-  "productionCompanies": ["AGBO","Netflix","Rideback"],
+  "writers": ["Ben Jacoby", "Chase Palmer", "Alex North"],
+  "productionCompanies": ["AGBO", "Netflix", "Rideback"],
   "dateWatched": "2026-09-20",
-  "themesKeywords": ["serial killer","missing child","retired detective","father son relationship","abduction","investigation","small town secrets"]
+  "themesKeywords": ["serial killer", "missing child", "retired detective", "father son relationship", "abduction", "investigation", "small town secrets"]
 },
 {
   "hasReview": false,
@@ -100,12 +114,12 @@
   "genre": ["Horror"],
   "bearHandsRating": 4,
   "hubbyBearRating": 2,
-  "actors": ["Jacob Scipio","Lou Llobell","Melissa Leo","Joseph Lopez","Miles Fowler","Alan Trong","Devielle Johnson"],
+  "actors": ["Jacob Scipio", "Lou Llobell", "Melissa Leo", "Joseph Lopez", "Miles Fowler", "Alan Trong", "Devielle Johnson"],
   "directors": ["Andre Ovredal"],
-  "writers": ["Zachary Donohue","T.W. Burgess"],
-  "productionCompanies": ["FilmNation Entertainment","Wayward Entertainment","Fearworks"],
+  "writers": ["Zachary Donohue", "T.W. Burgess"],
+  "productionCompanies": ["FilmNation Entertainment", "Wayward Entertainment", "Fearworks"],
   "dateWatched": "2026-09-05",
-  "themesKeywords": ["travel","supernatural threat","confined setting","fear","mysterious stranger","survival"]
+  "themesKeywords": ["travel", "supernatural threat", "confined setting", "fear", "mysterious stranger", "survival"]
 },
 {
   "hasReview": false,
@@ -116,11 +130,11 @@
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
   "actors": [],
-  "directors": ["Billy Corben","Jen Gatien"],
-  "writers": ["Billy Corben","Jen Gatien"],
-  "productionCompanies": ["Rakontur","EverWonder Studio"],
+  "directors": ["Billy Corben", "Jen Gatien"],
+  "writers": ["Billy Corben", "Jen Gatien"],
+  "productionCompanies": ["Rakontur", "EverWonder Studio"],
   "dateWatched": "2026-07-24",
-  "themesKeywords": ["trump crime","politics","investigation","corruption","criminal allegations","journalism"]
+  "themesKeywords": ["trump crime", "politics", "investigation", "corruption", "criminal allegations", "journalism"]
 },
 {
   "hasReview": false,
@@ -130,12 +144,12 @@
   "genre": ["Dark Comedy"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "actors": ["Rachel McAdams","Dylan O'Brien","Dennis Haysbert","Xavier Samuel","Chris Pang","Edyll Ismail"],
+  "actors": ["Rachel McAdams", "Dylan O'Brien", "Dennis Haysbert", "Xavier Samuel", "Chris Pang", "Edyll Ismail"],
   "directors": ["Sam Raimi"],
-  "writers": ["Damian Shannon","Mark Swift"],
-  "productionCompanies": ["20th Century Studios","Raimi Productions"],
+  "writers": ["Damian Shannon", "Mark Swift"],
+  "productionCompanies": ["20th Century Studios", "Raimi Productions"],
   "dateWatched": "2026-07-18",
-  "themesKeywords": ["surprising direction","plane crash","stranded","survival","workplace rivalry","island adventure","power dynamics"]
+  "themesKeywords": ["surprising direction", "plane crash", "stranded", "survival", "workplace rivalry", "island adventure", "power dynamics"]
 },
 {
   "hasReview": false,
@@ -145,12 +159,12 @@
   "genre": ["Horror"],
   "bearHandsRating": 8,
   "hubbyBearRating": 9,
-  "actors": ["Michael Johnston","Inde Navarrette","Cooper Tomlinson","Kelsey Knee","Troy Baker","Brandon Rogers"],
+  "actors": ["Michael Johnston", "Inde Navarrette", "Cooper Tomlinson", "Kelsey Knee", "Troy Baker", "Brandon Rogers"],
   "directors": ["Curry Barker"],
   "writers": ["Curry Barker"],
-  "productionCompanies": ["Barker Brothers","Blue Creek Pictures"],
+  "productionCompanies": ["Barker Brothers", "Blue Creek Pictures"],
   "dateWatched": "2026-07-11",
-  "themesKeywords": ["obsession","stalking","descent into madness","fear","supernatural elements","possession","magic object"]
+  "themesKeywords": ["obsession", "stalking", "descent into madness", "fear", "supernatural elements", "possession", "magic object"]
 },
 {
   "hasReview": false,
@@ -160,27 +174,27 @@
   "genre": ["Horror"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "actors": ["Freddy Rodriguez","James Ransone","Jordan Belfi","Dashiell Derrickson","Alanna Pearce","Roxanne Benjamin"],
-  "directors": ["David Bruckner","Scott Derrickson","Gigi Saul Guerrero","Natasha Kermani","Mike P. Nelson"],
-  "writers": ["David Bruckner","Scott Derrickson","Michael Kennedy","Evan Dickson","Mike P. Nelson"],
-  "productionCompanies": ["Bloody Disgusting","Cinepocalypse Productions","Studio71"],
+  "actors": ["Freddy Rodriguez", "James Ransone", "Jordan Belfi", "Dashiell Derrickson", "Alanna Pearce", "Roxanne Benjamin"],
+  "directors": ["David Bruckner", "Scott Derrickson", "Gigi Saul Guerrero", "Natasha Kermani", "Mike P. Nelson"],
+  "writers": ["David Bruckner", "Scott Derrickson", "Michael Kennedy", "Evan Dickson", "Mike P. Nelson"],
+  "productionCompanies": ["Bloody Disgusting", "Cinepocalypse Productions", "Studio71"],
   "dateWatched": "2026-07-04",
-  "themesKeywords": ["found footage","anthology","80s nostalgia","body horror","video tapes","creature"]
+  "themesKeywords": ["found footage", "anthology", "80s nostalgia", "body horror", "video tapes", "creature"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Bluff",
   "year": 2026,
-  "genre": ["Action","Adventure"],
+  "genre": ["Action", "Adventure"],
   "bearHandsRating": 8,
   "hubbyBearRating": 5,
-  "actors": ["Priyanka Chopra Jonas","Karl Urban","Ismael Cruz Cordova","Safia Oakley-Green","Vedanten Naidoo"],
+  "actors": ["Priyanka Chopra Jonas", "Karl Urban", "Ismael Cruz Cordova", "Safia Oakley-Green", "Vedanten Naidoo"],
   "directors": ["Frank E. Flowers"],
-  "writers": ["Joe Ballarini","Frank E. Flowers"],
-  "productionCompanies": ["Amazon MGM Studios","AGBO"],
+  "writers": ["Joe Ballarini", "Frank E. Flowers"],
+  "productionCompanies": ["Amazon MGM Studios", "AGBO"],
   "dateWatched": "2026-06-27",
-  "themesKeywords": ["pirates","treasure","survival","ocean adventure","family protection","historical setting","strong female lead"]
+  "themesKeywords": ["pirates", "treasure", "survival", "ocean adventure", "family protection", "historical setting", "strong female lead"]
 },
 {
   "hasReview": false,
@@ -190,72 +204,72 @@
   "genre": ["Horror"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "actors": ["Adam Scott","Peter Coonan","David Wilmot","Austin Amelio","Brendan Conroy","Sioux Carroll"],
+  "actors": ["Adam Scott", "Peter Coonan", "David Wilmot", "Austin Amelio", "Brendan Conroy", "Sioux Carroll"],
   "directors": ["Damian McCarthy"],
   "writers": ["Damian McCarthy"],
-  "productionCompanies": ["Wildcard","Vertigo Releasing","Shudder","Independent Entertainment"],
+  "productionCompanies": ["Wildcard", "Vertigo Releasing", "Shudder", "Independent Entertainment"],
   "dateWatched": "2026-06-21",
-  "themesKeywords": ["haunted hotel","witch","folk horror","irish countryside","ghost story","curses","dumbwaiter"]
+  "themesKeywords": ["haunted hotel", "witch", "folk horror", "irish countryside", "ghost story", "curses", "dumbwaiter"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Neglected",
   "year": 2025,
-  "genre": ["Thriller","Crime"],
+  "genre": ["Thriller", "Crime"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "actors": ["Josh Duhamel","Dylan Sprouse","David Lipper","Elena Sanchez","Jason London","Jeremy London"],
+  "actors": ["Josh Duhamel", "Dylan Sprouse", "David Lipper", "Elena Sanchez", "Jason London", "Jeremy London"],
   "directors": ["David Lipper"],
-  "writers": ["Nicholas Ferwerda","Adam G. Levine","David Lipper"],
-  "productionCompanies": ["Latigo Films","CaliWood Pictures","BondIt Media Capital"],
+  "writers": ["Nicholas Ferwerda", "Adam G. Levine", "David Lipper"],
+  "productionCompanies": ["Latigo Films", "CaliWood Pictures", "BondIt Media Capital"],
   "dateWatched": "2026-06-20",
-  "themesKeywords": ["investigation","abandonment","secrets","mystery","suspense","justice","soone to be retired detective"]
+  "themesKeywords": ["investigation", "abandonment", "secrets", "mystery", "suspense", "justice", "soone to be retired detective"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Holy Days",
   "year": 2026,
-  "genre": ["Adventure","Comedy"],
+  "genre": ["Adventure", "Comedy"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "actors": ["Hugh Bonneville","Jessica Gunning","Rosie Cavaliero","Mandeep Dhillon","Ben Miller","Danny Dyer"],
+  "actors": ["Hugh Bonneville", "Jessica Gunning", "Rosie Cavaliero", "Mandeep Dhillon", "Ben Miller", "Danny Dyer"],
   "directors": ["Mark Brindle"],
   "writers": ["Mark Brindle"],
-  "productionCompanies": ["Pantaloon Films","Head Gear Films","Metrol Technology"],
+  "productionCompanies": ["Pantaloon Films", "Head Gear Films", "Metrol Technology"],
   "dateWatched": "2026-06-14",
-  "themesKeywords": ["failing church","holiday","orphan","nuns", "road trip","young and old friends"]
+  "themesKeywords": ["failing church", "holiday", "orphan", "nuns", "road trip", "young and old friends"]
 },
 {
-"hasReview": false,
-"reviewLink": null,
-"title": "Marama",
-"year": 2025,
-"genre": ["Horror"],
-"bearHandsRating": 9,
-"hubbyBearRating": 5,
-"actors": ["Mihi Te Rau","Evelyn Murray","Tia Maipi","Shadon Meredith","Aaron Jackson","Xavier Horan"],
-"directors": ["Taratoa Stappard"],
-"writers": ["Taratoa Stappard"],
-"productionCompanies": ["Piki Films","Miss Conception Films"],
-"dateWatched": "2026-06-13",
-"themesKeywords": ["supernatural","isolation","fear","mythology","dark secrets","folk horror"]
+  "hasReview": false,
+  "reviewLink": null,
+  "title": "Marama",
+  "year": 2025,
+  "genre": ["Horror"],
+  "bearHandsRating": 9,
+  "hubbyBearRating": 5,
+  "actors": ["Mihi Te Rau", "Evelyn Murray", "Tia Maipi", "Shadon Meredith", "Aaron Jackson", "Xavier Horan"],
+  "directors": ["Taratoa Stappard"],
+  "writers": ["Taratoa Stappard"],
+  "productionCompanies": ["Piki Films", "Miss Conception Films"],
+  "dateWatched": "2026-06-13",
+  "themesKeywords": ["supernatural", "isolation", "fear", "mythology", "dark secrets", "folk horror"]
 },
 {
-"hasReview": false,
-"reviewLink": null,
-"title": "Thrash",
-"year": 2026,
-"genre": ["Disaster"],
-"bearHandsRating": 7,
-"hubbyBearRating": 7,
-"actors": ["Manny Jacinto","Maitreyi Ramakrishnan","Havana Rose Liu","Marlon Kazadi","Keara Graves"],
-"directors": ["Sam McGlynn"],
-"writers": ["Sam McGlynn"],
-"productionCompanies": ["Blue Ice Pictures","Notable Content","Thorny Devil Productions"],
-"dateWatched": "2026-06-05",
-"themesKeywords": ["stupid","disaster","anxiety","survival","bad weather","flood", "shark"]
+  "hasReview": false,
+  "reviewLink": null,
+  "title": "Thrash",
+  "year": 2026,
+  "genre": ["Disaster"],
+  "bearHandsRating": 7,
+  "hubbyBearRating": 7,
+  "actors": ["Manny Jacinto", "Maitreyi Ramakrishnan", "Havana Rose Liu", "Marlon Kazadi", "Keara Graves"],
+  "directors": ["Sam McGlynn"],
+  "writers": ["Sam McGlynn"],
+  "productionCompanies": ["Blue Ice Pictures", "Notable Content", "Thorny Devil Productions"],
+  "dateWatched": "2026-06-05",
+  "themesKeywords": ["stupid", "disaster", "anxiety", "survival", "bad weather", "flood", "shark"]
 },
 {
   "hasReview": false,
@@ -265,57 +279,57 @@
   "genre": ["Horror"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "actors": ["Jack Reynor","Laia Costa","May Calamawy","Veronica Falcón","May Elghety"],
+  "actors": ["Jack Reynor", "Laia Costa", "May Calamawy", "Veronica Falcón", "May Elghety"],
   "directors": ["Lee Cronin"],
   "writers": ["Lee Cronin"],
-  "productionCompanies": ["Atomic Monster","Blumhouse Productions","New Line Cinema"],
+  "productionCompanies": ["Atomic Monster", "Blumhouse Productions", "New Line Cinema"],
   "dateWatched": "2026-05-29",
-  "themesKeywords": ["egyptian curse","ancient evil","resurrection","tomb","gross","body horror","classic monster","mythology"]
+  "themesKeywords": ["egyptian curse", "ancient evil", "resurrection", "tomb", "gross", "body horror", "classic monster", "mythology"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Hoppers",
   "year": 2026,
-  "genre": ["Comedy","Sci-Fi","Family","Kids"],
+  "genre": ["Comedy", "Sci-Fi", "Family", "Kids"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "actors": ["Piper Curda","Bobby Moynihan","Jon Hamm"],
+  "actors": ["Piper Curda", "Bobby Moynihan", "Jon Hamm"],
   "directors": ["Daniel Chong"],
   "writers": ["Daniel Chong"],
-  "productionCompanies": ["Pixar Animation Studios","Walt Disney Pictures"],
+  "productionCompanies": ["Pixar Animation Studios", "Walt Disney Pictures"],
   "dateWatched": "2026-05-03",
-  "themesKeywords": ["animation","body swapping","animal communication","environment","technology","friendship"]
+  "themesKeywords": ["animation", "body swapping", "animal communication", "environment", "technology", "friendship"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Apex",
   "year": 2026,
-  "genre": ["Thriller","Action"],
+  "genre": ["Thriller", "Action"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "actors": ["Charlize Theron","Taron Egerton","Eric Bana","Richard Madden","Aidy Bryant","Danny Ramirez"],
+  "actors": ["Charlize Theron", "Taron Egerton", "Eric Bana", "Richard Madden", "Aidy Bryant", "Danny Ramirez"],
   "directors": ["Baltasar Kormákur"],
   "writers": ["Jeremy Robbins"],
-  "productionCompanies": ["Netflix","Chernin Entertainment"],
+  "productionCompanies": ["Netflix", "Chernin Entertainment"],
   "dateWatched": "2026-04-25",
-  "themesKeywords": ["humans hunting humans","survival","manhunt","predator and prey","wilderness"]
+  "themesKeywords": ["humans hunting humans", "survival", "manhunt", "predator and prey", "wilderness"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Avatar 3: Fire and Ash",
   "year": 2025,
-  "genre": ["Action","Fantasy"],
+  "genre": ["Action", "Fantasy"],
   "bearHandsRating": 6,
   "hubbyBearRating": 4,
-  "actors": ["Sam Worthington","Zoe Saldaña","Sigourney Weaver","Stephen Lang","Britain Dalton","Trinity Jo-Li Bliss","Jack Champion","Kate Winslet"],
+  "actors": ["Sam Worthington", "Zoe Saldaña", "Sigourney Weaver", "Stephen Lang", "Britain Dalton", "Trinity Jo-Li Bliss", "Jack Champion", "Kate Winslet"],
   "directors": ["James Cameron"],
-  "writers": ["James Cameron","Rick Jaffa","Amanda Silver"],
-  "productionCompanies": ["Lightstorm Entertainment","20th Century Studios"],
+  "writers": ["James Cameron", "Rick Jaffa", "Amanda Silver"],
+  "productionCompanies": ["Lightstorm Entertainment", "20th Century Studios"],
   "dateWatched": "2026-04-18",
-  "themesKeywords": ["pandora","tribal conflict","alien world","environmentalism","war"]
+  "themesKeywords": ["pandora", "tribal conflict", "alien world", "environmentalism", "war"]
 },
 {
   "hasReview": false,
@@ -325,72 +339,72 @@
   "genre": ["Documentary"],
   "bearHandsRating": 8,
   "hubbyBearRating": 9,
-  "actors": ["Christine Marie","Tolga Katas","Samuel Bateman","Moroni Johnson","Ladell Bistline Jr.","Warren Jeffs","Mike Watkiss"],
+  "actors": ["Christine Marie", "Tolga Katas", "Samuel Bateman", "Moroni Johnson", "Ladell Bistline Jr.", "Warren Jeffs", "Mike Watkiss"],
   "directors": ["Molly Hermann"],
   "writers": ["Molly Hermann"],
-  "productionCompanies": ["HBO Documentary Films","Campfire Studios"],
+  "productionCompanies": ["HBO Documentary Films", "Campfire Studios"],
   "dateWatched": "2026-04-11",
-  "themesKeywords": ["cult leader","religious fraud","manipulation","FLDS church","religious trauma", "religious cult"]
+  "themesKeywords": ["cult leader", "religious fraud", "manipulation", "FLDS church", "religious trauma", "religious cult"]
 },
 {
-"hasReview": false,
-"reviewLink": null,
-"title": "Sour Grapes",
-"year": 2016,
-"genre": ["Documentary","Crime"],
-"bearHandsRating": 8,
-"hubbyBearRating": 7,
-"actors": ["Rudy Kurniawan","Laurent Ponsot","John Kapon","Maureen Downey","Michael Egan"],
-"directors": ["Reuben Atlas","Jerry Rothwell"],
-"writers": ["Reuben Atlas","Jerry Rothwell"],
-"productionCompanies": ["Met Film Production","Ventureland","BBC Storyville"],
-"dateWatched": "2026-04-04",
-"themesKeywords": ["wine fraud","counterfeiting","con artist","investigation","true crime","wealth","deception","documentary"]
+  "hasReview": false,
+  "reviewLink": null,
+  "title": "Sour Grapes",
+  "year": 2016,
+  "genre": ["Documentary", "Crime"],
+  "bearHandsRating": 8,
+  "hubbyBearRating": 7,
+  "actors": ["Rudy Kurniawan", "Laurent Ponsot", "John Kapon", "Maureen Downey", "Michael Egan"],
+  "directors": ["Reuben Atlas", "Jerry Rothwell"],
+  "writers": ["Reuben Atlas", "Jerry Rothwell"],
+  "productionCompanies": ["Met Film Production", "Ventureland", "BBC Storyville"],
+  "dateWatched": "2026-04-04",
+  "themesKeywords": ["wine fraud", "counterfeiting", "con artist", "investigation", "true crime", "wealth", "deception", "documentary"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Housemaid",
   "year": 2025,
-  "genre": ["Thriller","Mystery"],
+  "genre": ["Thriller", "Mystery"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "actors": ["Sydney Sweeney","Amanda Seyfried","Brandon Sklenar","Michele Morrone","Amelia Crouch"],
+  "actors": ["Sydney Sweeney", "Amanda Seyfried", "Brandon Sklenar", "Michele Morrone", "Amelia Crouch"],
   "directors": ["Paul Feig"],
-  "writers": ["Rebecca Sonnenshine","Freida McFadden"],
-  "productionCompanies": ["Lionsgate","Feigco Entertainment","Hidden Pictures"],
+  "writers": ["Rebecca Sonnenshine", "Freida McFadden"],
+  "productionCompanies": ["Lionsgate", "Feigco Entertainment", "Hidden Pictures"],
   "dateWatched": "2026-04-04",
-  "themesKeywords": ["live in nanny","secret identity","household staff","wealthy family","deception"]
+  "themesKeywords": ["live in nanny", "secret identity", "household staff", "wealthy family", "deception"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Sweetness",
   "year": 2025,
-  "genre": ["Thriller","Coming-of-Age"],
+  "genre": ["Thriller", "Coming-of-Age"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "actors": ["Kate Hallett","Herman Tommeraas","Justin Chatwin","Amanda Brugel","Steven Ogg"],
+  "actors": ["Kate Hallett", "Herman Tommeraas", "Justin Chatwin", "Amanda Brugel", "Steven Ogg"],
   "directors": ["Emma Higgins"],
   "writers": ["Emma Higgins"],
-  "productionCompanies": ["Elevation Pictures","Fae Pictures","Middle Child Films"],
+  "productionCompanies": ["Elevation Pictures", "Fae Pictures", "Middle Child Films"],
   "dateWatched": "2026-03-08",
-  "themesKeywords": ["stalker","celebrity obsession","fan culture","underage","suburbs"]
+  "themesKeywords": ["stalker", "celebrity obsession", "fan culture", "underage", "suburbs"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The SpongeBob Movie: Search for SquarePants",
   "year": 2025,
-  "genre": ["Family","Comedy","Animation","Kids"],
+  "genre": ["Family", "Comedy", "Animation", "Kids"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "actors": ["Tom Kenny","Bill Fagerbakke","Clancy Brown","Rodger Bumpass","Carolyn Lawrence","Mr. Lawrence","Mark Hamill"],
+  "actors": ["Tom Kenny", "Bill Fagerbakke", "Clancy Brown", "Rodger Bumpass", "Carolyn Lawrence", "Mr. Lawrence", "Mark Hamill"],
   "directors": ["Derek Drymon"],
-  "writers": ["Pam Brady","Matt Lieberman","Marc Ceccarelli","Kaz","Stephen Hillenburg"],
-  "productionCompanies": ["Nickelodeon Movies","Paramount Animation","Domain Entertainment","MRC"],
+  "writers": ["Pam Brady", "Matt Lieberman", "Marc Ceccarelli", "Kaz", "Stephen Hillenburg"],
+  "productionCompanies": ["Nickelodeon Movies", "Paramount Animation", "Domain Entertainment", "MRC"],
   "dateWatched": "2026-03-08",
-  "themesKeywords": ["pirates","underwater adventure","friendship","treasure hunt","ocean"]
+  "themesKeywords": ["pirates", "underwater adventure", "friendship", "treasure hunt", "ocean"]
 },
 {
   "hasReview": false,
@@ -400,72 +414,72 @@
   "genre": ["Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 5,
-  "actors": ["Roman Griffin Davis","Felix Jamieson","Charlie Price","Kristofer Hivju","Rufus Sewell","Samuel Small"],
+  "actors": ["Roman Griffin Davis", "Felix Jamieson", "Charlie Price", "Kristofer Hivju", "Rufus Sewell", "Samuel Small"],
   "directors": ["Cinque Lee"],
   "writers": ["Cinque Lee"],
-  "productionCompanies": ["Fireframe","Convoke Media","Fuzzy Bunny Films"],
+  "productionCompanies": ["Fireframe", "Convoke Media", "Fuzzy Bunny Films"],
   "dateWatched": "2026-02-28",
-  "themesKeywords": ["survival","mountains","cable car","freezing to death","cold","trapped","stuck"]
+  "themesKeywords": ["survival", "mountains", "cable car", "freezing to death", "cold", "trapped", "stuck"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Greenland 2: Migration",
   "year": 2026,
-  "genre": ["Disaster","Post-Apocalyptic"],
+  "genre": ["Disaster", "Post-Apocalyptic"],
   "bearHandsRating": 7,
   "hubbyBearRating": 3,
-  "actors": ["Gerard Butler","Morena Baccarin","Roger Dale Floyd","Scott Glenn"],
+  "actors": ["Gerard Butler", "Morena Baccarin", "Roger Dale Floyd", "Scott Glenn"],
   "directors": ["Ric Roman Waugh"],
-  "writers": ["Chris Sparling","Mitchell Lafortune"],
-  "productionCompanies": ["G-BASE","Anton","Thunder Road Films"],
+  "writers": ["Chris Sparling", "Mitchell Lafortune"],
+  "productionCompanies": ["G-BASE", "Anton", "Thunder Road Films"],
   "dateWatched": "2026-02-14",
-  "themesKeywords": ["post-apocalyptic","migration","survival","global catastrophe"]
+  "themesKeywords": ["post-apocalyptic", "migration", "survival", "global catastrophe"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Rip",
   "year": 2026,
-  "genre": ["Crime","Thriller"],
+  "genre": ["Crime", "Thriller"],
   "bearHandsRating": 4,
   "hubbyBearRating": 4,
-  "actors": ["Matt Damon","Ben Affleck","Steven Yeun","Teyana Taylor","Sasha Calle","Catalina Sandino Moreno","Scott Adkins","Kyle Chandler"],
+  "actors": ["Matt Damon", "Ben Affleck", "Steven Yeun", "Teyana Taylor", "Sasha Calle", "Catalina Sandino Moreno", "Scott Adkins", "Kyle Chandler"],
   "directors": ["Joe Carnahan"],
-  "writers": ["Joe Carnahan","Michael McGrale"],
+  "writers": ["Joe Carnahan", "Michael McGrale"],
   "productionCompanies": ["Artists Equity"],
   "dateWatched": "2026-02-14",
-  "themesKeywords": ["crooked cops","police corruption","drug crime","stolen cash","betrayal","trust issues","murder investigation","cartel violence"]
+  "themesKeywords": ["crooked cops", "police corruption", "drug crime", "stolen cash", "betrayal", "trust issues", "murder investigation", "cartel violence"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Realm of Satan",
   "year": 2024,
-  "genre": ["Experimental","Documentary"],
+  "genre": ["Experimental", "Documentary"],
   "bearHandsRating": 1,
   "hubbyBearRating": 1,
-  "actors": ["Blanche Barton","Scarlett Black","Daniel Byrd","Peter H. Gilmore","Miguel Guerrero Sr.","Peggy Nadramia"],
+  "actors": ["Blanche Barton", "Scarlett Black", "Daniel Byrd", "Peter H. Gilmore", "Miguel Guerrero Sr.", "Peggy Nadramia"],
   "directors": ["Scott Cummings"],
   "writers": ["Scott Cummings"],
-  "productionCompanies": ["Asterlight","Red Apple Productions"],
+  "productionCompanies": ["Asterlight", "Red Apple Productions"],
   "dateWatched": "2026-02-14",
-  "themesKeywords": ["satan","everyday life","Church of Satan","individualism","rituals","alternative religion","subculture","identity"]
+  "themesKeywords": ["satan", "everyday life", "Church of Satan", "individualism", "rituals", "alternative religion", "subculture", "identity"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Zootopia",
   "year": 2016,
-  "genre": ["Kids","Animation","Comedy","Family"],
+  "genre": ["Kids", "Animation", "Comedy", "Family"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "actors": ["Ginnifer Goodwin","Jason Bateman","Idris Elba","Jenny Slate","Nate Torrence","J.K. Simmons","Octavia Spencer","Shakira"],
-  "directors": ["Byron Howard","Rich Moore","Jared Bush"],
-  "writers": ["Jared Bush","Phil Johnston"],
+  "actors": ["Ginnifer Goodwin", "Jason Bateman", "Idris Elba", "Jenny Slate", "Nate Torrence", "J.K. Simmons", "Octavia Spencer", "Shakira"],
+  "directors": ["Byron Howard", "Rich Moore", "Jared Bush"],
+  "writers": ["Jared Bush", "Phil Johnston"],
   "productionCompanies": ["Walt Disney Animation Studios"],
   "dateWatched": "2026-02-06",
-  "themesKeywords": ["prejudice","bias","friendship","diversity","acceptance","stereotypes","social harmony","determination","crime investigation"]
+  "themesKeywords": ["prejudice", "bias", "friendship", "diversity", "acceptance", "stereotypes", "social harmony", "determination", "crime investigation"]
 },
 {
   "hasReview": false,
@@ -475,12 +489,12 @@
   "genre": ["Adventure"],
   "bearHandsRating": 10,
   "hubbyBearRating": 7,
-  "actors": ["Jack Black","Paul Rudd","Steve Zahn","Thandiwe Newton","Daniela Melchior","Selton Mello","Ice Cube"],
+  "actors": ["Jack Black", "Paul Rudd", "Steve Zahn", "Thandiwe Newton", "Daniela Melchior", "Selton Mello", "Ice Cube"],
   "directors": ["Tom Gormican"],
-  "writers": ["Tom Gormican","Kevin Etten"],
-  "productionCompanies": ["Columbia Pictures","Fully Formed Entertainment"],
+  "writers": ["Tom Gormican", "Kevin Etten"],
+  "productionCompanies": ["Columbia Pictures", "Fully Formed Entertainment"],
   "dateWatched": "2026-02-01",
-  "themesKeywords": ["remake","snake","movie inside a movie","jungle adventure","midlife crisis","filmmaking","survival","meta comedy"]
+  "themesKeywords": ["remake", "snake", "movie inside a movie", "jungle adventure", "midlife crisis", "filmmaking", "survival", "meta comedy"]
 },
 {
   "hasReview": false,
@@ -490,87 +504,87 @@
   "genre": ["LGBT", "Coming-of-Age"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "actors": ["Harry Melling","Alexander Skarsgard","Douglas Hodge","Lesley Sharp","Jake Shears","Anthony Welsh"],
+  "actors": ["Harry Melling", "Alexander Skarsgard", "Douglas Hodge", "Lesley Sharp", "Jake Shears", "Anthony Welsh"],
   "directors": ["Harry Lighton"],
-  "writers": ["Harry Lighton","Adam Mars-Jones"],
-  "productionCompanies": ["BBC Film","BFI","Element Pictures"],
+  "writers": ["Harry Lighton", "Adam Mars-Jones"],
+  "productionCompanies": ["BBC Film", "BFI", "Element Pictures"],
   "dateWatched": "2026-01-31",
-  "themesKeywords": ["LGBT","motorcycle gang","gay relationship","BDSM","self-discovery","power dynamics","romance","chosen family"]
+  "themesKeywords": ["LGBT", "motorcycle gang", "gay relationship", "BDSM", "self-discovery", "power dynamics", "romance", "chosen family"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Thursday Murder Club",
   "year": 2025,
-  "genre": ["Comedy","Crime","Murder Mystery"],
+  "genre": ["Comedy", "Crime", "Murder Mystery"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "actors": ["Helen Mirren","Pierce Brosnan","Ben Kingsley","Celia Imrie","David Tennant","Naomi Ackie","Jonathan Pryce","Daniel Mays","Henry Lloyd-Hughes","Richard E. Grant"],
+  "actors": ["Helen Mirren", "Pierce Brosnan", "Ben Kingsley", "Celia Imrie", "David Tennant", "Naomi Ackie", "Jonathan Pryce", "Daniel Mays", "Henry Lloyd-Hughes", "Richard E. Grant"],
   "directors": ["Chris Columbus"],
-  "writers": ["Katy Brand","Suzanne Heathcote","Chris Columbus","Richard Osman"],
-  "productionCompanies": ["Amblin Partners","Netflix","Twenty First City","Amblin Entertainment"],
+  "writers": ["Katy Brand", "Suzanne Heathcote", "Chris Columbus", "Richard Osman"],
+  "productionCompanies": ["Amblin Partners", "Netflix", "Twenty First City", "Amblin Entertainment"],
   "dateWatched": "2026-01-25",
-  "themesKeywords": ["MI6","retired detectives","secret service","amateur sleuths","murder investigation","retirement community","friendship","cold cases","crime solving"]
+  "themesKeywords": ["MI6", "retired detectives", "secret service", "amateur sleuths", "murder investigation", "retirement community", "friendship", "cold cases", "crime solving"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Nobody",
   "year": 2021,
-  "genre": ["Action","Thriller","Crime"],
+  "genre": ["Action", "Thriller", "Crime"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "actors": ["Bob Odenkirk","Connie Nielsen","Aleksei Serebryakov","RZA","Christopher Lloyd","Michael Ironside","Colin Salmon","Billy MacLellan","Araya Mengesha","Gage Munroe"],
+  "actors": ["Bob Odenkirk", "Connie Nielsen", "Aleksei Serebryakov", "RZA", "Christopher Lloyd", "Michael Ironside", "Colin Salmon", "Billy MacLellan", "Araya Mengesha", "Gage Munroe"],
   "directors": ["Ilya Naishuller"],
   "writers": ["Derek Kolstad"],
-  "productionCompanies": ["87North Productions","Eighty Two Films","Odenkirk Provissiero Entertainment","Perfect World Pictures"],
+  "productionCompanies": ["87North Productions", "Eighty Two Films", "Odenkirk Provissiero Entertainment", "Perfect World Pictures"],
   "dateWatched": "2026-01-25",
-  "themesKeywords": ["assassin","revenge","hidden past","organized crime","vigilante justice","family protection","violence","redemption","underestimated hero"]
+  "themesKeywords": ["assassin", "revenge", "hidden past", "organized crime", "vigilante justice", "family protection", "violence", "redemption", "underestimated hero"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "A Nice Indian Boy",
   "year": 2024,
-  "genre": ["Rom-Com","Comedy","LGBT"],
+  "genre": ["Rom-Com", "Comedy", "LGBT"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "actors": ["Karan Soni","Jonathan Groff","Sunita Mani","Zarna Garg","Harish Patel","Peter S. Kim","Sas Goldberg","Sean Amsing"],
+  "actors": ["Karan Soni", "Jonathan Groff", "Sunita Mani", "Zarna Garg", "Harish Patel", "Peter S. Kim", "Sas Goldberg", "Sean Amsing"],
   "directors": ["Roshan Sethi"],
-  "writers": ["Eric Randall","Madhuri Shekar"],
-  "productionCompanies": ["Levantine Films","Wayfarer Studios","Kaling International","Scythia Films"],
+  "writers": ["Eric Randall", "Madhuri Shekar"],
+  "productionCompanies": ["Levantine Films", "Wayfarer Studios", "Kaling International", "Scythia Films"],
   "dateWatched": "2026-01-24",
-  "themesKeywords": ["LGBT","Indian culture","family acceptance","same-sex relationship","wedding planning","cultural identity","interracial romance","family expectations","self-discovery"]
+  "themesKeywords": ["LGBT", "Indian culture", "family acceptance", "same-sex relationship", "wedding planning", "cultural identity", "interracial romance", "family expectations", "self-discovery"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Sisu: Road to Revenge",
   "year": 2025,
-  "genre": ["Action","War"],
+  "genre": ["Action", "War"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "actors": ["Jorma Tommila","Stephen Lang","Richard Brake","Tommi Korpela","Kaspar Velberg","Paaru Oja","Erki Laur","Maksim Demidov"],
+  "actors": ["Jorma Tommila", "Stephen Lang", "Richard Brake", "Tommi Korpela", "Kaspar Velberg", "Paaru Oja", "Erki Laur", "Maksim Demidov"],
   "directors": ["Jalmari Helander"],
   "writers": ["Jalmari Helander"],
-  "productionCompanies": ["Stage 6 Films","Screen Gems","Subzero Film Entertainment","Good Chaos"],
+  "productionCompanies": ["Stage 6 Films", "Screen Gems", "Subzero Film Entertainment", "Good Chaos"],
   "dateWatched": "2026-01-07",
-  "themesKeywords": ["war","revenge","survival","veteran soldier","relentless pursuit","justice","violence","perseverance","post-war trauma","one-man army"]
+  "themesKeywords": ["war", "revenge", "survival", "veteran soldier", "relentless pursuit", "justice", "violence", "perseverance", "post-war trauma", "one-man army"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "The Home",
   "year": 2025,
-  "genre": ["Horror","Thriller"],
+  "genre": ["Horror", "Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 5,
-  "actors": ["Pete Davidson","John Glover","Mugga","Adam Cantor","Bruce Altman","Denise Burse","Stuart Rudin","Ethan Phillips","Nathalie Schmidt","Mary Beth Peil","Victor Williams","Marilee Talkington","Jessica Hecht","Michael Donaldson","Cali DeMonaco","Linder Sutton","Jagger Nelson","Juliet Huddy"],
+  "actors": ["Pete Davidson", "John Glover", "Mugga", "Adam Cantor", "Bruce Altman", "Denise Burse", "Stuart Rudin", "Ethan Phillips", "Nathalie Schmidt", "Mary Beth Peil", "Victor Williams", "Marilee Talkington", "Jessica Hecht", "Michael Donaldson", "Cali DeMonaco", "Linder Sutton", "Jagger Nelson", "Juliet Huddy"],
   "directors": ["James DeMonaco"],
-  "writers": ["James DeMonaco","Adam Canto"],
-  "productionCompanies": ["Miramax","BlockFilm","Man in a Tree"],
+  "writers": ["James DeMonaco", "Adam Canto"],
+  "productionCompanies": ["Miramax", "BlockFilm", "Man in a Tree"],
   "dateWatched": "2026-01-19",
-  "themesKeywords": ["nursing home","secret society","body horror","cabal","missing sibling","kidnapping","essence stealing","immortality obsession","elder abuse"]
+  "themesKeywords": ["nursing home", "secret society", "body horror", "cabal", "missing sibling", "kidnapping", "essence stealing", "immortality obsession", "elder abuse"]
 },
 {
   "hasReview": false,
@@ -580,27 +594,27 @@
   "genre": ["Horror"],
   "bearHandsRating": 5,
   "hubbyBearRating": 5,
-  "actors": ["Josh Hutcherson","Matthew Lillard","Elizabeth Lail","Mary Stuart Masterson","Kevin Foster","Kat Conner Sterling","Piper Rubio"],
+  "actors": ["Josh Hutcherson", "Matthew Lillard", "Elizabeth Lail", "Mary Stuart Masterson", "Kevin Foster", "Kat Conner Sterling", "Piper Rubio"],
   "directors": ["Emma Tammi"],
-  "writers": ["Scott Cawthon","Emma Tammi","Seth Cuddeback"],
-  "productionCompanies": ["Blumhouse Productions","Striker Entertainment"],
+  "writers": ["Scott Cawthon", "Emma Tammi", "Seth Cuddeback"],
+  "productionCompanies": ["Blumhouse Productions", "Striker Entertainment"],
   "dateWatched": "2025-01-17",
-  "themesKeywords": ["haunted animatronics","kids place","child disappearances","family tragedy","sequel", "stupid kid"]
+  "themesKeywords": ["haunted animatronics", "kids place", "child disappearances", "family tragedy", "sequel", "stupid kid"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Tangerine",
   "year": 2015,
-  "genre": ["Comedy","Drama", "LGBT"],
+  "genre": ["Comedy", "Drama", "LGBT"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "actors": ["Kitana Kiki Rodriguez","Mya Taylor","Karren Karagulian","James Ransone","Mickey O'Hagan","Alla Tumanian","Clu Gulager"],
+  "actors": ["Kitana Kiki Rodriguez", "Mya Taylor", "Karren Karagulian", "James Ransone", "Mickey O'Hagan", "Alla Tumanian", "Clu Gulager"],
   "directors": ["Sean Baker"],
-  "writers": ["Sean Baker","Chris Bergoch"],
+  "writers": ["Sean Baker", "Chris Bergoch"],
   "productionCompanies": ["Duplass Brothers Productions"],
   "dateWatched": "2026-01-17",
-  "themesKeywords": ["friendship","transgender identity","sex work","Christmas Eve","urban life","LGBTQ","prostitution","loyalty", "infidelity","taxi driver"]
+  "themesKeywords": ["friendship", "transgender identity", "sex work", "Christmas Eve", "urban life", "LGBTQ", "prostitution", "loyalty", "infidelity", "taxi driver"]
 },
 {
   "hasReview": false,
@@ -610,42 +624,42 @@
   "genre": ["Comedy"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "actors": ["Thomasin McKenzie","Ben Radcliffe","Katherine Waterston","Emma Laird","Tom Goodman-Hill","Anna Maxwell Martin","Sue Johnston","Tom Felton","Damian Lewis"],
+  "actors": ["Thomasin McKenzie", "Ben Radcliffe", "Katherine Waterston", "Emma Laird", "Tom Goodman-Hill", "Anna Maxwell Martin", "Sue Johnston", "Tom Felton", "Damian Lewis"],
   "directors": ["Jim O'Hanlon"],
-  "writers": ["Steve Dawson","Andrew Dawson","Tim Inman","Jimmy Carr","Patrick Carr"],
-  "productionCompanies": ["Elysian Film Group","Archery Pictures","Two & Two Pictures"],
+  "writers": ["Steve Dawson", "Andrew Dawson", "Tim Inman", "Jimmy Carr", "Patrick Carr"],
+  "productionCompanies": ["Elysian Film Group", "Archery Pictures", "Two & Two Pictures"],
   "dateWatched": "2026-01-10",
-  "themesKeywords": ["British aristocracy","class satire","wedding chaos","inheritance","romantic entanglements","murder mystery","social hierarchy","Downton Abbey parody", "slapstick"]
+  "themesKeywords": ["British aristocracy", "class satire", "wedding chaos", "inheritance", "romantic entanglements", "murder mystery", "social hierarchy", "Downton Abbey parody", "slapstick"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Predator: Badlands",
   "year": 2025,
-  "genre": ["Action","Sci-Fi"],
+  "genre": ["Action", "Sci-Fi"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "actors": ["Elle Fanning","Dimitrius Schuster-Koloamatangi","Ravi Narayan","Chris Terhune","Michael Homik","Stefan Grube","Reuben de Jong","Alison Wright","Matt Duffer","Ross Duffer"],
+  "actors": ["Elle Fanning", "Dimitrius Schuster-Koloamatangi", "Ravi Narayan", "Chris Terhune", "Michael Homik", "Stefan Grube", "Reuben de Jong", "Alison Wright", "Matt Duffer", "Ross Duffer"],
   "directors": ["Dan Trachtenberg"],
-  "writers": ["Patrick Aison","Dan Trachtenberg","Jim Thomas"],
-  "productionCompanies": ["Lawrence Gordon Productions","Davis Entertainment","Toberoff Entertainment","20th Century Studios", "Disney"],
+  "writers": ["Patrick Aison", "Dan Trachtenberg", "Jim Thomas"],
+  "productionCompanies": ["Lawrence Gordon Productions", "Davis Entertainment", "Toberoff Entertainment", "20th Century Studios", "Disney"],
   "dateWatched": "2026-01-10",
-  "themesKeywords": ["Yautja","hunting","survival","hostile planet","coming of age","honor","family conflict", "android", "cute side kick", "corporate agenda"]
+  "themesKeywords": ["Yautja", "hunting", "survival", "hostile planet", "coming of age", "honor", "family conflict", "android", "cute side kick", "corporate agenda"]
 },
 {
   "hasReview": false,
   "reviewLink": null,
   "title": "Trap House",
   "year": 2025,
-  "genre": ["Action","Thriller"],
+  "genre": ["Action", "Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 6,
-  "actors": ["Dave Bautista","Jack Champion","Sophia Lillis","Tony Dalton","Whitney Peak","Inde Navarrette","Zaire Adams","Kate del Castillo","Bobby Cannavale","Blu del Barrio"],
+  "actors": ["Dave Bautista", "Jack Champion", "Sophia Lillis", "Tony Dalton", "Whitney Peak", "Inde Navarrette", "Zaire Adams", "Kate del Castillo", "Bobby Cannavale", "Blu del Barrio"],
   "directors": ["Michael Dowse"],
-  "writers": ["Gary Scott Thompson","Tom O'Connor"],
-  "productionCompanies": ["Signature","Scott Free","Dogbone","828 Productions","Capstone Pictures"],
+  "writers": ["Gary Scott Thompson", "Tom O'Connor"],
+  "productionCompanies": ["Signature", "Scott Free", "Dogbone", "828 Productions", "Capstone Pictures"],
   "dateWatched": "2026-01-04",
-  "themesKeywords": ["DEA","undercover operation","drug cartel","crime","betrayal", "kids outsmarting parents"]
+  "themesKeywords": ["DEA", "undercover operation", "drug cartel", "crime", "betrayal", "kids outsmarting parents"]
 },
 {
   "hasReview": false,
@@ -857,17 +871,17 @@
 },
 {
   "hasReview": false,
-"title": "The Assistant",
-"year": 2019,
-"genre": ["Drama", "Arthouse"],
-"bearHandsRating": 5,
-"hubbyBearRating": 5,
-"actors": ["Julia Garner", "Matthew Macfadyen", "Kristine Froseth", "Makenzie Leigh", "Noah Robbins", "Jon Orsini", "Alexander Chaplin", "Jay O. Sanders"],
-"directors": ["Kitty Green"],
-"writers": ["Kitty Green"],
-"productionCompanies": ["Kitty Green", "James Schamus", "Scott Macaulay", "Paul Mezey", "Pieter-Jan Brugge", "Greta Gerwig", "Symbolic Exchange", "Forensic Films", "Killer Films", "Bleecker Street"],
-"dateWatched": "2025-11-22",
-"themesKeywords": ["too real", "toxic workplace", "abuse of power", "whistleblower", "quiet horror", "moral dilemma", "New York office", "captivatively boring"]
+  "title": "The Assistant",
+  "year": 2019,
+  "genre": ["Drama", "Arthouse"],
+  "bearHandsRating": 5,
+  "hubbyBearRating": 5,
+  "actors": ["Julia Garner", "Matthew Macfadyen", "Kristine Froseth", "Makenzie Leigh", "Noah Robbins", "Jon Orsini", "Alexander Chaplin", "Jay O. Sanders"],
+  "directors": ["Kitty Green"],
+  "writers": ["Kitty Green"],
+  "productionCompanies": ["Kitty Green", "James Schamus", "Scott Macaulay", "Paul Mezey", "Pieter-Jan Brugge", "Greta Gerwig", "Symbolic Exchange", "Forensic Films", "Killer Films", "Bleecker Street"],
+  "dateWatched": "2025-11-22",
+  "themesKeywords": ["too real", "toxic workplace", "abuse of power", "whistleblower", "quiet horror", "moral dilemma", "New York office", "captivatively boring"]
 },
 {
   "hasReview": false,
@@ -894,7 +908,7 @@
   "actors": ["Julia Butters", "Jacob Tremblay", "Taylor Schilling", "Martin Freeman"],
   "directors": ["Robert Budreau"],
   "writers": ["Michael Burgner"],
-  "productionCompanies": ["Jennifer Davisson","Michael Hampton","Robert Budreau","William G. Santor","Doug Murray","Ryan Reaney","Appian Way Productions","Lumanity Productions","Productivity Media"],
+  "productionCompanies": ["Jennifer Davisson", "Michael Hampton", "Robert Budreau", "William G. Santor", "Doug Murray", "Ryan Reaney", "Appian Way Productions", "Lumanity Productions", "Productivity Media"],
   "dateWatched": "2025-11-08",
   "themesKeywords": ["witch", "Great Depression", "family secrets", "rural isolation"]
 },
@@ -909,7 +923,7 @@
   "actors": ["Lily Franky", "Sakura Ando", "Mayu Matsuoka", "Jyo Kairi", "Miyu Sasaki", "Kirin Kiki", "producer: Kaoru Matsuzaki, Akihiro Yamauchi, Hijiri Taguchi"],
   "directors": ["Hirokazu Kore-eda"],
   "writers": ["Hirokazu Kore-eda"],
-  "productionCompanies": ["AOI Promotion","Fuji Television Network","Gaga", "Hirokazu Kore-eda", "Matsuzaki Kaoru","Yose Akihiko", "Taguchi Hijiri"],
+  "productionCompanies": ["AOI Promotion", "Fuji Television Network", "Gaga", "Hirokazu Kore-eda", "Matsuzaki Kaoru", "Yose Akihiko", "Taguchi Hijiri"],
   "dateWatched": "2025-11-04",
   "themesKeywords": ["Magnolia Pictures", "family", "poverty", "chosen family", "shoplifting", "social invisibility", "japanese"]
 },
@@ -928,19 +942,8 @@
   "themesKeywords": ["Blumhouse", "psychic", "haunted camp", "serial killer", "child abuse"]
 },
 {
-  
-"hasReview": true,
-"reviews": [
-  {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.iambearhands.com/movie-reviews/the-long-walk-2025-bh"
-  },
-  {
-    "reviewedBy": "HB",
-    "reviewLink": "https://www.iambearhands.com/movie-reviews/the-long-walk-2025-hb"
-  }
-],
-
+  "hasReview": true,
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.iambearhands.com/movie-reviews/the-long-walk-2025-bh"},{"reviewedBy":"HB","reviewLink":"https://www.iambearhands.com/movie-reviews/the-long-walk-2025-hb"}],
   "title": "The Long Walk",
   "year": 2025,
   "genre": ["Drama", "Dystopian", "Coming-of-Age"],
@@ -1117,12 +1120,7 @@
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.iambearhands.com/movie-reviews/the-conjuring-last-rites-2025-bh"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.iambearhands.com/movie-reviews/the-conjuring-last-rites-2025-bh"}],
   "title": "The Conjuring: Last Rites",
   "year": 2025,
   "genre": ["Horror"],
@@ -1182,12 +1180,7 @@
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.iambearhands.com/movie-reviews/dangerous-animals-2025-bh"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.iambearhands.com/movie-reviews/dangerous-animals-2025-bh"}],
   "title": "Dangerous Animals",
   "year": 2025,
   "genre": ["Thriller"],
@@ -1223,11 +1216,11 @@
   "genre": ["Thriller", "Slasher"],
   "bearHandsRating": 4,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-09-27",
+  "actors": ["Madelyn Cline", "Chase Sui Wonders", "Jonah Hauer-King", "Tyriq Withers", "Sarah Pidgeon", "Billy Campbell", "Freddie Prinze Jr.", "Jennifer Love Hewitt", "Gabbriette Bechtel", "Austin Nichols", "Joshua Orpin", "Georgia Flood"],
   "directors": ["Jennifer Kaytin Robinson"],
   "writers": ["Leah McKendrick", "Jennifer Kaytin Robinson"],
-  "actors": ["Madelyn Cline", "Chase Sui Wonders", "Jonah Hauer-King", "Tyriq Withers", "Sarah Pidgeon", "Billy Campbell", "Freddie Prinze Jr.", "Jennifer Love Hewitt", "Gabbriette Bechtel", "Austin Nichols", "Joshua Orpin", "Georgia Flood"],
   "productionCompanies": ["Neal H. Moritz", "Karina Rahardja", "Jennifer Kaytin Robinson", "Jackie Shenoo", "Columbia Pictures", "Screen Gems", "Original Film"],
+  "dateWatched": "2025-09-27",
   "themesKeywords": ["revenge", "summer pact", "returning cast", "slasher revival", "coastal town"]
 },
 {
@@ -1238,11 +1231,11 @@
   "genre": ["Horror", "Mystery"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-09-26",
+  "actors": ["Josh Brolin", "Julia Garner", "Alden Ehrenreich", "Austin Abrams", "Cary Christopher", "Toby Huss", "Benedict Wong", "Amy Madigan", "Sara Paxton", "Justin Long", "June Diane Raphael", "Whitmer Thomas", "Callie Schuttera", "Scarlett Sher", "Luke Speakman", "Clayton Farris"],
   "directors": ["Zach Cregger"],
   "writers": ["Zach Cregger"],
-  "actors": ["Josh Brolin", "Julia Garner", "Alden Ehrenreich", "Austin Abrams", "Cary Christopher", "Toby Huss", "Benedict Wong", "Amy Madigan", "Sara Paxton", "Justin Long", "June Diane Raphael", "Whitmer Thomas", "Callie Schuttera", "Scarlett Sher", "Luke Speakman", "Clayton Farris"],
   "productionCompanies": ["Zach Cregger", "Roy Lee", "J.D. Lifshitz", "Raphael Margules", "Vertigo Entertainment", "BoulderLight Pictures", "New Line Cinema", "Warner Bros. Pictures"],
+  "dateWatched": "2025-09-26",
   "themesKeywords": ["mysterious disappearance", "kidnapping", "multi-perspective narrative", "witch", "New Line Cinema", "mind control"]
 },
 {
@@ -1253,11 +1246,11 @@
   "genre": ["Comedy", "Action"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-09-21",
+  "actors": ["Liam Neeson", "Pamela Anderson", "Paul Walter Hauser", "Danny Huston", "CCH Pounder", "Kevin Durand", "Liza Koshy", "Eddie Yu", "Michael Beasley", "Moses Jones", "Chase Steven Anderson", "Cody Rhodes", "Busta Rhymes", "Eddie DuPriest", "Carl Gilliard", "Elliott Grey", "Wilbur Fitzgerald", "Jon Anik"],
   "directors": ["Akiva Schaffer"],
   "writers": ["Dan Gregor", "Doug Mand", "Akiva Schaffer"],
-  "actors": ["Liam Neeson", "Pamela Anderson", "Paul Walter Hauser", "Danny Huston", "CCH Pounder", "Kevin Durand", "Liza Koshy", "Eddie Yu", "Michael Beasley", "Moses Jones", "Chase Steven Anderson", "Cody Rhodes", "Busta Rhymes", "Eddie DuPriest", "Carl Gilliard", "Elliott Grey", "Wilbur Fitzgerald", "Jon Anik"],
   "productionCompanies": ["Seth MacFarlane", "Erica Huggins", "Akiva Schaffer", "Dan Gregor", "Doug Mand", "Fuzzy Door Productions", "Paramount Pictures"],
+  "dateWatched": "2025-09-21",
   "themesKeywords": ["spoof", "bumbling detective", "Police Squad", "slapstick", "parody", "nostalgia reboot", "deadpan humor"]
 },
 {
@@ -1268,11 +1261,11 @@
   "genre": ["Documentary"],
   "bearHandsRating": 6,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-09-20",
+  "actors": ["Jayne Mansfield", "Mariska Hargitay", "Zoltan Hargitay", "Mickey Hargitay Jr.", "Jayne Marie Mansfield", "Ellen Hargitay", "Raymond Strait", "Tony Cimber", "Nelson Sardelli", "Giovanna Sardelli", "Pietra Sardelli", "Peter Hermann", "Sam Brody", "Matt Cimber", "Joyce Davidson", "Sabin Gray", "Merv Griffin"],
   "directors": ["Mariska Hargitay"],
   "writers": ["n/a"],
-  "actors": ["Jayne Mansfield", "Mariska Hargitay", "Zoltan Hargitay", "Mickey Hargitay Jr.", "Jayne Marie Mansfield", "Ellen Hargitay", "Raymond Strait", "Tony Cimber", "Nelson Sardelli", "Giovanna Sardelli", "Pietra Sardelli", "Peter Hermann", "Sam Brody", "Matt Cimber", "Joyce Davidson", "Sabin Gray", "Merv Griffin"],
   "productionCompanies": ["Mariska Hargitay", "Trish Adlesic", "Lauran Bromley", "Melissa Robyn Glassman", "Steven Bennett", "J.D. Marlow", "Mighty Entertainment", "HBO Documentary Films"],
+  "dateWatched": "2025-09-20",
   "themesKeywords": ["Hollywood icon", "family tragedy", "tragic death", "1960s", "family legacy", "celebrity biography"]
 },
 {
@@ -1283,31 +1276,26 @@
   "genre": ["Action"],
   "bearHandsRating": 8,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-09-20",
+  "actors": ["Ana de Armas", "Keanu Reeves", "Ian McShane", "Anjelica Huston", "Gabriel Byrne", "Catalina Sandino Moreno", "Norman Reedus", "Lance Reddick", "Sharon Duncan-Brewster", "David Castaneda", "Victoria Comte", "Robert Maaser", "Sooyoung Choi", "Park Jung Doo-hong", "Anne Parillaud", "Marc Cram"],
   "directors": ["Len Wiseman"],
   "writers": ["Shay Hatten", "Derek Kolstad"],
-  "actors": ["Ana de Armas", "Keanu Reeves", "Ian McShane", "Anjelica Huston", "Gabriel Byrne", "Catalina Sandino Moreno", "Norman Reedus", "Lance Reddick", "Sharon Duncan-Brewster", "David Castaneda", "Victoria Comte", "Robert Maaser", "Sooyoung Choi", "Park Jung Doo-hong", "Anne Parillaud", "Marc Cram"],
   "productionCompanies": ["Basil Iwanyk", "Erica Lee", "Chad Stahelski", "Thunder Road Films", "87Eleven Entertainment", "Summit Entertainment", "Lionsgate"],
+  "dateWatched": "2025-09-20",
   "themesKeywords": ["John Wick", "revenge", "assassin", "gun fu", "fight choreography"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.imdb.com/title/tt13652286/"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.imdb.com/title/tt13652286/"}],
   "title": "Superman",
   "year": 2025,
   "genre": ["Action", "Superhero"],
   "bearHandsRating": 10,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-09-19",
+  "actors": ["David Corenswet", "Alan Tudyk", "Grace Chan", "Bradley Cooper", "Angela Sarafyan", "Michael Rooker", "Pom Klementieff", "Maria Gabriela de Faria", "Sara Sampaio", "Tatiana Piper", "Stephen Blackehart", "Giovannie Cruz", "Bonnie Discepolo", "Terence Rosemore", "Natasha Halevi", "Adriana Leonard", "Paul Kim", "Larry Chin", "Jonah Lees"],
   "directors": ["James Gunn"],
   "writers": ["James Gunn", "Jerry Siegel", "Joe Shuster"],
-  "actors": ["David Corenswet", "Alan Tudyk", "Grace Chan", "Bradley Cooper", "Angela Sarafyan", "Michael Rooker", "Pom Klementieff", "Maria Gabriela de Faria", "Sara Sampaio", "Tatiana Piper", "Stephen Blackehart", "Giovannie Cruz", "Bonnie Discepolo", "Terence Rosemore", "Natasha Halevi", "Adriana Leonard", "Paul Kim", "Larry Chin", "Jonah Lees"],
   "productionCompanies": ["James Gunn", "Peter Safran", "DC Studios", "Troll Court Entertainment", "The Safran Company", "Warner Bros. Pictures"],
+  "dateWatched": "2025-09-19",
   "themesKeywords": ["DC Universe", "reboot", "social commentary", "media warfare", "institutional distrust"]
 },
 {
@@ -1318,51 +1306,41 @@
   "genre": ["Action", "Comedy"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-09-19",
+  "actors": ["Josh Hartnett", "Charithra Chandran", "Katee Sackhoff", "Julian Kostov", "Marko Zaror", "JuJu Chan Szeto", "Danny Ashok", "Garrett Jyuddah Jaymes", "Willem van der Vegt", "Sanjeev Kohli", "Declan Baxter", "Sarah Lam", "Iren Bordan", "Attila arpa", "Nora Trokan", "Balint Adorjani", "Katrina Anne Ward"],
   "directors": ["James Madigan"],
   "writers": ["Brooks McLaren", "D.J. Cotrona"],
-  "actors": ["Josh Hartnett", "Charithra Chandran", "Katee Sackhoff", "Julian Kostov", "Marko Zaror", "JuJu Chan Szeto", "Danny Ashok", "Garrett Jyuddah Jaymes", "Willem van der Vegt", "Sanjeev Kohli", "Declan Baxter", "Sarah Lam", "Iren Bordan", "Attila arpa", "Nora Trokan", "Balint Adorjani", "Katrina Anne Ward"],
   "productionCompanies": ["Basil Iwanyk", "Erica Lee", "Chris Milburn", "Tai Duncan", "Thunder Road Films", "Asbury Park Productions", "Sky Cinema", "Vertical Entertainment"],
+  "dateWatched": "2025-09-19",
   "themesKeywords": ["single location", "airplane", "rogue agent", "stylized violence", "campy", "over-the-top"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.iambearhands.com/movie-reviews/28-years-later-2025-bh"
-    }
-  ],
-    "title": "28 Years Later",
-    "year": 2025,
-    "genre": ["Post-Apocalyptic", "Horror"],
-    "bearHandsRating": 5,
-    "hubbyBearRating": 3,
-    "dateWatched": "2025-09-18",
-    "directors": ["Danny Boyle"],
-    "writers": ["Alex Garland"],
-    "actors": ["Jodie Comer", "Aaron Taylor-Johnson", "Jack O'Connell", "Alfie Williams", "Ralph Fiennes", "Rocco Haynes", "Haley Flaherty", "Harriet Taylor", "Hannah Allan-Robertson", "Annabelle Graham", "Olivia Morley", "Theadora Rawlings", "Darcie Smith", "Isla Vickers"],
-    "productionCompanies": ["Danny Boyle", "Alex Garland", "Andrew Macdonald", "Peter Rice", "Bernie Bellew", "Cillian Murphy", "DNA Films", "Decibel Films", "Columbia Pictures", "TSG Entertainment"],
-    "themesKeywords": ["rage virus", "zombies", "British Isles"]
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.iambearhands.com/movie-reviews/28-years-later-2025-bh"}],
+  "title": "28 Years Later",
+  "year": 2025,
+  "genre": ["Post-Apocalyptic", "Horror"],
+  "bearHandsRating": 5,
+  "hubbyBearRating": 3,
+  "actors": ["Jodie Comer", "Aaron Taylor-Johnson", "Jack O'Connell", "Alfie Williams", "Ralph Fiennes", "Rocco Haynes", "Haley Flaherty", "Harriet Taylor", "Hannah Allan-Robertson", "Annabelle Graham", "Olivia Morley", "Theadora Rawlings", "Darcie Smith", "Isla Vickers"],
+  "directors": ["Danny Boyle"],
+  "writers": ["Alex Garland"],
+  "productionCompanies": ["Danny Boyle", "Alex Garland", "Andrew Macdonald", "Peter Rice", "Bernie Bellew", "Cillian Murphy", "DNA Films", "Decibel Films", "Columbia Pictures", "TSG Entertainment"],
+  "dateWatched": "2025-09-18",
+  "themesKeywords": ["rage virus", "zombies", "British Isles"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.imdb.com/title/tt13652286/"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.imdb.com/title/tt13652286/"}],
   "title": "Jurassic World Rebirth",
   "year": 2025,
   "genre": ["Adventure", "Sci-Fi"],
   "bearHandsRating": 6,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-09-17",
+  "actors": ["Scarlett Johansson", "Mahershala Ali", "Jonathan Bailey", "Rupert Friend", "Manuel Garcia-Rulfo", "Luna Blaise", "David Iacono", "Philippine Velge", "Sylvain LeClerc", "Ed Skrein", "Adam Loxley Williams", "Niamh Finlay", "Julian Edgar", "Lucy Thackeray"],
   "directors": ["Gareth Edwards"],
   "writers": ["David Koepp", "Michael Crichton"],
-  "actors": ["Scarlett Johansson", "Mahershala Ali", "Jonathan Bailey", "Rupert Friend", "Manuel Garcia-Rulfo", "Luna Blaise", "David Iacono", "Philippine Velge", "Sylvain LeClerc", "Ed Skrein", "Adam Loxley Williams", "Niamh Finlay", "Julian Edgar", "Lucy Thackeray"],
   "productionCompanies": ["Frank Marshall", "Patrick Crowley", "Gareth Edwards", "Amblin Entertainment", "Perfect World Pictures", "Universal Pictures"],
+  "dateWatched": "2025-09-17",
   "themesKeywords": ["mutant dinosaurs"]
 },
 {
@@ -1373,11 +1351,11 @@
   "genre": ["Drama", "Thriller"],
   "bearHandsRating": 4,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-09-17",
+  "actors": ["Jack Quaid", "Jeffrey Dean Morgan", "Britt Baron", "Zoe Winters", "Will Brill", "David Pittu", "Danny Wolohan", "Ben Rappaport", "Kelli Barrett", "Michael Chernus"],
   "directors": ["David M. Rosenthal"],
   "writers": ["Ross Partridge"],
-  "actors": ["Jack Quaid", "Jeffrey Dean Morgan", "Britt Baron", "Zoe Winters", "Will Brill", "David Pittu", "Danny Wolohan", "Ben Rappaport", "Kelli Barrett", "Michael Chernus"],
   "productionCompanies": ["David M. Rosenthal", "Ross Partridge", "Anonymous Content", "Black Bear Pictures", "Netflix"],
+  "dateWatched": "2025-09-17",
   "themesKeywords": ["mental illness", "emotional trauma", "unreliable narrator"]
 },
 {
@@ -1388,11 +1366,11 @@
   "genre": ["Adventure", "Comedy"],
   "bearHandsRating": null,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-09-14",
+  "actors": ["Thandiwe Newton", "Steve Zahn", "Paul Rudd", "Jack Black", "Daniela Melchior", "Ione Skye", "Ben Lawson", "Selton Mello", "Santiago Braga", "Renee Herbert", "Yasmin Kassim", "Aimee Bah", "Cal Giardina", "Jack Waters", "Matt Aristizabal", "Diego Arnary", "Sebastian Sero", "Rui Ricardo Diaz"],
   "directors": ["Tom Gormican"],
   "writers": ["Kevin Etten", "Tom Gormican"],
-  "actors": ["Thandiwe Newton", "Steve Zahn", "Paul Rudd", "Jack Black", "Daniela Melchior", "Ione Skye", "Ben Lawson", "Selton Mello", "Santiago Braga", "Renee Herbert", "Yasmin Kassim", "Aimee Bah", "Cal Giardina", "Jack Waters", "Matt Aristizabal", "Diego Arnary", "Sebastian Sero", "Rui Ricardo Diaz"],
   "productionCompanies": ["Tom Gormican", "Kevin Etten", "Brad Fuller", "Andrew Form", "Samson Mucke", "Columbia Pictures", "Fully Formed Entertainment", "Sony Pictures Releasing"],
+  "dateWatched": "2025-09-14",
   "themesKeywords": ["remake", "jungle survival"]
 },
 {
@@ -1403,11 +1381,11 @@
   "genre": ["Drama", "Horror"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-09-12",
+  "actors": ["Miles Caton", "Saul Williams", "Andrene Ward-Hammond", "Jack O'Connell", "Michael B. Jordan", "Hailee Steinfeld", "Jayme Lawson", "Delroy Lindo", "Omar Benson Miller", "Tenaj L. Jackson", "Li Jun Li", "Helena Hu", "Dave Maldonado", "Aadyn Encalarde", "Terry Ja'Quan Monroe-Henderson", "Lucy Thackeray"],
   "directors": ["Ryan Coogler"],
   "writers": ["Ryan Coogler"],
-  "actors": ["Miles Caton", "Saul Williams", "Andrene Ward-Hammond", "Jack O'Connell", "Michael B. Jordan", "Hailee Steinfeld", "Jayme Lawson", "Delroy Lindo", "Omar Benson Miller", "Tenaj L. Jackson", "Li Jun Li", "Helena Hu", "Dave Maldonado", "Aadyn Encalarde", "Terry Ja'Quan Monroe-Henderson", "Lucy Thackeray"],
   "productionCompanies": ["Ryan Coogler", "Zinzi Coogler", "Sev Ohanian", "Ludwig Göransson", "Proximity Media", "Domain Entertainment", "Warner Bros. Pictures"],
+  "dateWatched": "2025-09-12",
   "themesKeywords": ["twins", "vampirer", "southern", "period setting"]
 },
 {
@@ -1418,11 +1396,11 @@
   "genre": ["Action", "Dark Comedy"],
   "bearHandsRating": 8,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-09-11",
+  "actors": ["Jack Quaid", "Amber Midthunder", "Ray Nicholson", "Jacob Batalon", "Betty Gabriel", "Matt Walsh", "Conrad Kemp", "Evan Hengst", "Craig Jackson", "Lou Beatty Jr.", "Garth Collins", "Tristan de Beer", "Jessica Leigh Stanley", "Chioma Antoinette Umeala", "Margot Wood", "Dylan Skews", "Keeno Lee Hector", "Maria Vos"],
   "directors": ["Dan Berk", "Robert Olsen"],
   "writers": ["Lars Jacobson"],
-  "actors": ["Jack Quaid", "Amber Midthunder", "Ray Nicholson", "Jacob Batalon", "Betty Gabriel", "Matt Walsh", "Conrad Kemp", "Evan Hengst", "Craig Jackson", "Lou Beatty Jr.", "Garth Collins", "Tristan de Beer", "Jessica Leigh Stanley", "Chioma Antoinette Umeala", "Margot Wood", "Dylan Skews", "Keeno Lee Hector", "Maria Vos"],
   "productionCompanies": ["Drew Simon", "Tory Tunnell", "Joby Harold", "Sam Speiser", "Matt Schwartz", "Julian Rosenberg", "Infrared Pictures", "Safehouse Pictures", "Circle of Confusion", "Paramount Pictures"],
+  "dateWatched": "2025-09-11",
   "themesKeywords": ["CIPA disorder", "bank robbery", "kidnapping", "one-man army", "dark comedy", "gruesome", "pain immunity", "superhero parody"]
 },
 {
@@ -1433,11 +1411,11 @@
   "genre": ["Action", "Comedy"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-09-07",
+  "actors": ["Ed Helms", "Lil Rel Howery", "Jon Hamm", "Annabelle Wallis", "Jake Johnson", "Isla Fisher", "Hannibal Buress", "Leslie Bibb", "Rashida Jones", "Steve Berg", "Jeremy Renner", "Nora Dunn", "Sebastian Maniscalco", "Thomas Middleditch"],
   "directors": ["Jeff Tomsic"],
   "writers": ["Rob McKittrick", "Mark Steilen", "Russell Adams"],
-  "actors": ["Ed Helms", "Lil Rel Howery", "Jon Hamm", "Annabelle Wallis", "Jake Johnson", "Isla Fisher", "Hannibal Buress", "Leslie Bibb", "Rashida Jones", "Steve Berg", "Jeremy Renner", "Nora Dunn", "Sebastian Maniscalco", "Thomas Middleditch"],
   "productionCompanies": ["Todd Garner", "Mark Steilen", "New Line Cinema", "Broken Road Productions", "Warner Bros. Pictures"],
+  "dateWatched": "2025-09-07",
   "themesKeywords": ["male friendship", "bad ending", "based on true story", "grown-up antics"]
 },
 {
@@ -1448,31 +1426,26 @@
   "genre": ["Drama"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-09-06",
+  "actors": ["Natalie Portman", "Julianne Moore", "Charles Melton", "Chris Tenzis", "Andrea Frankle", "Gabriel Barbosa", "Mikenzie Taylor", "Jocelyn Shelfo", "Elizabeth Yu", "D.W. Moffett", "Cory Michael Smith", "Kelvin Han Yee", "Julie Ivey", "Drew Scheid", "Fatou Jackson", "Hans Obma", "Piper Curda", "Allie McCulloch"],
   "directors": ["Todd Haynes"],
   "writers": ["Samy Burch", "Alex Mechanik"],
-  "actors": ["Natalie Portman", "Julianne Moore", "Charles Melton", "Chris Tenzis", "Andrea Frankle", "Gabriel Barbosa", "Mikenzie Taylor", "Jocelyn Shelfo", "Elizabeth Yu", "D.W. Moffett", "Cory Michael Smith", "Kelvin Han Yee", "Julie Ivey", "Drew Scheid", "Fatou Jackson", "Hans Obma", "Piper Curda", "Allie McCulloch"],
   "productionCompanies": ["Natalie Portman", "Will Ferrell", "Jessica Elbaum", "Christine Vachon", "Pam Koffler", "Sophie Mas", "Grant Johnson", "Killer Films", "Gloria Sanchez Productions", "MountainA", "Netflix"],
+  "dateWatched": "2025-09-06",
   "themesKeywords": ["age-gap relationship", "tabloid scandal", "emotional trauma", "family dynamics", "Savannah setting"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.imdb.com/title/tt13652286/"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.imdb.com/title/tt13652286/"}],
   "title": "The Front Room",
   "year": 2024,
   "genre": ["Horror"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-09-05",
+  "actors": ["Brandy Norwood", "Andrew Burnap", "Kathryn Hunter", "Neal Huff", "David Manis", "Mary Catherine Wright", "Ellen J. Maddow", "Mary Testa", "Mary Morgen McKynzie", "Kerry Flanagan", "Wendy Heagy", "Rueby Wray", "Chasity Orr", "Charlize Orr"],
   "directors": ["Max Eggers", "Sam Eggers"],
   "writers": ["Susan Hill", "Max Eggers", "Sam Eggers"],
-  "actors": ["Brandy Norwood", "Andrew Burnap", "Kathryn Hunter", "Neal Huff", "David Manis", "Mary Catherine Wright", "Ellen J. Maddow", "Mary Testa", "Mary Morgen McKynzie", "Kerry Flanagan", "Wendy Heagy", "Rueby Wray", "Chasity Orr", "Charlize Orr"],
   "productionCompanies": ["Max Eggers", "Sam Eggers", "A24", "Square Peg"],
+  "dateWatched": "2025-09-05",
   "themesKeywords": ["pregnancy", "estranged family", "religious fanaticism", "elderly care horror", "A24"]
 },
 {
@@ -1483,11 +1456,11 @@
   "genre": ["Crime", "Drama", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-09-01",
+  "actors": ["Dennis Quaid", "Jacob Tremblay", "Nick Offerman", "Terry J. Nelson", "Bobby Gilchrist", "Kezia DaCosta", "Megan Mullally", "Ruby Wolf", "Buddy Campbell", "Tommy Kramer", "Jared Carter", "Jennifer Nesbitt-Eck", "Mike L. Thomas", "Cheryl Vanwinkle", "Jason Cochran", "Chris Greene", "Jade Fernandez", "William Sherman"],
   "directors": ["Christian Swegal"],
   "writers": ["Christian Swegal"],
-  "actors": ["Dennis Quaid", "Jacob Tremblay", "Nick Offerman", "Terry J. Nelson", "Bobby Gilchrist", "Kezia DaCosta", "Megan Mullally", "Ruby Wolf", "Buddy Campbell", "Tommy Kramer", "Jared Carter", "Jennifer Nesbitt-Eck", "Mike L. Thomas", "Cheryl Vanwinkle", "Jason Cochran", "Chris Greene", "Jade Fernandez", "William Sherman"],
   "productionCompanies": ["Christian Swegal", "Dennis Quaid", "Nick Offerman", "XYZ Films", "Saban Films", "Thunder Road Pictures"],
+  "dateWatched": "2025-09-01",
   "themesKeywords": ["anti-government extremism", "father-son relationship", "police standoff", "indoctrination", "paranoia", "based on true events", "psychological tension"]
 },
 {
@@ -1498,11 +1471,11 @@
   "genre": ["Action", "Sci-Fi", "Horror", "Dark Comedy"],
   "bearHandsRating": 8,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-08-31",
+  "actors": ["Allison Williams", "Violet McGraw", "Amie Donald", "Jenna Davis", "Brian Jordan Alvarez", "Jen Van Epps", "Ivanna Sakhno", "Aristotle Athari", "Jemaine Clement", "Timm Sharp", "James Gaylyn", "Jacque Drew", "Martin Richard", "Paul Waggott", "Shervonne Grierson", "Omar Al-Sobky", "Ara Raad"],
   "directors": ["Gerard Johnstone"],
   "writers": ["Gerard Johnstone", "Akela Cooper", "James Wan"],
-  "actors": ["Allison Williams", "Violet McGraw", "Amie Donald", "Jenna Davis", "Brian Jordan Alvarez", "Jen Van Epps", "Ivanna Sakhno", "Aristotle Athari", "Jemaine Clement", "Timm Sharp", "James Gaylyn", "Jacque Drew", "Martin Richard", "Paul Waggott", "Shervonne Grierson", "Omar Al-Sobky", "Ara Raad"],
   "productionCompanies": ["Jason Blum", "James Wan", "Allison Williams", "Blumhouse Productions", "Atomic Monster", "Divide/Conquer", "Universal Pictures"],
+  "dateWatched": "2025-08-31",
   "themesKeywords": ["AI ethics", "killer doll", "revenge sequel", "campy"]
 },
 {
@@ -1513,11 +1486,11 @@
   "genre": ["Horror", "Sci-Fi", "Dark Comedy"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-08-30",
+  "actors": ["Allison Williams", "Violet McGraw", "Ronny Chieng", "Amie Donald", "Jenna Davis", "Brian Jordan Alvarez", "Jen Van Epps", "Stephane Garneau-Monten", "Lori Dungey", "Amy Usherwood", "Jack Cassidy", "Michael Saccente", "Kira Josephson", "Renee Lyons", "Millen Baird", "Chelsie Preston Crayford", "Arlo Green"],
   "directors": ["Gerard Johnstone"],
   "writers": ["Akela Cooper", "James Wan"],
-  "actors": ["Allison Williams", "Violet McGraw", "Ronny Chieng", "Amie Donald", "Jenna Davis", "Brian Jordan Alvarez", "Jen Van Epps", "Stephane Garneau-Monten", "Lori Dungey", "Amy Usherwood", "Jack Cassidy", "Michael Saccente", "Kira Josephson", "Renee Lyons", "Millen Baird", "Chelsie Preston Crayford", "Arlo Green"],
   "productionCompanies": ["Jason Blum", "James Wan", "Blumhouse Productions", "Atomic Monster", "Divide/Conquer", "Universal Pictures"],
+  "dateWatched": "2025-08-30",
   "themesKeywords": ["AI companion", "grief and loss", "parenting by proxy", "killer doll", "tech ethics", "corporate pressure", "childhood trauma", "satirical horror", "Chucky homage", "uncanny valley"]
 },
 {
@@ -1528,11 +1501,11 @@
   "genre": ["Superhero", "Action", "Comedy"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-08-29",
+  "actors": ["Florence Pugh", "Sebastian Stan", "Julia Louis-Dreyfus", "David Harbour", "Wyatt Russell", "Lewis Pullman", "Hannah John-Kamen", "Olga Kurylenko", "Geraldine Viswanathan", "Violet McGraw", "Wendell Pierce", "Chris Bauer", "Alexa Swinton", "Eric Lange"],
   "directors": ["Jake Schreier"],
   "writers": ["Eric Pearson", "Joanna Calo", "Kurt Busiek"],
-  "actors": ["Florence Pugh", "Sebastian Stan", "Julia Louis-Dreyfus", "David Harbour", "Wyatt Russell", "Lewis Pullman", "Hannah John-Kamen", "Olga Kurylenko", "Geraldine Viswanathan", "Violet McGraw", "Wendell Pierce", "Chris Bauer", "Alexa Swinton", "Eric Lange"],
   "productionCompanies": ["Kevin Feige", "Marvel Studios", "Walt Disney Studios Motion Pictures"],
+  "dateWatched": "2025-08-29",
   "themesKeywords": ["antihero team-up", "dark pasts", "MCU", "misfits", "super soldier"]
 },
 {
@@ -1543,11 +1516,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 4,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-08-23",
+  "actors": ["Maika Monroe", "Nikolaj Coster-Waldau", "Karl Glusman", "January Jones", "Jamie Foxx", "Paul Johansson", "David Thornton", "Ethan Suplee", "Jonathan Tucker", "Brendan Sexton III", "Garrett Wareing", "Virginia Cassavetes", "Chloe Guy", "Nancy De Mayo", "Dexter Demme"],
   "directors": ["Nick Cassavetes"],
   "writers": ["Boston Teran", "Nick Cassavetes"],
-  "actors": ["Maika Monroe", "Nikolaj Coster-Waldau", "Karl Glusman", "January Jones", "Jamie Foxx", "Paul Johansson", "David Thornton", "Ethan Suplee", "Jonathan Tucker", "Brendan Sexton III", "Garrett Wareing", "Virginia Cassavetes", "Chloe Guy", "Nancy De Mayo", "Dexter Demme"],
   "productionCompanies": ["Michael Mendelsohn", "Don Allen", "Kim H. Winther", "Nick Cassavetes", "Patriot Pictures", "Capstone Studios", "XYZ Films", "Wayward Entertainment"],
+  "dateWatched": "2025-08-23",
   "themesKeywords": ["satanic cult", "kidnapping", "revenge", "vigilante justice", "trauma", "based on novel"]
 },
 {
@@ -1558,11 +1531,11 @@
   "genre": ["Rom-Com", "Slasher"],
   "bearHandsRating": 4,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-08-22",
+  "actors": ["Alex Walker", "Lauren O'Hara", "Latham Gaines", "Olivia Holt", "Ben Black", "Amy L. Workman", "Joseph Wycoff", "Sahil Arora", "Kali Kopae", "Gary Young", "Madeleine McCarthy", "Alaina Wilks", "Kaylim Miller", "Molly Curnow", "Dylan Thuraisingham", "Conor Bowden"],
   "directors": ["Josh Ruben"],
   "writers": ["Phillip Murphy", "Christopher Landon", "Michael Kennedy"],
-  "actors": ["Alex Walker", "Lauren O'Hara", "Latham Gaines", "Olivia Holt", "Ben Black", "Amy L. Workman", "Joseph Wycoff", "Sahil Arora", "Kali Kopae", "Gary Young", "Madeleine McCarthy", "Alaina Wilks", "Kaylim Miller", "Molly Curnow", "Dylan Thuraisingham", "Conor Bowden"],
   "productionCompanies": ["Christopher Landon", "Michael Kennedy", "Josh Ruben", "Blumhouse Productions", "Divide/Conquer", "Universal Pictures"],
+  "dateWatched": "2025-08-22",
   "themesKeywords": ["Valentine's Day", "serial killer", "campy gore", "masked killer"]
 },
 {
@@ -1573,11 +1546,11 @@
   "genre": ["Horror", "Thriller", "Psychological Drama"],
   "bearHandsRating": 4,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-08-17",
+  "actors": ["Beth Dover", "Ato Essandoh", "Dallas Roberts", "Dylan Baker", "Becky Ann Baker", "Dana Millican", "Tim Neff", "Doug Dawson", "D.R. Anderson", "Ta'Rea Campbell", "Faith Clark Doebler", "Corinne Patrick", "Stephen Morton", "John Scott Horton", "Joe Mortimer", "Kevin Kahl Lease", "Tabatha Brooke", "Johnny Cook"],
   "directors": ["Joe Lo Truglio"],
   "writers": ["Joe Lo Truglio"],
-  "actors": ["Beth Dover", "Ato Essandoh", "Dallas Roberts", "Dylan Baker", "Becky Ann Baker", "Dana Millican", "Tim Neff", "Doug Dawson", "D.R. Anderson", "Ta'Rea Campbell", "Faith Clark Doebler", "Corinne Patrick", "Stephen Morton", "John Scott Horton", "Joe Mortimer", "Kevin Kahl Lease", "Tabatha Brooke", "Johnny Cook"],
   "productionCompanies": ["Joe Lo Truglio", "Beth Dover", "Paperclip Ltd.", "Quiver Distribution"],
+  "dateWatched": "2025-08-17",
   "themesKeywords": ["PTSD", "solitude", "wilderness isolation", "hallucinations", "trauma recovery", "psychological unraveling", "indie horror"]
 },
 {
@@ -1588,11 +1561,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-08-16",
+  "actors": ["Katie Featherston", "Micah Sloat", "Mark Fredrichs", "Amber Armstrong", "Ashley Palmer", "Crystal Cartwright", "Spencer Marks", "Randy McDowell", "James Piper"],
   "directors": ["Oren Peli"],
   "writers": ["Oren Peli"],
-  "actors": ["Katie Featherston", "Micah Sloat", "Mark Fredrichs", "Amber Armstrong", "Ashley Palmer", "Crystal Cartwright", "Spencer Marks", "Randy McDowell", "James Piper"],
   "productionCompanies": ["Oren Peli", "Jason Blum", "Blumhouse Productions", "Paramount Pictures"],
+  "dateWatched": "2025-08-16",
   "themesKeywords": ["demonic haunting", "found footage", "low budget horror", "Ouija board", "Blumhouse debut", "cult classic"]
 },
 {
@@ -1603,11 +1576,11 @@
   "genre": ["Superhero"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-08-15",
+  "actors": ["Anthony Mackie", "Harrison Ford", "Danny Ramirez", "Shira Haas", "Carl Lumbly", "Tim Blake Nelson", "Giancarlo Esposito", "Liv Tyler", "Xosha Roquemore", "Johannes Haukur Johannesson", "William Mark McCullough", "Takehiro Hira", "Harsh Nayyar", "Rick Espaillat", "Todd Allen Durkin", "Dustin Lewis"],
   "directors": ["Julius Onah"],
   "writers": ["Rob Edwards", "Malcolm Spellman", "Dalan Musson"],
-  "actors": ["Anthony Mackie", "Harrison Ford", "Danny Ramirez", "Shira Haas", "Carl Lumbly", "Tim Blake Nelson", "Giancarlo Esposito", "Liv Tyler", "Xosha Roquemore", "Johannes Haukur Johannesson", "William Mark McCullough", "Takehiro Hira", "Harsh Nayyar", "Rick Espaillat", "Todd Allen Durkin", "Dustin Lewis"],
   "productionCompanies": ["Kevin Feige", "Nate Moore", "Marvel Studios", "Walt Disney Studios Motion Pictures"],
+  "dateWatched": "2025-08-15",
   "themesKeywords": ["global conspiracy", "political tension", "MCU continuity", "espionage", "villain underdevelopment", "franchise fatigue"]
 },
 {
@@ -1618,11 +1591,11 @@
   "genre": ["Action", "Drama"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-08-10",
+  "actors": ["Kōki", "Nathan Malone", "Tim Roth", "Rory McCann", "Dennis Okwera", "Jamie Michie", "Douglas Russell", "Ian Hanmore", "Sammy Hayman", "Jack Morris", "Bryan Michael Mills", "Jack Lowden", "Kerry Lynn Hamilton", "Alex Macqueen", "Nina Barnett", "Raphaël Thiery", "Takehiro Hira", "Joanne Whalley"],
   "directors": ["John Maclean"],
   "writers": ["John Maclean", "Kate Leys"],
-  "actors": ["Kōki", "Nathan Malone", "Tim Roth", "Rory McCann", "Dennis Okwera", "Jamie Michie", "Douglas Russell", "Ian Hanmore", "Sammy Hayman", "Jack Morris", "Bryan Michael Mills", "Jack Lowden", "Kerry Lynn Hamilton", "Alex Macqueen", "Nina Barnett", "Raphaël Thiery", "Takehiro Hira", "Joanne Whalley"],
   "productionCompanies": ["John Maclean", "Kate Leys", "DMC Film", "BBC Film", "Film4 Productions", "Bleecker Street"],
+  "dateWatched": "2025-08-10",
   "themesKeywords": ["revenge", "samurai training", "martial arts", "crime gang", "stylized violence", "minimal dialouge"]
 },
 {
@@ -1633,11 +1606,11 @@
   "genre": ["Dark Comedy", "Mystery", "Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-08-10",
+  "actors": ["Anna Kendrick", "Blake Lively", "Joshua Satine", "Andrew Rannells", "Jayne Lulu Holmes", "Aparna Nancherla", "Kelly McCormack", "Alex Newell", "Bashir Salahuddin", "Kate Rachesky", "Melanie Neu", "Taylor Ortega", "Sylvia Sakellaridis", "Hilary Belle Walker", "Michele Morrone", "Silvio Caldarozzi"],
   "directors": ["Paul Feig"],
   "writers": ["Darcey Bell", "Jessica Sharzer", "Laeta Kalogridis"],
-  "actors": ["Anna Kendrick", "Blake Lively", "Joshua Satine", "Andrew Rannells", "Jayne Lulu Holmes", "Aparna Nancherla", "Kelly McCormack", "Alex Newell", "Bashir Salahuddin", "Kate Rachesky", "Melanie Neu", "Taylor Ortega", "Sylvia Sakellaridis", "Hilary Belle Walker", "Michele Morrone", "Silvio Caldarozzi"],
   "productionCompanies": ["Paul Feig", "Laura Fischer", "Jessica Sharzer", "Feigco Entertainment", "Lionsgate", "Amazon MGM Studios"],
+  "dateWatched": "2025-08-10",
   "themesKeywords": ["Capri", "wedding", "murder mystery", "female friendship", "sequel", "book tour", "betrayal", "twist"]
 },
 {
@@ -1648,11 +1621,11 @@
   "genre": ["Thriller", "Adventure", "Drama", "Historical"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-08-09",
+  "actors": ["Jude Law", "Ana de Armas", "Vanessa Kirby", "Daniel Brühl", "Sydney Sweeney", "Richard Roxburgh", "Toby Wallace", "Felix Kammerer", "Jonathan Tittel", "Ignacio Gasparini", "Paul Gleeson", "Thiago Moraes", "Tim Ross", "Antonio Alvarez", "Benjamin Gorrono"],
   "directors": ["Ron Howard"],
   "writers": ["Noah Pink", "Ron Howard"],
-  "actors": ["Jude Law", "Ana de Armas", "Vanessa Kirby", "Daniel Brühl", "Sydney Sweeney", "Richard Roxburgh", "Toby Wallace", "Felix Kammerer", "Jonathan Tittel", "Ignacio Gasparini", "Paul Gleeson", "Thiago Moraes", "Tim Ross", "Antonio Alvarez", "Benjamin Gorrono"],
   "productionCompanies": ["Ron Howard", "Brian Grazer", "Imagine Entertainment", "AGC Studios", "Netflix"],
+  "dateWatched": "2025-08-09",
   "themesKeywords": ["Galapagos", "utopian collapse", "philosophical conflict", "ego clash", "post-WWI escapism", "colonial tension", "homesteading"]
 },
 {
@@ -1663,11 +1636,11 @@
   "genre": ["Horror", "Thriller", "Slasher"],
   "bearHandsRating": 1,
   "hubbyBearRating": 1,
-  "dateWatched": "2025-08-09",
+  "actors": ["Thibul Nettle", "Claudia Bonifazio", "Natasha Wanganeen", "Nick Buckland", "Luana Pohe", "Gail Morrison", "Matt Connelly", "Paul Atkins", "Georgia Williams", "Tess O'Flaherty", "Trung Le", "Mark Amar", "Matthew Brice", "Scott King", "Angus Kromer", "Tegan Nottle"],
   "directors": ["Tim Pine"],
   "writers": ["Tim Pine", "Travis Akbar", "Thibul Nettle"],
-  "actors": ["Thibul Nettle", "Claudia Bonifazio", "Natasha Wanganeen", "Nick Buckland", "Luana Pohe", "Gail Morrison", "Matt Connelly", "Paul Atkins", "Georgia Williams", "Tess O'Flaherty", "Trung Le", "Mark Amar", "Matthew Brice", "Scott King", "Angus Kromer", "Tegan Nottle"],
   "productionCompanies": ["Tim Pine", "Travis Akbar", "Thibul Nettle", "Pine Entertainment", "Umbrella Entertainment"],
+  "dateWatched": "2025-08-09",
   "themesKeywords": ["mental asylum", "escaped killer", "night shift horror"]
 },
 {
@@ -1678,11 +1651,11 @@
   "genre": ["Documentary"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-08-03",
+  "actors": ["Dov Charney", "Jonny Makeup", "Carson Giles", "E.J. Merlin", "Michelle Lemay", "Susan Berfield", "Toni Jaramilla", "Fred Armisen", "Beyonce", "Katie Couric", "Ann Curry", "Ana Kasparian"],
   "directors": ["Sally Rose Griffiths"],
   "writers": ["n/a"],
-  "actors": ["Dov Charney", "Jonny Makeup", "Carson Giles", "E.J. Merlin", "Michelle Lemay", "Susan Berfield", "Toni Jaramilla", "Fred Armisen", "Beyonce", "Katie Couric", "Ann Curry", "Ana Kasparian"],
   "productionCompanies": ["Sally Rose Griffiths", "Vice Studios", "Netflix"],
+  "dateWatched": "2025-08-03",
   "themesKeywords": ["fashion industry", "toxic workplace", "cult of personality", "sexual harassment", "corporate downfall", "media spectacle", "employee testimony"]
 },
 {
@@ -1693,11 +1666,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-08-03",
+  "actors": ["Paul Higgins", "Brian Vernel", "Daniel Portman", "Calum Ross", "Anita Vettesse", "James Harkness", "Joanne Thomson"],
   "directors": ["Rodger Griffiths"],
   "writers": ["Rodger Griffiths", "Robert Drummond"],
-  "actors": ["Paul Higgins", "Brian Vernel", "Daniel Portman", "Calum Ross", "Anita Vettesse", "James Harkness", "Joanne Thomson"],
   "productionCompanies": ["Rodger Griffiths", "Creative Scotland", "Great Point Media", "Library Pictures International", "MR. B Films", "Northern Ireland Screen"],
+  "dateWatched": "2025-08-03",
   "themesKeywords": ["fratricide", "abusive father", "Scottish wilderness", "shallow grave", "paranoia", "family trauma", "loyalty unraveling", "gun violence", "flashbacks", "mistrust", "Saban"]
 },
 {
@@ -1708,11 +1681,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-08-02",
+  "actors": ["Steve Zahn", "Timothy Olyphant", "Milla Jovovich", "Kiele Sanchez", "Marley Shelton", "Chris Hemsworth", "Anthony Ruivivar", "Dale Dickey"],
   "directors": ["David Twohy"],
   "writers": ["David Twohy"],
-  "actors": ["Steve Zahn", "Timothy Olyphant", "Milla Jovovich", "Kiele Sanchez", "Marley Shelton", "Chris Hemsworth", "Anthony Ruivivar", "Dale Dickey"],
   "productionCompanies": ["Ryan Kavanaugh", "Mark Canton", "Tucker Tooley", "Robbie Brenner", "Relativity Media", "Rogue Pictures", "QED International", "Universal Pictures"],
+  "dateWatched": "2025-08-02",
   "themesKeywords": ["honeymoon horror", "Hawaiian wilderness", "identity twist"]
 },
 {
@@ -1723,11 +1696,11 @@
   "genre": ["Thriller", "Mystery", "Drama"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-08-01",
+  "actors": ["Michael Douglas", "Sean Bean", "Brittany Murphy", "Skye McCole Bartusiak", "Famke Janssen", "Jennifer Esposito", "Oliver Platt", "Paul Schulze", "Lance Reddick"],
   "directors": ["Gary Fleder"],
   "writers": ["Andrew Klavan", "Anthony Peckham", "Patrick Smith Kelly"],
-  "actors": ["Michael Douglas", "Sean Bean", "Brittany Murphy", "Skye McCole Bartusiak", "Famke Janssen", "Jennifer Esposito", "Oliver Platt", "Paul Schulze", "Lance Reddick"],
   "productionCompanies": ["Arnold Kopelson", "Gary Fleder", "Kopelson Entertainment", "20th Century Fox"],
+  "dateWatched": "2025-08-01",
   "themesKeywords": ["kidnapping", "psychiatrist", "traumatized patient", "time-sensitive rescue", "New York setting", "twist ending"]
 },
 {
@@ -1738,11 +1711,11 @@
   "genre": ["Dark Comedy", "Slasher"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-07-27",
+  "actors": ["Adam Pally", "Rosebud Baker", "Fred Hechinger", "Susan Coyne", "Billy Bryk", "Finn Wolfhard", "D'Pharaoh Woon-A-Tai", "Abby Quinn", "Krista Nazaire", "Matthew Finlan", "Daniel Gravelle", "Julia Doyle", "Julia Lalonde", "Pardis Saremi", "Nicole Cyrille"],
   "directors": ["Billy Bryk", "Finn Wolfhard"],
   "writers": ["Billy Bryk", "Finn Wolfhard"],
-  "actors": ["Adam Pally", "Rosebud Baker", "Fred Hechinger", "Susan Coyne", "Billy Bryk", "Finn Wolfhard", "D'Pharaoh Woon-A-Tai", "Abby Quinn", "Krista Nazaire", "Matthew Finlan", "Daniel Gravelle", "Julia Doyle", "Julia Lalonde", "Pardis Saremi", "Nicole Cyrille"],
   "productionCompanies": ["Billy Bryk", "Finn Wolfhard", "Parts & Labor", "30West", "Altitude Film Distribution"],
+  "dateWatched": "2025-07-27",
   "themesKeywords": ["summer camp", "masked killer", "Gen Z", "slasher parody", "first-time directors", "genre homage"]
 },
 {
@@ -1753,11 +1726,11 @@
   "genre": ["Documentary"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-07-26",
+  "actors": ["Devin Marble", "Larry Poret", "Rebekah Poret", "Ashley", "Kalin", "Jayme Lamm", "Jen Baxter", "Hanna", "Abhi", "Stephen", "Buck Banks", "Brooke Baldwin", "Mary Poret", "Frank Spagnoletti", "Wolf Blitzer", "Anderson Cooper", "Conan O'Brien"],
   "directors": ["James Ross"],
   "writers": ["Matthew Rangecroft"],
-  "actors": ["Devin Marble", "Larry Poret", "Rebekah Poret", "Ashley", "Kalin", "Jayme Lamm", "Jen Baxter", "Hanna", "Abhi", "Stephen", "Buck Banks", "Brooke Baldwin", "Mary Poret", "Frank Spagnoletti", "Wolf Blitzer", "Anderson Cooper", "Conan O'Brien"],
   "productionCompanies": ["James Ross", "Vice Studios", "Netflix"],
+  "dateWatched": "2025-07-26",
   "themesKeywords": ["Carnival Triumph", "sewage failure", "cruise ship disaster", "viral media", "corporate negligence", "PR meltdown"]
 },
 {
@@ -1768,11 +1741,11 @@
   "genre": ["Thriller", "Action"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-07-26",
+  "actors": ["Don Johnson", "Isabelle Fuhrman", "Jack Huston", "James DuMont", "Christopher James Baker", "Manny Galan", "Juvian Marquez", "Anirudh Pisharody", "Jenna Z. Alvarez", "Jason Altman", "Lia Lando", "Ronnie James Hughes"],
   "directors": ["Andy Tennant"],
   "writers": ["Derek Steiner"],
-  "actors": ["Don Johnson", "Isabelle Fuhrman", "Jack Huston", "James DuMont", "Christopher James Baker", "Manny Galan", "Juvian Marquez", "Anirudh Pisharody", "Jenna Z. Alvarez", "Jason Altman", "Lia Lando", "Ronnie James Hughes"],
   "productionCompanies": ["Andy Tennant", "Derek Steiner", "Capstone Studios", "Brickell & Broadbridge International", "Paramount Pictures"],
+  "dateWatched": "2025-07-26",
   "themesKeywords": ["storage facility siege", "precious cargo", "gang infiltration", "locked unit mystery", "low-budget action", "single-location tension"]
 },
 {
@@ -1783,11 +1756,11 @@
   "genre": ["Action", "Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-07-25",
+  "actors": ["Ben Affleck", "Jon Bernthal", "Cynthia Addai-Robinson", "J.K. Simmons", "Allison Robertson", "Daniella Pineda", "Robert Morgan", "Andrew Howard", "Yael Ocasio", "Fernando Chien"],
   "directors": ["Gavin O'Connor"],
   "writers": ["Bill Dubuque"],
-  "actors": ["Ben Affleck", "Jon Bernthal", "Cynthia Addai-Robinson", "J.K. Simmons", "Allison Robertson", "Daniella Pineda", "Robert Morgan", "Andrew Howard", "Yael Ocasio", "Fernando Chien"],
   "productionCompanies": ["Gavin O'Connor", "Mark Williams", "Bill Dubuque", "Warner Bros. Pictures", "Madison Wells", "Electric City Entertainment"],
+  "dateWatched": "2025-07-25",
   "themesKeywords": ["autistic protagonist", "brotherly bond", "government conspiracy", "neurodivergent hero", "action sequel"]
 },
 {
@@ -1798,11 +1771,11 @@
   "genre": ["Drama", "Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-07-24",
+  "actors": ["Richard Gere", "Laura Linney", "Will Patton", "Debra Messing", "Lucinda Jenney", "Alan Bates", "David Eigenberg", "Bob Tracey", "Ron Emanuel", "Yvonne Erickson"],
   "directors": ["Mark Pellington"],
   "writers": ["Richard Hatem", "John A. Keel"],
-  "actors": ["Richard Gere", "Laura Linney", "Will Patton", "Debra Messing", "Lucinda Jenney", "Alan Bates", "David Eigenberg", "Bob Tracey", "Ron Emanuel", "Yvonne Erickson"],
   "productionCompanies": ["Gary W. Goldstein", "Tom Rosenberg", "Gary Lucchesi", "Screen Gems", "Lakeshore Entertainment", "Sony Pictures Entertainment"],
+  "dateWatched": "2025-07-24",
   "themesKeywords": ["paranormal investigation", "prophetic visions", "urban legend"]
 },
 {
@@ -1813,11 +1786,11 @@
   "genre": ["Thriller", "Dark Comedy"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-07-20",
+  "actors": ["Jay Baruchel", "Scott Speedman", "Emily Hampshire", "Anne-Marie Cadieux", "Diane D'Aquila", "Xavier Dolan", "Gary Farmer", "Clara Furey", "Kaniehtiio Horn", "Pat Kiely", "Micheline Lanctôt", "Sean Lu"],
   "directors": ["Jacob Tierney"],
   "writers": ["Jacob Tierney", "Chrystine Brouillet"],
-  "actors": ["Jay Baruchel", "Scott Speedman", "Emily Hampshire", "Anne-Marie Cadieux", "Diane D'Aquila", "Xavier Dolan", "Gary Farmer", "Clara Furey", "Kaniehtiio Horn", "Pat Kiely", "Micheline Lanctôt", "Sean Lu"],
   "productionCompanies": ["Kevin Tierney", "Jacob Tierney", "Kevin DeWalt", "Mark Gingras", "Christina Piovesan", "Alliance Films", "Minds Eye Entertainment", "Foundry Films"],
+  "dateWatched": "2025-07-20",
   "themesKeywords": ["serial killer", "Montreal apartment", "cat obsession", "social awkwardness", "Canadian indie"]
 },
 {
@@ -1828,11 +1801,11 @@
   "genre": ["Animation", "Action", "Sci-Fi"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-07-19",
+  "actors": ["Michael Biehn", "Doug Cockle", "Rick Gonzalez", "Damien C. Haas", "Lauren Holt", "Lindsay LaVanchy", "Jeff Leach", "Cherami Leigh", "Louis Ozawa", "Felix Solis"],
   "directors": ["Dan Trachtenberg", "Joshua Wassung"],
   "writers": ["Micho", "Robert Rutare", "Dan Trachtenberg", "Jim Thomas"],
-  "actors": ["Michael Biehn", "Doug Cockle", "Rick Gonzalez", "Damien C. Haas", "Lauren Holt", "Lindsay LaVanchy", "Jeff Leach", "Cherami Leigh", "Louis Ozawa", "Felix Solis"],
   "productionCompanies": ["Dan Trachtenberg", "Joshua Wassung", "20th Century Studios", "Hulu", "Disney Television Animation"],
+  "dateWatched": "2025-07-19",
   "themesKeywords": ["Predator franchise", "animated anthology", "historical warriors", "Vikings", "samurai", "World War II", "interconnected stories"]
 },
 {
@@ -1843,11 +1816,11 @@
   "genre": ["Action", "Adventure"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-07-18",
+  "actors": ["Tom Holland", "Mark Wahlberg", "Antonio Banderas", "Sophia Ali", "Tati Gabrielle", "Steven Waddington", "Pingi Moli", "Tiernan Jones", "Rudy Pankow"],
   "directors": ["Ruben Fleischer"],
   "writers": ["Rafe Judkins", "Art Marcum", "Matt Holloway"],
-  "actors": ["Tom Holland", "Mark Wahlberg", "Antonio Banderas", "Sophia Ali", "Tati Gabrielle", "Steven Waddington", "Pingi Moli", "Tiernan Jones", "Rudy Pankow"],
   "productionCompanies": ["Charles Roven", "Avi Arad", "Alex Gartner", "Ruben Fleischer", "PlayStation Productions", "Arad Productions", "Atlas Entertainment", "Columbia Pictures"],
+  "dateWatched": "2025-07-18",
   "themesKeywords": ["video game adaptation", "treasure map", "stylized action"]
 },
 {
@@ -1858,11 +1831,11 @@
   "genre": ["Action", "Adventure"],
   "bearHandsRating": 4,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-07-18",
+  "actors": ["RZA", "Russell Crowe", "Lucy Liu", "Rick Yune", "Dave Bautista", "Jamie Chung", "Cung Le", "Byron Mann", "Daniel Wu", "Zhu Zhu"],
   "directors": ["RZA"],
   "writers": ["RZA", "Eli Roth"],
-  "actors": ["RZA", "Russell Crowe", "Lucy Liu", "Rick Yune", "Dave Bautista", "Jamie Chung", "Cung Le", "Byron Mann", "Daniel Wu", "Zhu Zhu"],
   "productionCompanies": ["Marc Abraham", "Eric Newman", "Eli Roth", "RZA", "Strike Entertainment", "Arcade Pictures", "Universal Pictures"],
+  "dateWatched": "2025-07-18",
   "themesKeywords": ["martial arts", "grindhouse style", "Wu-Tang aesthetic", "revenge", "over-the-top violence", "feudal China"]
 },
 {
@@ -1873,11 +1846,11 @@
   "genre": ["Comedy"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-07-13",
+  "actors": ["Keke Palmer", "SZA", "Vanessa Bell Calloway", "Lil Rel Howery", "Katt Williams", "Maude Apatow", "Patrick Cage", "Gabrielle Dennis", "Janelle James", "Amin Joseph", "Keyla Monterroso Mejia", "Joshua David Neal", "Dewayne Perkins", "Aziza Scott", "Rizi Timane", "DomiNque Perry", "Dustin Ybarra"],
   "directors": ["Lawrence Lamont"],
   "writers": ["Syreeta Singleton"],
-  "actors": ["Keke Palmer", "SZA", "Vanessa Bell Calloway", "Lil Rel Howery", "Katt Williams", "Maude Apatow", "Patrick Cage", "Gabrielle Dennis", "Janelle James", "Amin Joseph", "Keyla Monterroso Mejia", "Joshua David Neal", "Dewayne Perkins", "Aziza Scott", "Rizi Timane", "DomiNque Perry", "Dustin Ybarra"],
   "productionCompanies": ["Keke Palmer", "Syreeta Singleton", "Lawrence Lamont", "Hartbeat", "Amazon MGM Studios"],
+  "dateWatched": "2025-07-13",
   "themesKeywords": ["roommate chaos", "rent crisis", "friendship", "eviction", "urban hustle", "buddy dynamics", "Black culture", "celebrity cameos"]
 },
 {
@@ -1888,11 +1861,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-07-12",
+  "actors": ["Meghann Fahy", "Brandon Sklenar", "Violett Beane", "Jacob Robinson", "Reed Diamond", "Gabrielle Ryan", "Sarah McCormack", "Jeffery Self", "Ed Weeks", "Ben Pelletier", "Travis Nelson", "Saoirse Hayden", "Fiona Browne", "Stephanie Karam", "Michael Shea", "Gerry Brauders"],
   "directors": ["Christopher Landon"],
   "writers": ["Jillian Jacobs", "Chris Roach"],
-  "actors": ["Meghann Fahy", "Brandon Sklenar", "Violett Beane", "Jacob Robinson", "Reed Diamond", "Gabrielle Ryan", "Sarah McCormack", "Jeffery Self", "Ed Weeks", "Ben Pelletier", "Travis Nelson", "Saoirse Hayden", "Fiona Browne", "Stephanie Karam", "Michael Shea", "Gerry Brauders"],
   "productionCompanies": ["Jason Blum", "Christopher Landon", "Jillian Jacobs", "Chris Roach", "Blumhouse Productions", "Universal Pictures"],
+  "dateWatched": "2025-07-12",
   "themesKeywords": ["first date", "anonymous threats", "restaurant", "single location", "stalker", "text message terror", "modern whodunnit", "Blumhouse Productions"]
 },
 {
@@ -1903,11 +1876,11 @@
   "genre": ["Fantasy", "Adventure", "Comedy"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-07-11",
+  "actors": ["Matt Damon", "Heath Ledger", "Lena Headey", "Monica Bellucci", "Peter Stormare", "Jonathan Pryce", "Mackenzie Crook", "Richard Ridings", "Roger Ashton-Griffiths", "Anna Rust", "Barbora Lukesova", "Petr Ratimec", "Jeremy Robson", "Radim Kalvoda", "Martin Hofmann", "Josef Pepa Nos", "Miroslav Taborský", "Marika Sarah Prochazkova", "Alena Jakobova", "Rudolf Pellar", "Dana Dohnalova"],
   "directors": ["Terry Gilliam"],
   "writers": ["Ehren Kruger"],
-  "actors": ["Matt Damon", "Heath Ledger", "Lena Headey", "Monica Bellucci", "Peter Stormare", "Jonathan Pryce", "Mackenzie Crook", "Richard Ridings", "Roger Ashton-Griffiths", "Anna Rust", "Barbora Lukesova", "Petr Ratimec", "Jeremy Robson", "Radim Kalvoda", "Martin Hofmann", "Josef Pepa Nos", "Miroslav Taborský", "Marika Sarah Prochazkova", "Alena Jakobova", "Rudolf Pellar", "Dana Dohnalova"],
   "productionCompanies": ["Charles Roven", "Daniel Bobker", "Terry Gilliam", "Mosaic Media Group", "Revolution Studios", "Metro-Goldwyn-Mayer", "Dimension Films"],
+  "dateWatched": "2025-07-11",
   "themesKeywords": ["fairy tale mashup", "con artists", "enchanted forest", "missing children", "witch", "French occupation", "brotherly tension", "illusion vs reality", "supernatural hoax"]
 },
 {
@@ -1918,11 +1891,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 4,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-07-06",
+  "actors": ["Iola Evans", "Arno Lüning", "Rosebud Melarkey", "Tyrell Mhlanga", "Chuku Modu", "Luna Mwezi", "Safia Oakley-Green", "Kit Young"],
   "directors": ["Andrew Cumming"],
   "writers": ["Ruth Greenberg", "Andrew Cumming", "Oliver Kassman"],
-  "actors": ["Iola Evans", "Arno Lüning", "Rosebud Melarkey", "Tyrell Mhlanga", "Chuku Modu", "Luna Mwezi", "Safia Oakley-Green", "Kit Young"],
   "productionCompanies": ["Oliver Kassman", "David Kaplan", "Nadia Kamlichi", "Martin Metz", "Escape Plan Productions", "Bleecker Street", "Altitude Film Distribution"],
+  "dateWatched": "2025-07-06",
   "themesKeywords": ["prehistoric survival", "Stone Age horror", "tribal paranoia", "mythical predator", "ancient language"]
 },
 {
@@ -1933,11 +1906,11 @@
   "genre": ["Action", "Superhero"],
   "bearHandsRating": 6,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-07-05",
+  "actors": ["Vin Diesel", "Eiza Gonzalez", "Sam Heughan", "Toby Kebbell", "Talulah Riley", "Lamorne Morris", "Guy Pearce", "Johannes Haukur Johannesson", "Alex Hernandez", "Siddharth Dhananjay", "Tamer Burjaq", "Clyde Berning", "David Dukas", "Charlie Bouguenon", "Tyrel Meyer", "Frans Steyn", "David Davadoss", "Alex Anastasopoulos"],
   "directors": ["Dave Wilson"],
   "writers": ["Jeff Wadlow", "Eric Heisserer", "Kevin VanHook"],
-  "actors": ["Vin Diesel", "Eiza Gonzalez", "Sam Heughan", "Toby Kebbell", "Talulah Riley", "Lamorne Morris", "Guy Pearce", "Johannes Haukur Johannesson", "Alex Hernandez", "Siddharth Dhananjay", "Tamer Burjaq", "Clyde Berning", "David Dukas", "Charlie Bouguenon", "Tyrel Meyer", "Frans Steyn", "David Davadoss", "Alex Anastasopoulos"],
   "productionCompanies": ["Neal H. Moritz", "Vin Diesel", "Dan Mintz", "Dinesh Shamdasani", "Original Film", "Cross Creek Pictures", "Valiant Entertainment", "Columbia Pictures"],
+  "dateWatched": "2025-07-05",
   "themesKeywords": ["nanotech soldier", "memory manipulation", "cyborg revenge", "military experiment", "superhero", "comic book adaptation", "Valiant Comics", "superhuman healing"]
 },
 {
@@ -1948,11 +1921,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 2,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-07-05",
+  "actors": ["Tilda Swinton", "Goran Visnjic", "Jonathan Tucker", "Peter Donat", "Josh Lucas", "Raymond J. Barry", "Tamara Hope", "Jordon Dorrance", "Heather Mathieson", "Lloyd Holmes", "Osborne Loan", "Richard Gross", "Frankie Loyal", "Kip Ellwood", "Margot Krindel", "Michael Pizzuto", "Tajma Soleil", "F.W. McGehee"],
   "directors": ["Scott McGehee", "David Siegel"],
   "writers": ["Elisabeth Sanxay Holding", "Scott McGehee", "David Siegel"],
-  "actors": ["Tilda Swinton", "Goran Visnjic", "Jonathan Tucker", "Peter Donat", "Josh Lucas", "Raymond J. Barry", "Tamara Hope", "Jordon Dorrance", "Heather Mathieson", "Lloyd Holmes", "Osborne Loan", "Richard Gross", "Frankie Loyal", "Kip Ellwood", "Margot Krindel", "Michael Pizzuto", "Tajma Soleil", "F.W. McGehee"],
   "productionCompanies": ["Ted Hope", "Anne Carey", "Sarah Green", "Fox Searchlight Pictures", "Good Machine"],
+  "dateWatched": "2025-07-05",
   "themesKeywords": ["murder cover-up", "blackmail", "Lake Tahoe setting", "moral ambiguity", "parental sacrifice", "family secrets"]
 },
 {
@@ -1963,11 +1936,11 @@
   "genre": ["Dark Comedy", "Drama"],
   "bearHandsRating": 5,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-07-04",
+  "actors": ["Sonequa Martin-Green", "Natalie Morales", "Ed Harris", "Morgan Freeman", "Gloria Reuben", "Utkarsh Ambudkar", "James Bane", "Assia Lau'ren", "Thom Tran", "Alicia Borja", "Zeke Alton", "Richard Milanesi", "Rich Paul", "John-Peter Cruz", "Del Lewis", "Roy Purdy", "Drew Rausch", "Kelsi Umeko", "Barbara Lusch"],
   "directors": ["Kyle Hausmann-Stokes"],
   "writers": ["Kyle Hausmann-Stokes", "Cherish Chen", "A.J. Bermudez"],
-  "actors": ["Sonequa Martin-Green", "Natalie Morales", "Ed Harris", "Morgan Freeman", "Gloria Reuben", "Utkarsh Ambudkar", "James Bane", "Assia Lau'ren", "Thom Tran", "Alicia Borja", "Zeke Alton", "Richard Milanesi", "Rich Paul", "John-Peter Cruz", "Del Lewis", "Roy Purdy", "Drew Rausch", "Kelsi Umeko", "Barbara Lusch"],
   "productionCompanies": ["Travis Kelce", "Kyle Hausmann-Stokes", "FirstGen Content", "Wayfarer Studios", "U.S. Department of Veterans Affairs", "Thunder Road Pictures"],
+  "dateWatched": "2025-07-04",
   "themesKeywords": ["PTSD", "veteran", "imaginary friend", "military family", "grief processing", "female soldier"]
 },
 {
@@ -1978,31 +1951,26 @@
   "genre": ["Action", "Sci-Fi"],
   "bearHandsRating": 1,
   "hubbyBearRating": 1,
-  "dateWatched": "2025-07-01",
+  "actors": ["Dwayne Johnson", "Karl Urban", "Rosamund Pike", "Deobia Oparei", "Ben Daniels", "Razaaq Adoti", "Richard Brake", "Al Weaver", "Dexter Fletcher", "Brian Steele", "Yao Chin", "Robert Russell", "Daniel York", "Ian Hughes", "Sara Houghton", "Blanka Jarosova", "Vladislav Dyntera", "Petr Hnetkovský"],
   "directors": ["Andrzej Bartkowiak"],
   "writers": ["Dave Callaham", "Wesley Strick"],
-  "actors": ["Dwayne Johnson", "Karl Urban", "Rosamund Pike", "Deobia Oparei", "Ben Daniels", "Razaaq Adoti", "Richard Brake", "Al Weaver", "Dexter Fletcher", "Brian Steele", "Yao Chin", "Robert Russell", "Daniel York", "Ian Hughes", "Sara Houghton", "Blanka Jarosova", "Vladislav Dyntera", "Petr Hnetkovský"],
   "productionCompanies": ["Lorenzo di Bonaventura", "John Wells", "John Wells Productions", "Di Bonaventura Pictures", "Stillking Films", "Universal Pictures"],
+  "dateWatched": "2025-07-01",
   "themesKeywords": ["video game adaptation", "Mars", "genetic mutation", "space marines", "first-person shooter", "monster outbreak", "military sci-fi", "bioengineering", "corporate greed", "corporate negligence"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.imdb.com/title/tt13652286/"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.imdb.com/title/tt13652286/"}],
   "title": "The Rule of Jenny Pen",
   "year": 2024,
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-06-29",
+  "actors": ["Geoffrey Rush", "John Lithgow", "Nikki MacDonnell", "Maaka Pohatu", "George Henare", "Fiona Collins", "Yvette Parsons", "Ian Mune", "Richard Chapman", "Bruce Phillips", "Irene Wood", "Annie Ruth", "Nick Blake", "Nathaniel Lees", "Hilary Norris", "Holly Shanahan", "Lutz Halbhubner", "Sean Dunn"],
   "directors": ["James Ashcroft"],
   "writers": ["Eli Kent", "James Ashcroft", "Owen Marshall"],
-  "actors": ["Geoffrey Rush", "John Lithgow", "Nikki MacDonnell", "Maaka Pohatu", "George Henare", "Fiona Collins", "Yvette Parsons", "Ian Mune", "Richard Chapman", "Bruce Phillips", "Irene Wood", "Annie Ruth", "Nick Blake", "Nathaniel Lees", "Hilary Norris", "Holly Shanahan", "Lutz Halbhubner", "Sean Dunn"],
   "productionCompanies": ["James Ashcroft", "Kristen Marston", "Matthew Metcalfe", "GFC Films", "New Zealand Film Commission", "XYZ Films"],
+  "dateWatched": "2025-06-29",
   "themesKeywords": ["elder abuse", "nursing home horror", "psychological torment", "stroke victim", "puppet", "sadistic villain"]
 },
 {
@@ -2013,11 +1981,11 @@
   "genre": ["Drama", "Coming-of-Age"],
   "bearHandsRating": 3,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-06-28",
+  "actors": ["Lily Collias", "Sumaya Bouhbal", "Valentine Black", "Diana Irvine", "James Le Gros", "Danny McCarthy", "Julian Grady", "Becca Morrin", "Sarah Wilson", "Samuel Lanier", "Eric Yates", "Peter McNally"],
   "directors": ["India Donaldson"],
   "writers": ["India Donaldson"],
-  "actors": ["Lily Collias", "Sumaya Bouhbal", "Valentine Black", "Diana Irvine", "James Le Gros", "Danny McCarthy", "Julian Grady", "Becca Morrin", "Sarah Wilson", "Samuel Lanier", "Eric Yates", "Peter McNally"],
   "productionCompanies": ["India Donaldson", "Mike S. Ryan", "Zachary Luke Kislevitz", "Killjoy Films", "Magnolia Pictures"],
+  "dateWatched": "2025-06-28",
   "themesKeywords": ["Catskills hiking trip", "father-daughter", "middle-aged male ego", "teen perspective", "not believeing women", "metoo", "quiet tension", "female gaze", "sexual predator", "grooming"]
 },
 {
@@ -2028,11 +1996,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 1,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-06-27",
+  "actors": ["Madison Wolfe", "Brec Bassinger", "Ali Larter", "Sean Astin", "Skai Jackson", "Gavin Warren", "Noah Lomax", "Addison Riecke", "Deborah Ann Woll", "Julianne Arrieta", "Darrius Thomas", "Dylan Summerall", "Tom Gillen", "Patrick Kirton", "Brooke Butler", "John F. Daniel"],
   "directors": ["Warren Skeels"],
   "writers": ["Sharon Y. Cobb", "Warren Skeels"],
-  "actors": ["Madison Wolfe", "Brec Bassinger", "Ali Larter", "Sean Astin", "Skai Jackson", "Gavin Warren", "Noah Lomax", "Addison Riecke", "Deborah Ann Woll", "Julianne Arrieta", "Darrius Thomas", "Dylan Summerall", "Tom Gillen", "Patrick Kirton", "Brooke Butler", "John F. Daniel"],
   "productionCompanies": ["Warren Skeels", "Gulfstream Pictures", "BondIt Media Capital", "Productivity Media", "WonderHill Studios"],
+  "dateWatched": "2025-06-27",
   "themesKeywords": ["serial predator", "van stalking", "1970s Florida", "female protagonist dismissed", "suburban fear"]
 },
 {
@@ -2043,11 +2011,11 @@
   "genre": ["Drama", "Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-06-22",
+  "actors": ["Bradley Cooper", "Cate Blanchett", "Toni Collette", "Willem Dafoe", "Richard Jenkins", "Rooney Mara", "Ron Perlman", "Mary Steenburgen", "David Strathairn", "Mark Povinelli", "Peter MacNeill", "Holt McCallany", "Paul Anderson", "Lara Jean Chorostecki", "Jim Beaver", "Clifton Collins Jr.", "Tim Blake Nelson", "David Hewlett"],
   "directors": ["Guillermo del Toro"],
   "writers": ["Guillermo del Toro", "Kim Morgan", "William Lindsay Gresham"],
-  "actors": ["Bradley Cooper", "Cate Blanchett", "Toni Collette", "Willem Dafoe", "Richard Jenkins", "Rooney Mara", "Ron Perlman", "Mary Steenburgen", "David Strathairn", "Mark Povinelli", "Peter MacNeill", "Holt McCallany", "Paul Anderson", "Lara Jean Chorostecki", "Jim Beaver", "Clifton Collins Jr.", "Tim Blake Nelson", "David Hewlett"],
   "productionCompanies": ["Guillermo del Toro", "J. Miles Dale", "TSG Entertainment", "Double Dare You Productions", "Searchlight Pictures"],
+  "dateWatched": "2025-06-22",
   "themesKeywords": ["carnival grifter", "mentalism", "fake psychic", "class ambition", "moral corruption"]
 },
 {
@@ -2058,11 +2026,11 @@
   "genre": ["Drama"],
   "bearHandsRating": 10,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-06-22",
+  "actors": ["Kieu Chinh", "Tsai Chin", "France Nuyen", "Lisa Lu", "Ming-Na Wen", "Tamlyn Tomita", "Lauren Tom", "Rosalind Chao", "Chao Li Chi", "Victor Wong", "Irene Ng", "Meijuan Xi", "Guo-Rong Chin", "Hsu Ying Li"],
   "directors": ["Wayne Wang"],
   "writers": ["Amy Tan", "Ron Bass"],
-  "actors": ["Kieu Chinh", "Tsai Chin", "France Nuyen", "Lisa Lu", "Ming-Na Wen", "Tamlyn Tomita", "Lauren Tom", "Rosalind Chao", "Chao Li Chi", "Victor Wong", "Irene Ng", "Meijuan Xi", "Guo-Rong Chin", "Hsu Ying Li"],
   "productionCompanies": ["Wayne Wang", "Amy Tan", "Ron Bass", "Patrick Markey", "Hollywood Pictures"],
+  "dateWatched": "2025-06-22",
   "themesKeywords": ["mother-daughter relationships", "Chinese-American identity", "intergenerational trauma", "immigrant experience", "female sacrifice", "emotional repression", "storytelling across generations", "gender roles", "family legacy"]
 },
 {
@@ -2073,11 +2041,11 @@
   "genre": ["Action", "Superhero"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-06-21",
+  "actors": ["Megan Fox", "Will Arnett", "Laura Linney", "Stephen Amell", "Noel Fisher", "Jeremy Howard", "Pete Ploszek", "Alan Ritchson", "Tyler Perry", "Brian Tee", "Stephen Farrelly", "Gary Anthony Williams", "Peter Donald Badalamenti II", "Tony Shalhoub", "Brad Garrett", "Opal Alladin", "Brittany Ishibashi", "Connor Fox"],
   "directors": ["Dave Green"],
   "writers": ["Josh Appelbaum", "Andre Nemec", "Peter Laird"],
-  "actors": ["Megan Fox", "Will Arnett", "Laura Linney", "Stephen Amell", "Noel Fisher", "Jeremy Howard", "Pete Ploszek", "Alan Ritchson", "Tyler Perry", "Brian Tee", "Stephen Farrelly", "Gary Anthony Williams", "Peter Donald Badalamenti II", "Tony Shalhoub", "Brad Garrett", "Opal Alladin", "Brittany Ishibashi", "Connor Fox"],
   "productionCompanies": ["Michael Bay", "Andrew Form", "Brad Fuller", "Galen Walker", "Scott Mednick", "Nickelodeon Movies", "Platinum Dunes", "Gama Entertainment", "Mednick Productions", "Smithrowe Entertainment", "Paramount Pictures"],
+  "dateWatched": "2025-06-21",
   "themesKeywords": ["alien invasion", "dimension portal", "teamwork", "comic book adaptation", "Michael Bay production"]
 },
 {
@@ -2088,11 +2056,11 @@
   "genre": ["Action", "Superhero"],
   "bearHandsRating": 9,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-06-21",
+  "actors": ["Megan Fox", "Will Arnett", "William Fichtner", "Alan Ritchson", "Noel Fisher", "Pete Ploszek", "Johnny Knoxville", "Jeremy Howard", "Danny Woodburn", "Tony Shalhoub", "Tohoru Masamune", "Whoopi Goldberg", "Minae Noji", "Abby Elliott", "Taran Killam", "K. Todd Freeman", "Paul Fitzgerald"],
   "directors": ["Jonathan Liebesman"],
   "writers": ["Josh Appelbaum", "Andre Nemec", "Evan Daugherty"],
-  "actors": ["Megan Fox", "Will Arnett", "William Fichtner", "Alan Ritchson", "Noel Fisher", "Pete Ploszek", "Johnny Knoxville", "Jeremy Howard", "Danny Woodburn", "Tony Shalhoub", "Tohoru Masamune", "Whoopi Goldberg", "Minae Noji", "Abby Elliott", "Taran Killam", "K. Todd Freeman", "Paul Fitzgerald"],
   "productionCompanies": ["Michael Bay", "Andrew Form", "Brad Fuller", "Galen Walker", "Scott Mednick", "Nickelodeon Movies", "Platinum Dunes", "Mednick Productions", "Paramount Pictures"],
+  "dateWatched": "2025-06-21",
   "themesKeywords": ["mutant turtles", "Shredder", "origin reboot", "corporate villainy", "underground heroes", "sibling dynamics", "martial arts", "product placement", "Michael Bay production", "CGI-heavy action"]
 },
 {
@@ -2103,11 +2071,11 @@
   "genre": ["Action", "Crime", "Drama", "Thriller", "Psychological Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-06-20",
+  "actors": ["Mark Wahlberg", "Michelle Dockery", "Topher Grace", "Leah Remini", "Paul Ben-Victor", "Eilise Patton", "Maaz Ali", "Senor Pablo", "Savanah Joeckel", "Mark Schotz", "Monib Abhat", "Milko Kadikov", "Georgi S. Georgiev", "Atanas Srebrev"],
   "directors": ["Mel Gibson"],
   "writers": ["Jared Rosenberg"],
-  "actors": ["Mark Wahlberg", "Michelle Dockery", "Topher Grace", "Leah Remini", "Paul Ben-Victor", "Eilise Patton", "Maaz Ali", "Senor Pablo", "Savanah Joeckel", "Mark Schotz", "Monib Abhat", "Milko Kadikov", "Georgi S. Georgiev", "Atanas Srebrev"],
   "productionCompanies": ["Mel Gibson", "Jared Rosenberg", "John Davis", "Davis Entertainment", "Lionsgate"],
+  "dateWatched": "2025-06-20",
   "themesKeywords": ["confined thriller", "Alaskan wilderness", "pilot", "fugitive transport", "single location", "identity deception", "air marshal tension"]
 },
 {
@@ -2118,11 +2086,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 1,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-06-15",
+  "actors": ["Scott Poythress", "AJ Bowen", "Susan Burke", "Rowan Russell", "John Marrott", "Alan", "Jocelin Donahue", "Chris Sullivan", "Aaron Larsen", "Jack Vernon", "Victoria Smith"],
   "directors": ["Josh Lobo"],
   "writers": ["Josh Lobo"],
-  "actors": ["Scott Poythress", "AJ Bowen", "Susan Burke", "Rowan Russell", "John Marrott", "Alan", "Jocelin Donahue", "Chris Sullivan", "Aaron Larsen", "Jack Vernon", "Victoria Smith"],
   "productionCompanies": ["Josh Lobo", "Spooky Pictures", "Yellow Veil Pictures", "IFC Midnight"],
+  "dateWatched": "2025-06-15",
   "themesKeywords": ["paranoia", "Christmas horror", "basement", "devil in disguise", "mental instability", "faith vs delusion", "single-location", "psychological breakdown", "IFC Midnight"]
 },
 {
@@ -2133,11 +2101,11 @@
   "genre": ["Action", "Sci-Fi"],
   "bearHandsRating": 9,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-06-14",
+  "actors": ["Will Smith", "Bridget Moynahan", "Alan Tudyk", "James Cromwell", "Bruce Greenwood", "Chi McBride", "Shia LaBeouf", "Peter Shinkoda", "Terry Chen", "Fiona Hogan", "Adrian Ricard", "Jerry Wasserman", "David Haysom", "Scott Heindl"],
   "directors": ["Alex Proyas"],
   "writers": ["Jeff Vintar", "Akiva Goldsman", "Isaac Asimov"],
-  "actors": ["Will Smith", "Bridget Moynahan", "Alan Tudyk", "James Cromwell", "Bruce Greenwood", "Chi McBride", "Shia LaBeouf", "Peter Shinkoda", "Terry Chen", "Fiona Hogan", "Adrian Ricard", "Jerry Wasserman", "David Haysom", "Scott Heindl"],
   "productionCompanies": ["Laurence Mark", "John Davis", "Topher Dow", "Davis Entertainment", "Laurence Mark Productions", "20th Century Fox"],
+  "dateWatched": "2025-06-14",
   "themesKeywords": ["AI ethics", "robot uprising", "future Chicago", "free will vs programming", "human-robot trust"]
 },
 {
@@ -2148,11 +2116,11 @@
   "genre": ["Sci-Fi", "Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-06-13",
+  "actors": ["Jake Gyllenhaal", "Rebecca Ferguson", "Ryan Reynolds", "Hiroyuki Sanada", "Ariyon Bakare", "Olga Dykhovichnaya"],
   "directors": ["Daniel Espinosa"],
   "writers": ["Rhett Reese", "Paul Wernick"],
-  "actors": ["Jake Gyllenhaal", "Rebecca Ferguson", "Ryan Reynolds", "Hiroyuki Sanada", "Ariyon Bakare", "Olga Dykhovichnaya"],
   "productionCompanies": ["David Ellison", "Dana Goldberg", "Bonnie Curtis", "Julie Lynn", "Skydance Media", "Columbia Pictures"],
+  "dateWatched": "2025-06-13",
   "themesKeywords": ["alien organism", "space horror", "Martian lifeform", "crew breakdown", "containment", "space mission"]
 },
 {
@@ -2163,11 +2131,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-06-10",
+  "actors": ["Cuba Gooding Jr.", "Tom Berenger", "Marianne Jean-Baptiste", "Eric Stoltz", "Mark Pellegrino", "Noel Gugliemi", "Carmen Argenziano", "Anne Haney", "Norman Max Maxwell", "Tamara Tunie", "Lucinda Jenney", "Sean Pratt", "Mark Boone Junior"],
   "directors": ["Rowdy Herrington"],
   "writers": ["Rowdy Herrington", "David Himmelstein"],
-  "actors": ["Cuba Gooding Jr.", "Tom Berenger", "Marianne Jean-Baptiste", "Eric Stoltz", "Mark Pellegrino", "Noel Gugliemi", "Carmen Argenziano", "Anne Haney", "Norman Max Maxwell", "Tamara Tunie", "Lucinda Jenney", "Sean Pratt", "Mark Boone Junior"],
   "productionCompanies": ["Rowdy Herrington", "Andrew Stevens", "Concorde-New Horizons", "Franchise Pictures", "Morgan Creek Entertainment"],
+  "dateWatched": "2025-06-10",
   "themesKeywords": ["plagiarism", "legal ethics", "wrongful accusation", "murder mystery", "lawyer protagonist", "manuscript deception", "identity theft", "justice system"]
 },
 {
@@ -2178,11 +2146,11 @@
   "genre": ["Animation", "Family", "Musical"],
   "bearHandsRating": 4,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-06-08",
+  "actors": ["Auli'i Cravalho", "Dwayne Johnson", "Hualalai Chung", "Rose Matafeo", "David Fane", "Awhimai Fraser", "Khaleesi Lambert-Tsuda", "Temuera Morrison", "Nicole Scherzinger", "Rachel House", "Gerald Faitala", "Ramsey Tautai", "Alan Tudyk", "Jemaine Clement", "Tofiga Fepulea'i", "Jasmine Johnson", "Tiana Johnson"],
   "directors": ["David G. Derrick Jr.", "Jason Hand", "Dana Ledoux Miller"],
   "writers": ["Jared Bush", "Dana Ledoux Miller", "Bek Smith"],
-  "actors": ["Auli'i Cravalho", "Dwayne Johnson", "Hualalai Chung", "Rose Matafeo", "David Fane", "Awhimai Fraser", "Khaleesi Lambert-Tsuda", "Temuera Morrison", "Nicole Scherzinger", "Rachel House", "Gerald Faitala", "Ramsey Tautai", "Alan Tudyk", "Jemaine Clement", "Tofiga Fepulea'i", "Jasmine Johnson", "Tiana Johnson"],
   "productionCompanies": ["Jennifer Lee", "Yvett Merino", "Osnat Shurer", "Walt Disney Animation Studios", "Walt Disney Pictures"],
+  "dateWatched": "2025-06-08",
   "themesKeywords": ["wayfinding legacy", "oceanic mythology", "ancestral calling", "female leadership", "cultural heritage", "voyaging adventure", "family bonds", "musical journey", "animated sequel", "Disney princess", "Walt Disney Pictures"]
 },
 {
@@ -2193,11 +2161,11 @@
   "genre": ["Comedy", "Rom-Com"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-06-07",
+  "actors": ["Amy Schumer", "Will Forte", "Jillian Bell", "Brianne Howey", "Lizze Broadway", "Urzila Carlson", "Chris Geere", "Damon Wayans Jr.", "Alex Moffat", "Joel David Moore", "Jackie Sandler", "Molly Sims", "Chris Titone", "Duke McCloud", "Connor Robbie", "Crandall Liam", "Max Malas", "Rae Thompson", "Amber Kylie Kuioka"],
   "directors": ["Tyler Spindel"],
   "writers": ["Julie Paiva", "Amy Schumer"],
-  "actors": ["Amy Schumer", "Will Forte", "Jillian Bell", "Brianne Howey", "Lizze Broadway", "Urzila Carlson", "Chris Geere", "Damon Wayans Jr.", "Alex Moffat", "Joel David Moore", "Jackie Sandler", "Molly Sims", "Chris Titone", "Duke McCloud", "Connor Robbie", "Crandall Liam", "Max Malas", "Rae Thompson", "Amber Kylie Kuioka"],
   "productionCompanies": ["Adam Sandler", "Allen Covert", "Kevin Grady", "Julie Paiva", "Happy Madison Productions", "Netflix"],
+  "dateWatched": "2025-06-07",
   "themesKeywords": ["fake pregnancy", "female friendship", "cringe comedy", "farce", "emotional desperation", "modern dating", "family pressure", "identity performance", "pregnancy trope", "Netflix", "Happy Madison Productions"]
 },
 {
@@ -2208,11 +2176,11 @@
   "genre": ["Dark Comedy", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-06-06",
+  "actors": ["Bill Skarsgard", "Maika Monroe", "Blake Baumgartner", "Jeffrey Donovan", "Kyra Sedgwick", "Noah Robbins", "Nikolas Kontomanolis", "Danny Johnson"],
   "directors": ["Dan Berk", "Robert Olsen"],
   "writers": ["Dan Berk", "Robert Olsen"],
-  "actors": ["Bill Skarsgard", "Maika Monroe", "Blake Baumgartner", "Jeffrey Donovan", "Kyra Sedgwick", "Noah Robbins", "Nikolas Kontomanolis", "Danny Johnson"],
   "productionCompanies": ["Tim White", "Trevor White", "Dan Berk", "Robert Olsen", "BRON Studios", "The Realm", "Gunpowder & Sky", "Utopia"],
+  "dateWatched": "2025-06-06",
   "themesKeywords": ["home invasion", "dark comedy", "sadistic couple", "kidnapped girl", "twisted morality", "gas station robbery", "anti-heroes", "suburban nightmare", "psychological games", "criminals vs worse criminals"]
 },
 {
@@ -2223,11 +2191,11 @@
   "genre": ["Action", "Comedy"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-06-01",
+  "actors": ["Bryce Dallas Howard", "Sam Rockwell", "Henry Cavill", "Dua Lipa", "Ariana DeBose", "John Cena", "Catherine O'Hara", "Bryan Cranston", "Samuel L. Jackson", "Sofia Boutella", "Jing Lusi", "Stanley Morgan", "Jason Fuchs"],
   "directors": ["Matthew Vaughn"],
   "writers": ["Jason Fuchs"],
-  "actors": ["Bryce Dallas Howard", "Sam Rockwell", "Henry Cavill", "Dua Lipa", "Ariana DeBose", "John Cena", "Catherine O'Hara", "Bryan Cranston", "Samuel L. Jackson", "Sofia Boutella", "Jing Lusi", "Stanley Morgan", "Jason Fuchs"],
   "productionCompanies": ["Matthew Vaughn", "Adam Bohling", "David Reid", "Jason Fuchs", "Marv Studios", "Apple Studios", "Universal Pictures"],
+  "dateWatched": "2025-06-01",
   "themesKeywords": ["spy fiction", "meta storytelling", "cat companion", "espionage parody", "author", "secret agent", "identity confusion", "stylized violence", "Apple Original"]
 },
 {
@@ -2238,11 +2206,11 @@
   "genre": ["Adventure", "Comedy", "Coming-of-Age"],
   "bearHandsRating": 10,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-05-31",
+  "actors": ["Julian Dennison", "Sam Neill", "Rima Te Wiata", "Rachel House", "Oscar Kightley", "Rhys Darby", "Tioreore Ngatai-Melbourne", "Troy Kingi", "Cohen Holloway", "Mike Minogue"],
   "directors": ["Taika Waititi"],
   "writers": ["Taika Waititi", "Barry Crump"],
-  "actors": ["Julian Dennison", "Sam Neill", "Rima Te Wiata", "Rachel House", "Oscar Kightley", "Rhys Darby", "Tioreore Ngatai-Melbourne", "Troy Kingi", "Cohen Holloway", "Mike Minogue"],
   "productionCompanies": ["Carthew Neal", "Leanne Saunders", "Matt Noonan", "Taika Waititi", "Piki Films", "Defender Films", "NZ Film Commission", "Madman Entertainment"],
+  "dateWatched": "2025-05-31",
   "themesKeywords": ["foster care", "found family", "New Zealand wilderness", "grumpy mentor", "anti-authority adventure"]
 },
 {
@@ -2253,11 +2221,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-05-30",
+  "actors": ["Maika Monroe", "Karl Glusman", "Burn Gorman", "Tudor Petrut", "Madalina Anea", "Cristina Deleanu", "Daniel Nuta", "Gabriela Butuc", "Florian Ghimpu", "Ioana Abur"],
   "directors": ["Chloe Okuno"],
   "writers": ["Zack Ford", "Chloe Okuno"],
-  "actors": ["Maika Monroe", "Karl Glusman", "Burn Gorman", "Tudor Petrut", "Madalina Anea", "Cristina Deleanu", "Daniel Nuta", "Gabriela Butuc", "Florian Ghimpu", "Ioana Abur"],
   "productionCompanies": ["Zack Ford", "Chloe Okuno", "Roy Lee", "Steven Schneider", "Spooky Pictures", "Image Nation Abu Dhabi", "IFC Films", "Shudder"],
+  "dateWatched": "2025-05-30",
   "themesKeywords": ["urban isolation", "female paranoia", "voyeurism", "gaslighting", "serial killer suspicion", "language barrier", "psychological dread", "Bucharest setting"]
 },
 {
@@ -2268,11 +2236,11 @@
   "genre": ["Mystery", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-05-29",
+  "actors": ["Naomi Watts", "Bobby Cannavale", "Jennifer Coolidge", "Margo Martindale", "Richard Kind", "Mia Farrow", "Terry Kinney", "Christopher McDonald", "Isabel Gravitt", "Luke David Blumm", "Henry Hunter Hall"],
   "directors": ["Ryan Murphy", "Jennifer Lynch", "Paris Barclay", "Max Winkler"],
   "writers": ["Ian Brennan", "Ryan Murphy"],
-  "actors": ["Naomi Watts", "Bobby Cannavale", "Jennifer Coolidge", "Margo Martindale", "Richard Kind", "Mia Farrow", "Terry Kinney", "Christopher McDonald", "Isabel Gravitt", "Luke David Blumm", "Henry Hunter Hall"],
   "productionCompanies": ["Ryan Murphy", "Ian Brennan", "Eric Kovtun", "Lou Eyrich", "Netflix"],
+  "dateWatched": "2025-05-29",
   "themesKeywords": ["suburban paranoia", "anonymous threats", "home invasion anxiety", "neighborhood secrets", "family unraveling", "creepy letters", "Netflix"]
 },
 {
@@ -2283,11 +2251,11 @@
   "genre": ["Action", "Dark Comedy", "Superhero"],
   "bearHandsRating": 10,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-05-25",
+  "actors": ["Aaron Taylor-Johnson", "Chloë Grace Moretz", "Christopher Mintz-Plasse", "Jim Carrey", "Clark Duke", "Morris Chestnut", "Augustus Prew", "John Leguizamo", "Donald Faison", "Lindy Booth", "Daniel Kaluuya"],
   "directors": ["Jeff Wadlow"],
   "writers": ["Jeff Wadlow", "Mark Millar", "John Romita Jr."],
-  "actors": ["Aaron Taylor-Johnson", "Chloë Grace Moretz", "Christopher Mintz-Plasse", "Jim Carrey", "Clark Duke", "Morris Chestnut", "Augustus Prew", "John Leguizamo", "Donald Faison", "Lindy Booth", "Daniel Kaluuya"],
   "productionCompanies": ["Matthew Vaughn", "Adam Bohling", "David Reid", "Plan B Entertainment", "Universal Pictures", "Marv Films"],
+  "dateWatched": "2025-05-25",
   "themesKeywords": ["vigilante hero", "DIY superheroes", "revenge plot", "teen angst", "comic book adaptation", "morality of justice", "underground hero league", "ultraviolence"]
 },
 {
@@ -2298,11 +2266,11 @@
   "genre": ["Action", "Dark Comedy", "Superhero"],
   "bearHandsRating": 10,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-05-24",
+  "actors": ["Aaron Taylor-Johnson", "Chloë Grace Moretz", "Nicolas Cage", "Christopher Mintz-Plasse", "Mark Strong", "Clark Duke", "Evan Peters", "Sophie Wu", "Xander Berkeley", "Deborah Twiss"],
   "directors": ["Matthew Vaughn"],
   "writers": ["Jane Goldman", "Matthew Vaughn", "Mark Millar", "John Romita Jr."],
-  "actors": ["Aaron Taylor-Johnson", "Chloë Grace Moretz", "Nicolas Cage", "Christopher Mintz-Plasse", "Mark Strong", "Clark Duke", "Evan Peters", "Sophie Wu", "Xander Berkeley", "Deborah Twiss"],
   "productionCompanies": ["Matthew Vaughn", "Brad Pitt", "Adam Bohling", "David Reid", "Marv Films", "Plan B Entertainment", "Lionsgate"],
+  "dateWatched": "2025-05-24",
   "themesKeywords": ["DIY superhero", "vigilante justice", "comic book adaptation", "ultraviolence", "moral ambiguity", "origin story"]
 },
 {
@@ -2313,11 +2281,11 @@
   "genre": ["Action", "Superhero"],
   "bearHandsRating": 10,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-05-23",
+  "actors": ["Aaron Taylor-Johnson", "Ariana DeBose", "Russell Crowe", "Fred Hechinger", "Alessandro Nivola", "Levi Miller", "Christopher Abbott"],
   "directors": ["J.C. Chandor"],
   "writers": ["Richard Wenk", "Art Marcum", "Matt Holloway"],
-  "actors": ["Aaron Taylor-Johnson", "Ariana DeBose", "Russell Crowe", "Fred Hechinger", "Alessandro Nivola", "Levi Miller", "Christopher Abbott"],
   "productionCompanies": ["Matt Tolmach", "Avi Arad", "David Householter", "Sony Pictures Entertainment", "Columbia Pictures", "Marvel Entertainment"],
+  "dateWatched": "2025-05-23",
   "themesKeywords": ["antihero origin", "animalistic powers", "Spider-Man villain", "family legacy", "Sony Marvel Universe", "MCU", "moral ambiguity", "comic book adaptation"]
 },
 {
@@ -2328,11 +2296,11 @@
   "genre": ["Rom-Com"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-05-18",
+  "actors": ["Amanda Bynes", "Channing Tatum", "Laura Ramsey", "Vinnie Jones", "David Cross", "Julie Hagerty", "Robert Hoffman", "Alex Breckenridge", "Jonathan Sadowski", "Clifton MaCabe Murray"],
   "directors": ["Andy Fickman"],
   "writers": ["Ewan Leslie", "Karen McCullah", "Kristen Smith", "William Shakespeare"],
-  "actors": ["Amanda Bynes", "Channing Tatum", "Laura Ramsey", "Vinnie Jones", "David Cross", "Julie Hagerty", "Robert Hoffman", "Alex Breckenridge", "Jonathan Sadowski", "Clifton MaCabe Murray"],
   "productionCompanies": ["Lauren Shuler Donner", "Ewan Leslie", "McCullah & Smith", "DreamWorks Pictures", "Lakeshore Entertainment"],
+  "dateWatched": "2025-05-18",
   "themesKeywords": ["gender bending", "soccer", "boarding school", "Shakespeare adaptation", "teen romance"]
 },
 {
@@ -2343,11 +2311,11 @@
   "genre": ["Drama", "Mystery"],
   "bearHandsRating": 9,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-05-17",
+  "actors": ["Sienna Miller", "Sky Ferreira", "Aaron Paul", "Christina Hendricks", "Amy Madigan", "Will Sasso", "Macon Blair", "Alex Neustaedter"],
   "directors": ["Jake Scott"],
   "writers": ["Brad Ingelsby"],
-  "actors": ["Sienna Miller", "Sky Ferreira", "Aaron Paul", "Christina Hendricks", "Amy Madigan", "Will Sasso", "Macon Blair", "Alex Neustaedter"],
   "productionCompanies": ["Jake Scott", "Brad Ingelsby", "Ridley Scott", "Scott Free Productions", "Automatik Entertainment", "Elevation Pictures"],
+  "dateWatched": "2025-05-17",
   "themesKeywords": ["missing child", "single motherhood", "working-class struggle", "resilience", "grief and growth", "Pennsylvania setting"]
 },
 {
@@ -2358,11 +2326,11 @@
   "genre": ["Action", "Horror", "Sci-Fi", "Thriller", "Post-Apocalyptic"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-05-16",
+  "actors": ["Ethan Hawke", "Willem Dafoe", "Sam Neill", "Claudia Karvan", "Michael Dorman", "Isabel Lucas", "Vince Colosimo", "Jay Laga'aia"],
   "directors": ["Michael Spierig", "Peter Spierig"],
   "writers": ["Michael Spierig", "Peter Spierig"],
-  "actors": ["Ethan Hawke", "Willem Dafoe", "Sam Neill", "Claudia Karvan", "Michael Dorman", "Isabel Lucas", "Vince Colosimo", "Jay Laga'aia"],
   "productionCompanies": ["Chris Brown", "Bryan Furst", "Sean Furst", "Lionsgate", "Paradise Productions", "Furst Films", "Weta Workshop"],
+  "dateWatched": "2025-05-16",
   "themesKeywords": ["vampire", "dystopian", "blood shortage", "corporate horror", "post-apocalyptic future"]
 },
 {
@@ -2373,11 +2341,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 3,
   "hubbyBearRating": 2,
-  "dateWatched": "2025-05-11",
+  "actors": ["Heath Ledger", "Mark Addy", "Shannyn Sossamon", "Benno Fürmann", "Peter Weller", "Francesca Annis", "Mattia Sbragia", "Mirko Casaburo", "Richard Bremmer"],
   "directors": ["Brian Helgeland"],
   "writers": ["Brian Helgeland"],
-  "actors": ["Heath Ledger", "Mark Addy", "Shannyn Sossamon", "Benno Fürmann", "Peter Weller", "Francesca Annis", "Mattia Sbragia", "Mirko Casaburo", "Richard Bremmer"],
   "productionCompanies": ["20th Century Fox", "Regency Enterprises", "Epsilon Motion Pictures"],
+  "dateWatched": "2025-05-11",
   "themesKeywords": ["sin eater", "religious mystery", "Vatican", "faith crisis"]
 },
 {
@@ -2388,11 +2356,11 @@
   "genre": ["Action", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-05-10",
+  "actors": ["Taron Egerton", "Jason Bateman", "Sofia Bryant", "Danielle Deadwyler", "Logan Marshall-Green", "Dean Norris", "Sinqua Walls", "Curtiss Cook", "Gil Perez-Abraham", "Melanie J. Newby"],
   "directors": ["Jaume Collet-Serra"],
   "writers": ["T.J. Fixman", "Michael Green"],
-  "actors": ["Taron Egerton", "Jason Bateman", "Sofia Bryant", "Danielle Deadwyler", "Logan Marshall-Green", "Dean Norris", "Sinqua Walls", "Curtiss Cook", "Gil Perez-Abraham", "Melanie J. Newby"],
   "productionCompanies": ["Dylan Clark", "Brian Williams", "Amblin Partners", "Netflix"],
+  "dateWatched": "2025-05-10",
   "themesKeywords": ["airport hostage", "TSA agent dilemma", "holiday chaos", "terrorist threat", "Netflix original"]
 },
 {
@@ -2403,11 +2371,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 8,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-05-09",
+  "actors": ["Finn Jones", "Jessica McNamee", "Donna Biscoe", "Thomas Francis Murphy", "Shanna Forrestall", "Dane Rhodes", "Susan McPhail"],
   "directors": ["Justin P. Lange"],
   "writers": ["Simon Boyes", "Adam Mason"],
-  "actors": ["Finn Jones", "Jessica McNamee", "Donna Biscoe", "Thomas Francis Murphy", "Shanna Forrestall", "Dane Rhodes", "Susan McPhail"],
   "productionCompanies": ["Blumhouse Television", "Epix", "Paramount Home Entertainment"],
+  "dateWatched": "2025-05-09",
   "themesKeywords": ["identity mystery", "small town secrets", "doppelgänger horror", "creepy portraits", "Blumhouse"]
 },
 {
@@ -2418,11 +2386,11 @@
   "genre": ["Horror", "Thriller", "Psychological"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-05-04",
+  "actors": ["Hugh Grant", "Sophie Thatcher", "Chloe East", "Topher Grace", "Elle Young", "Julie Lynn Mortensen", "Haylie Hansen", "Elle McKinnon", "Hanna Huffman"],
   "directors": ["Scott Beck", "Bryan Woods"],
   "writers": ["Scott Beck", "Bryan Woods"],
-  "actors": ["Hugh Grant", "Sophie Thatcher", "Chloe East", "Topher Grace", "Elle Young", "Julie Lynn Mortensen", "Haylie Hansen", "Elle McKinnon", "Hanna Huffman"],
   "productionCompanies": ["Scott Beck", "Bryan Woods", "A24", "Heretic Films"],
+  "dateWatched": "2025-05-04",
   "themesKeywords": ["religious horror", "psychological manipulation", "Mormon missionaries", "cat-and-mouse", "faith and doubt", "theological debate", "basement", "labyrinth", "A24 horror"]
 },
 {
@@ -2433,11 +2401,11 @@
   "genre": ["Superhero"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-05-03",
+  "actors": ["Tom Hardy", "Chiwetel Ejiofor", "Juno Temple", "Rhys Ifans", "Peggy Lu", "Stephen Graham", "Alanna Ubach"],
   "directors": ["Kelly Marcel"],
   "writers": ["Kelly Marcel", "Tom Hardy"],
-  "actors": ["Tom Hardy", "Chiwetel Ejiofor", "Juno Temple", "Rhys Ifans", "Peggy Lu", "Stephen Graham", "Alanna Ubach"],
   "productionCompanies": ["Avi Arad", "Matt Tolmach", "Amy Pascal", "Columbia Pictures", "Marvel Entertainment", "Sony Pictures Entertainment"],
+  "dateWatched": "2025-05-03",
   "themesKeywords": ["symbiote", "antihero", "alien", "Sony Marvel Universe", "MCU", "duality struggle", "parasitic powers"]
 },
 {
@@ -2448,11 +2416,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-05-03",
+  "actors": ["Russell Crowe", "Ryan Simpkins", "Sam Worthington", "Chloe Bailey", "Adam Goldberg", "David Hyde Pierce", "Adrian Pasdar", "Tracey Bonner", "Samantha Mathis"],
   "directors": ["Joshua John Miller"],
   "writers": ["M.A. Fortin", "Joshua John Miller"],
-  "actors": ["Russell Crowe", "Ryan Simpkins", "Sam Worthington", "Chloe Bailey", "Adam Goldberg", "David Hyde Pierce", "Adrian Pasdar", "Tracey Bonner", "Samantha Mathis"],
   "productionCompanies": ["Kevin Williamson", "Miramax", "Outerbanks Entertainment", "Miller Fortin Productions"],
+  "dateWatched": "2025-05-03",
   "themesKeywords": ["possession", "film-within-a-film", "religious trauma", "father-daughter tension", "blurring fiction and reality", "on-set haunting", "Catholic symbolism"]
 },
 {
@@ -2463,11 +2431,11 @@
   "genre": ["Action", "Thriller", "Post-Apocalyptic"],
   "bearHandsRating": 8,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-05-02",
+  "actors": ["Anthony Mackie", "Morena Baccarin", "Maddie Hasson", "Danny Boyd Jr.", "Adrian Martinez", "Bobby Naderi", "Tracy Bonner", "Paul Scheer", "Sarah Minnich"],
   "directors": ["George Nolfi"],
   "writers": ["George Nolfi", "John Glenn", "Jacob Roman"],
-  "actors": ["Anthony Mackie", "Morena Baccarin", "Maddie Hasson", "Danny Boyd Jr.", "Adrian Martinez", "Bobby Naderi", "Tracy Bonner", "Paul Scheer", "Sarah Minnich"],
   "productionCompanies": ["Anthony Mackie", "George Nolfi", "John Glenn", "Netflix", "Flying Glass Productions"],
+  "dateWatched": "2025-05-02",
   "themesKeywords": ["alien monster", "Colorado", "elevator sabotage"]
 },
 {
@@ -2478,11 +2446,11 @@
   "genre": ["Drama", "Horror"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-04-27",
+  "actors": ["Donald Sutherland", "Jaeden Martell", "Kirby Howell-Baptiste", "Joe Tippett", "Cyrus Arnold", "Colin O'Brien", "Thomas Francis Murphy"],
   "directors": ["John Lee Hancock"],
   "writers": ["John Lee Hancock", "Stephen King"],
-  "actors": ["Donald Sutherland", "Jaeden Martell", "Kirby Howell-Baptiste", "Joe Tippett", "Cyrus Arnold", "Colin O'Brien", "Thomas Francis Murphy"],
   "productionCompanies": ["Ryan Murphy", "Blumhouse Productions", "Netflix"],
+  "dateWatched": "2025-04-27",
   "themesKeywords": ["Stephen King adaptation", "beyond the grave phone", "digital haunting", "postmortem communication", "Blumhouse Productions", "Ryan Murphy Productions", "Netflix"]
 },
 {
@@ -2493,11 +2461,11 @@
   "genre": ["Action", "Mystery", "Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-04-26",
+  "actors": ["Tom Hanks", "Felicity Jones", "Irrfan Khan", "Omar Sy", "Sidse Babett Knudsen", "Ben Foster", "Ana Ularu", "Ida Darvish"],
   "directors": ["Ron Howard"],
   "writers": ["Dan Brown", "David Koepp"],
-  "actors": ["Tom Hanks", "Felicity Jones", "Irrfan Khan", "Omar Sy", "Sidse Babett Knudsen", "Ben Foster", "Ana Ularu", "Ida Darvish"],
   "productionCompanies": ["Brian Grazer", "Ron Howard", "Sony Pictures Entertainment", "Imagine Entertainment", "Columbia Pictures"],
+  "dateWatched": "2025-04-26",
   "themesKeywords": ["plague conspiracy", "symbolic puzzles", "amnesia thriller", "race against time", "Florence setting", "bioterrorism", "Dante's Inferno", "academic sleuthing"]
 },
 {
@@ -2508,11 +2476,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-04-26",
+  "actors": ["Naomie Harris", "Natalie Dormer"],
   "directors": ["Guillem Morales"],
   "writers": ["Morgan Lloyd Malcolm"],
-  "actors": ["Naomie Harris", "Natalie Dormer"],
   "productionCompanies": ["Guillem Morales", "Morgan Lloyd Malcolm", "WestEnd Films", "XYZ Films"],
+  "dateWatched": "2025-04-26",
   "themesKeywords": ["revenge plot", "childhood trauma", "manipulation", "female rivalry", "British suspense", "stage play adaptation"]
 },
 {
@@ -2523,11 +2491,11 @@
   "genre": ["Documentary"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-04-25",
+  "actors": ["Charlie Trotter", "Grant Achatz", "Wolfgang Puck", "Emeril Lagasse", "Carrie Nahabedian", "Homaro Cantu", "Gale Gand", "Rick Tramonto"],
   "directors": ["Rebecca Halpern"],
   "writers": ["Rebecca Halpern"],
-  "actors": ["Charlie Trotter", "Grant Achatz", "Wolfgang Puck", "Emeril Lagasse", "Carrie Nahabedian", "Homaro Cantu", "Gale Gand", "Rick Tramonto"],
   "productionCompanies": ["Rebecca Halpern", "Oak Street Pictures", "Greenwich Entertainment"],
+  "dateWatched": "2025-04-25",
   "themesKeywords": ["celebrity chef", "Chicago culinary scene", "fine dining revolution", "personal ambition", "rise and fall narrative", "biography", "gastronomic innovation", "chef culture"]
 },
 {
@@ -2538,11 +2506,11 @@
   "genre": ["Drama", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-04-20",
+  "actors": ["Ralph Fiennes", "John Lithgow", "Stanley Tucci", "Isabella Rossellini", "Lucian Msamati", "Sergio Castellitto", "Carlos Cuevas", "Brian F. O'Byrne"],
   "directors": ["Edward Berger"],
   "writers": ["Peter Straughan", "Robert Harris"],
-  "actors": ["Ralph Fiennes", "John Lithgow", "Stanley Tucci", "Isabella Rossellini", "Lucian Msamati", "Sergio Castellitto", "Carlos Cuevas", "Brian F. O'Byrne"],
   "productionCompanies": ["Edward Berger", "Tessa Ross", "Juliette Howell", "Michael A. Jackman", "FilmNation Entertainment", "House Productions", "The New Pope Ltd."],
+  "dateWatched": "2025-04-20",
   "themesKeywords": ["Vatican intrigue", "papal succession", "political maneuvering", "religious drama", "cardinal alliances", "adapted from novel", "Rome setting"]
 },
 {
@@ -2553,11 +2521,11 @@
   "genre": ["Horror", "Mystery", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-04-19",
+  "actors": ["Naomi Scott", "Kyle Gallner", "Rosemarie DeWitt", "Lukas Gage", "Miles Gutierrez-Riley", "Peter Jacobson"],
   "directors": ["Parker Finn"],
   "writers": ["Parker Finn"],
-  "actors": ["Naomi Scott", "Kyle Gallner", "Rosemarie DeWitt", "Lukas Gage", "Miles Gutierrez-Riley", "Peter Jacobson"],
   "productionCompanies": ["Parker Finn", "Temple Hill Entertainment", "Paramount Players", "Paramount Pictures"],
+  "dateWatched": "2025-04-19",
   "themesKeywords": ["curse", "pop star", "sequel", "mental unraveling"]
 },
 {
@@ -2568,11 +2536,11 @@
   "genre": ["Drama", "Horror"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-04-18",
+  "actors": ["Sarah Paulson", "Amiah Miller", "Alona Jane Robbins", "Annaleigh Ashford", "Ebon Moss-Bachrach", "Arron Shiver", "Bill Heck", "Frances Lee McCain"],
   "directors": ["Karrie Crouse", "William Joines"],
   "writers": ["Karrie Crouse"],
-  "actors": ["Sarah Paulson", "Amiah Miller", "Alona Jane Robbins", "Annaleigh Ashford", "Ebon Moss-Bachrach", "Arron Shiver", "Bill Heck", "Frances Lee McCain"],
   "productionCompanies": ["Karrie Crouse", "William Joines", "Blumhouse Productions", "Sony Pictures Worldwide Acquisitions"],
+  "dateWatched": "2025-04-18",
   "themesKeywords": ["dust storm", "1930s Oklahoma", "psychological unraveling", "sinister presence", "Great Depression setting", "family isolation", "period thriller"]
 },
 {
@@ -2583,11 +2551,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-04-17",
+  "actors": ["John Cho", "Katherine Waterston", "Lukita Maxwell", "David Dastmalchian", "Keith Carradine", "Riki Lindhome", "Greg Hill", "Havana Rose Liu"],
   "directors": ["Chris Weitz"],
   "writers": ["Chris Weitz"],
-  "actors": ["John Cho", "Katherine Waterston", "Lukita Maxwell", "David Dastmalchian", "Keith Carradine", "Riki Lindhome", "Greg Hill", "Havana Rose Liu"],
   "productionCompanies": ["Chris Weitz", "Jason Blum", "Blumhouse Productions", "Sony Pictures"],
+  "dateWatched": "2025-04-17",
   "themesKeywords": ["AI", "smart home gone wrong", "surveillance", "Blumhouse Productions", "Sony Pictures"]
 },
 {
@@ -2598,11 +2566,11 @@
   "genre": ["Action", "War"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-04-13",
+  "actors": ["Tobias Santelmann", "Anders Baasmo", "Heidi Ruud Ellingsen", "Preben Hodneland", "Adam Lundgren", "Jon Ranes", "Sigurd Olav Waastad"],
   "directors": ["Henrik Martin Dahlsbakken"],
   "writers": ["Christian Siebenherz", "Harald Rosenlow-Eeg", "Lars Gudmestad"],
-  "actors": ["Tobias Santelmann", "Anders Baasmo", "Heidi Ruud Ellingsen", "Preben Hodneland", "Adam Lundgren", "Jon Ranes", "Sigurd Olav Waastad"],
   "productionCompanies": ["Henrik Martin Dahlsbakken", "Christian Fredrik Martin", "Nordisk Film", "Film i Väst", "Zentropa Sweden", "SF Studios"],
+  "dateWatched": "2025-04-13",
   "themesKeywords": ["WWII naval", "Norwegian resistance", "Murmansk route", "Arctic survival", "historical war drama"]
 },
 {
@@ -2613,11 +2581,11 @@
   "genre": ["Drama", "Horror"],
   "bearHandsRating": 4,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-04-12",
+  "actors": ["Matt Smith", "Morfydd Clark", "Robert Emms", "Erin Richards", "Sean Gilder", "Roger Barclay", "Arthur Shaw", "Jack James Ryan"],
   "directors": ["Daniel Kokotajlo"],
   "writers": ["Daniel Kokotajlo", "Andrew Michael Hurley"],
-  "actors": ["Matt Smith", "Morfydd Clark", "Robert Emms", "Erin Richards", "Sean Gilder", "Roger Barclay", "Arthur Shaw", "Jack James Ryan"],
   "productionCompanies": ["Tessa Ross", "Juliette Howell", "Emma Duffy", "House Productions", "BFI", "BBC Film"],
+  "dateWatched": "2025-04-12",
   "themesKeywords": ["folk horror", "grief and loss", "rural isolation", "supernatural folklore", "parental trauma", "English countryside", "adapted from novel"]
 },
 {
@@ -2628,11 +2596,11 @@
   "genre": ["Superhero", "Comedy"],
   "bearHandsRating": 6,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-04-11",
+  "actors": ["Ryan Reynolds", "Hugh Jackman", "Emma Corrin", "Matthew Macfadyen", "Morena Baccarin", "Rob Delaney", "Leslie Uggams", "Karan Soni", "Stefan Kapicic", "Brianna Hildebrand", "Shioli Kutsuna"],
   "directors": ["Shawn Levy"],
   "writers": ["Rhett Reese", "Paul Wernick", "Shawn Levy", "Ryan Reynolds"],
-  "actors": ["Ryan Reynolds", "Hugh Jackman", "Emma Corrin", "Matthew Macfadyen", "Morena Baccarin", "Rob Delaney", "Leslie Uggams", "Karan Soni", "Stefan Kapicic", "Brianna Hildebrand", "Shioli Kutsuna"],
   "productionCompanies": ["Kevin Feige", "Shawn Levy", "Ryan Reynolds", "Marvel Studios", "Maximum Effort", "20th Century Studios"],
+  "dateWatched": "2025-04-11",
   "themesKeywords": ["multiverse chaos", "meta humor", "Wolverine return", "Deadpool antics", "Marvel Studio", "MCU crossover", "fourth-wall breaking", "buddy mayhem", "time travel shenanigans", "X-Men legacy"]
 },
 {
@@ -2643,11 +2611,11 @@
   "genre": ["Thriller", "Sci-Fi"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-04-06",
+  "actors": ["Cailee Spaeny", "David Jonsson", "Archie Renaux", "Isabela Merced", "Spike Fearn", "Aileen Wu"],
   "directors": ["Fede Alvarez"],
   "writers": ["Fede alvarez", "Rodo Sayagues"],
-  "actors": ["Cailee Spaeny", "David Jonsson", "Archie Renaux", "Isabela Merced", "Spike Fearn", "Aileen Wu"],
   "productionCompanies": ["Ridley Scott", "Fede Alvarez", "Rodo Sayagues", "Scott Free Productions", "20th Century Studios"],
+  "dateWatched": "2025-04-06",
   "themesKeywords": ["space colonists", "derelict station", "cryostasis escape", "franchise prequel"]
 },
 {
@@ -2658,11 +2626,11 @@
   "genre": ["Drama", "Thriller"],
   "bearHandsRating": 1,
   "hubbyBearRating": 1,
-  "dateWatched": "2025-04-07",
+  "actors": ["Tereza Ramba", "Martha Issova", "Martin Pechlat", "Martin Finger", "Pavla Beretova", "Petr Buchta"],
   "directors": ["Vojtěch Masek"],
   "writers": ["Vojtech Masek", "Jakub Smid"],
-  "actors": ["Tereza Ramba", "Martha Issova", "Martin Pechlat", "Martin Finger", "Pavla Beretova", "Petr Buchta"],
   "productionCompanies": ["Czech Television", "Barletta Productions", "Negativ Film", "Czech Film Fund"],
+  "dateWatched": "2025-04-07",
   "themesKeywords": ["Czech thriller", "family secrets", "rural mystery", "psychological descent"]
 },
 {
@@ -2673,11 +2641,11 @@
   "genre": ["Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-04-05",
+  "actors": ["Brendan Rock", "Jordan Cowan"],
   "directors": ["Indianna Bell", "Josiah Allen"],
   "writers": ["Indianna Bell"],
-  "actors": ["Brendan Rock", "Jordan Cowan"],
   "productionCompanies": ["Indianna Bell", "Josiah Allen", "Causeway Films", "Shudder"],
+  "dateWatched": "2025-04-05",
   "themesKeywords": ["Australian thriller", "stranger at the door", "psychological tension"]
 },
 {
@@ -2688,11 +2656,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 1,
   "hubbyBearRating": 1,
-  "dateWatched": "2025-04-04",
+  "actors": ["Sam Claflin", "Antonia Thomas", "Carell Vincent Rhoden", "Will Davis", "Adelle Leonce", "William Hope", "Steven Cree", "Rosalie Craig", "Peter McDonald", "Frankie Corio"],
   "directors": ["Colm McCarthy"],
   "writers": ["John Hulme"],
-  "actors": ["Sam Claflin", "Antonia Thomas", "Carell Vincent Rhoden", "Will Davis", "Adelle Leonce", "William Hope", "Steven Cree", "Rosalie Craig", "Peter McDonald", "Frankie Corio"],
   "productionCompanies": ["Colm McCarthy", "John Hulme", "StudioCanal", "The Picture Company", "Canal+"],
+  "dateWatched": "2025-04-04",
   "themesKeywords": ["childhood trauma", "urban legend horror", "family in peril", "mythical creature", "intergenerational fear", "PG-13 horror", "bag-snatching entity", "parental dread", "British supernatural thriller", "return of the past"]
 },
 {
@@ -2703,31 +2671,26 @@
   "genre": ["Drama", "Horror", "Mystery", "Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 4,
-  "dateWatched": "2025-04-03",
+  "actors": ["Morfydd Clark", "Jennifer Ehle", "Lily Knight", "Lily Frazer", "Turlough Convery", "Marcus Hutton", "Carl Prekopp"],
   "directors": ["Rose Glass"],
   "writers": ["Rose Glass"],
-  "actors": ["Morfydd Clark", "Jennifer Ehle", "Lily Knight", "Lily Frazer", "Turlough Convery", "Marcus Hutton", "Carl Prekopp"],
   "productionCompanies": ["Rose Glass", "Oliver Kassman", "Escape Plan Productions", "Film4 Productions", "BFI", "A24"],
+  "dateWatched": "2025-04-03",
   "themesKeywords": ["religious obsession", "psychological horror", "divine delusion", "British indie horror"]
 },
 {
   "hasReview": true,
-  "reviews": [
-    {
-    "reviewedBy": "BH",
-    "reviewLink": "https://www.imdb.com/title/tt13652286/"
-    }
-  ],
+  "reviews": [{"reviewedBy":"BH","reviewLink":"https://www.imdb.com/title/tt13652286/"}],
   "title": "Caddo Lake",
   "year": 2024,
   "genre": ["Mystery", "Drama", "Sci-Fi", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-04-04",
+  "actors": ["Dylan O'Brien", "Eliza Scanlen", "Lauren Ambrose", "Eric Lange", "Sam Hennings", "Cynthia Mace", "Drew Powell", "Dale Dickey", "James Healy Jr."],
   "directors": ["Logan George", "Celine Held"],
   "writers": ["Logan George", "Celine Held"],
-  "actors": ["Dylan O'Brien", "Eliza Scanlen", "Lauren Ambrose", "Eric Lange", "Sam Hennings", "Cynthia Mace", "Drew Powell", "Dale Dickey", "James Healy Jr."],
   "productionCompanies": ["M. Night Shyamalan", "Blinding Edge Pictures", "Warner Bros. Pictures"],
+  "dateWatched": "2025-04-04",
   "themesKeywords": ["missing girl", "time travel", "family trauma", "lake mystery", "nonlinear storytelling"]
 },
 {
@@ -2738,11 +2701,11 @@
   "genre": ["Horror", "Drama"],
   "bearHandsRating": 6,
   "hubbyBearRating": 5,
-  "dateWatched": "2025-04-03",
+  "actors": ["Jessica Chastain", "James McAvoy", "Bill Hader", "Isaiah Mustafa", "Jay Ryan", "James Ransone", "Andy Bean", "Bill Skarsgard", "Jaeden Martell", "Sophia Lillis", "Finn Wolfhard", "Jack Dylan Grazer", "Chosen Jacobs", "Wyatt Oleff", "Jeremy Ray Taylor", "Teach Grant", "Xavier Dolan", "Stephen King"],
   "directors": ["Andy Muschietti"],
   "writers": ["Stephen King", "Gary Dauberman"],
-  "actors": ["Jessica Chastain", "James McAvoy", "Bill Hader", "Isaiah Mustafa", "Jay Ryan", "James Ransone", "Andy Bean", "Bill Skarsgard", "Jaeden Martell", "Sophia Lillis", "Finn Wolfhard", "Jack Dylan Grazer", "Chosen Jacobs", "Wyatt Oleff", "Jeremy Ray Taylor", "Teach Grant", "Xavier Dolan", "Stephen King"],
   "productionCompanies": ["Roy Lee", "Dan Lin", "Barbara Muschietti", "New Line Cinema", "Vertigo Entertainment", "Warner Bros. Pictures"],
+  "dateWatched": "2025-04-03",
   "themesKeywords": ["Pennywise", "childhood trauma", "return to hometown", "cosmic horror", "flashbacks", "alien clown"]
 },
 {
@@ -2753,11 +2716,11 @@
   "genre": ["Horror", "Drama"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-04-03",
+  "actors": ["Jaeden Martell", "Sophia Lillis", "Finn Wolfhard", "Jack Dylan Grazer", "Jeremy Ray Taylor", "Chosen Jacobs", "Wyatt Oleff", "Bill Skarsgard", "Nicholas Hamilton", "Jake Sim", "Logan Thompson", "Owen Teague", "Jackson Robert Scott", "Stephen Bogaert", "Megan Charpentier", "Stuart Hughes", "Molly Atkinson"],
   "directors": ["Andy Muschietti"],
   "writers": ["Chase Palmer", "Cary Joji Fukunaga", "Gary Dauberman", "Stephen King"],
-  "actors": ["Jaeden Martell", "Sophia Lillis", "Finn Wolfhard", "Jack Dylan Grazer", "Jeremy Ray Taylor", "Chosen Jacobs", "Wyatt Oleff", "Bill Skarsgard", "Nicholas Hamilton", "Jake Sim", "Logan Thompson", "Owen Teague", "Jackson Robert Scott", "Stephen Bogaert", "Megan Charpentier", "Stuart Hughes", "Molly Atkinson"],
   "productionCompanies": ["Roy Lee", "Dan Lin", "Barbara Muschietti", "New Line Cinema", "Vertigo Entertainment", "Warner Bros. Pictures"],
+  "dateWatched": "2025-04-03",
   "themesKeywords": ["Pennywise", "childhood trauma", "misfits", "fear manifestation", "missing children", "Maine"]
 },
 {
@@ -2768,11 +2731,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 7,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-04-02",
+  "actors": ["Ben Caplan", "Jonathan French", "Leila Sykes", "Inma Pavon", "Conor Dwane", "Siobhan Burton", "Sam White", "Charlie"],
   "directors": ["Damian Mc Carthy"],
   "writers": ["Damian Mc Carthy"],
-  "actors": ["Ben Caplan", "Jonathan French", "Leila Sykes", "Inma Pavon", "Conor Dwane", "Siobhan Burton", "Sam White", "Charlie"],
   "productionCompanies": ["Damian Mc Carthy", "Hyde Park Entertainment", "Shudder"],
+  "dateWatched": "2025-04-02",
   "themesKeywords": ["remote isolation", "secluded island", "creepy doll", "memory loss", "housebound", "chained harness", "babysitting", "Shudder"]
 },
 {
@@ -2783,11 +2746,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-04-01",
+  "actors": ["Logan Marshall-Green", "Tammy Blanchard", "Emayatzy Corinealdi", "Michiel Huisman", "John Carroll Lynch", "Lindsay Burdge", "Mike Doyle", "Jay Larson", "Marieh Delfino", "Michelle Krusiec", "Jordi Vilasuso", "Toby Huss", "Karl Yune"],
   "directors": ["Karyn Kusama"],
   "writers": ["Phil Hay", "Matt Manfredi"],
-  "actors": ["Logan Marshall-Green", "Tammy Blanchard", "Emayatzy Corinealdi", "Michiel Huisman", "John Carroll Lynch", "Lindsay Burdge", "Mike Doyle", "Jay Larson", "Marieh Delfino", "Michelle Krusiec", "Jordi Vilasuso", "Toby Huss", "Karl Yune"],
   "productionCompanies": ["Gamechanger Films", "XYZ Films", "Leisure Suit Media", "Petrol Pictures"],
+  "dateWatched": "2025-04-01",
   "themesKeywords": ["cult", "grief", "dinner party tension", "psychological unraveling", "slow burn suspense"]
 },
 {
@@ -2798,11 +2761,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-03-31",
+  "actors": ["Carolyn Bracken", "Gwilym Lee", "Steve Wall", "Tadhg Murphy", "Caroline Menton", "Jonathan French", "Joe Rooney", "Shane Whisker", "Joshua Campbell", "Austin Lawlor", "Peter McCarthy", "Fiach McHugh", "Patrick Mullins", "Jim O'Donnell", "Inma Pavon", "Leticia Lopez Ramos", "Chris Mudrack", "Eileen McCarthy"],
   "directors": ["Damian Mc Carthy"],
   "writers": ["Damian Mc Carthy"],
-  "actors": ["Carolyn Bracken", "Gwilym Lee", "Steve Wall", "Tadhg Murphy", "Caroline Menton", "Jonathan French", "Joe Rooney", "Shane Whisker", "Joshua Campbell", "Austin Lawlor", "Peter McCarthy", "Fiach McHugh", "Patrick Mullins", "Jim O'Donnell", "Inma Pavon", "Leticia Lopez Ramos", "Chris Mudrack", "Eileen McCarthy"],
   "productionCompanies": ["Keeper Pictures", "Nowhere", "Shudder"],
+  "dateWatched": "2025-03-31",
   "themesKeywords": ["golem", "psychic medium", "blind", "murder mystery", "Irish horror", "supernatural revenge", "Jewish folklore"]
 },
 {
@@ -2813,11 +2776,11 @@
   "genre": ["Drama", "Horror", "Mystery", "Thriller"],
   "bearHandsRating": 5,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-03-30",
+  "actors": ["Zoe Saldana", "Patrick J. Adams", "Carole Bouquet", "Jason Isaacs", "Christina Cole", "Olivier Rabourdin", "François Civil", "Rosemarie La Vaullee", "Eva Lutz", "Wojciech Pszoniak", "Hiro Uchiyama", "Joseph Malerba", "Stany Coppet", "Stefano Cassetti", "Victoire Belezy", "Cyril Casmeze", "Stephane Boucher", "Franck Vincent"],
   "directors": ["Agnieszka Holland"],
   "writers": ["Scott Abbott", "James Wong"],
-  "actors": ["Zoe Saldana", "Patrick J. Adams", "Carole Bouquet", "Jason Isaacs", "Christina Cole", "Olivier Rabourdin", "François Civil", "Rosemarie La Vaullee", "Eva Lutz", "Wojciech Pszoniak", "Hiro Uchiyama", "Joseph Malerba", "Stany Coppet", "Stefano Cassetti", "Victoire Belezy", "Cyril Casmeze", "Stephane Boucher", "Franck Vincent"],
   "productionCompanies": ["Joshua D. Maurer", "David Stern", "Alloy Entertainment", "City Entertainment", "NBCUniversal Television"],
+  "dateWatched": "2025-03-30",
   "themesKeywords": ["Satanic cult", "pregnancy horror", "betrayal", "Paris setting", "modern remake", "occult manipulation"]
 },
 {
@@ -2828,11 +2791,11 @@
   "genre": ["Horror", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-03-29",
+  "actors": ["Julia Garner", "Dianne Wiest", "Kevin McNally", "Jim Sturgess", "Marli Siu", "Rosy McEwen", "Andrew Buchan", "Anton Blake", "Raphael Sowole", "Tina Gray", "Patrick Lyster", "Rachel Atkins", "Andre Lillis", "Simon Adkins", "Lukas McFarlane", "Dylan Baldwin", "Sean Browne", "David Bardsley"],
   "directors": ["Natalie Erika James"],
   "writers": ["Natalie Erika James", "Christian White", "Skylar James"],
-  "actors": ["Julia Garner", "Dianne Wiest", "Kevin McNally", "Jim Sturgess", "Marli Siu", "Rosy McEwen", "Andrew Buchan", "Anton Blake", "Raphael Sowole", "Tina Gray", "Patrick Lyster", "Rachel Atkins", "Andre Lillis", "Simon Adkins", "Lukas McFarlane", "Dylan Baldwin", "Sean Browne", "David Bardsley"],
   "productionCompanies": ["John Krasinski", "Michael Bay", "Andrew Form", "Brad Fuller", "Platinum Dunes", "Paramount Pictures"],
+  "dateWatched": "2025-03-29",
   "themesKeywords": ["prequel", "Rosemary's Baby", "Satanic cult", "Broadway", "occult manipulation", "dancer", "The Dakota", "New York City", "Manhattan"]
 },
 {
@@ -2843,11 +2806,11 @@
   "genre": ["Drama", "Horror", "Thriller"],
   "bearHandsRating": 6,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-03-28",
+  "actors": ["Mia Farrow", "John Cassavetes", "Ruth Gordon", "Sidney Blackmer", "Maurice Evans", "Ralph Bellamy", "Victoria Vetri", "Patsy Kelly", "Elisha Cook Jr.", "Emmaline Henry", "Charles Grodin", "Hanna Landy", "Phil Leeds", "D'Urville Martin", "Hope Summers", "Marianne Gordon", "Wende Wagner", "Toby Adler"],
   "directors": ["Roman Polanski"],
   "writers": ["Ira Levin", "Roman Polanski"],
-  "actors": ["Mia Farrow", "John Cassavetes", "Ruth Gordon", "Sidney Blackmer", "Maurice Evans", "Ralph Bellamy", "Victoria Vetri", "Patsy Kelly", "Elisha Cook Jr.", "Emmaline Henry", "Charles Grodin", "Hanna Landy", "Phil Leeds", "D'Urville Martin", "Hope Summers", "Marianne Gordon", "Wende Wagner", "Toby Adler"],
   "productionCompanies": ["William Castle", "Paramount Pictures"],
+  "dateWatched": "2025-03-28",
   "themesKeywords": ["Satanic cult", "pregnancy horror", "urban paranoia", "occult manipulation", "New York City", "1960s", "gaslighting", "The Dakota", "cult classic"]
 },
 {
@@ -2858,11 +2821,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 6,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-03-23",
+  "actors": ["Hunter Schafer", "Dan Stevens", "Jessica Henwick", "Marton Csokas", "Jan Bluthardt", "Mila Lieu", "Greta Fernandez", "Proschat Madani", "Astrid Berges-Frisbey", "Konrad Singer", "Kalin Morrow", "Johannes Benecke", "Veronika Bachfischer", "Joshua Hupfauer", "Philipp Arnold", "Conny Brandt", "Christoph Cordes", "Massimiliano Monticciollo"],
   "directors": ["Tilman Singer"],
   "writers": ["Tilman Singer"],
-  "actors": ["Hunter Schafer", "Dan Stevens", "Jessica Henwick", "Marton Csokas", "Jan Bluthardt", "Mila Lieu", "Greta Fernandez", "Proschat Madani", "Astrid Berges-Frisbey", "Konrad Singer", "Kalin Morrow", "Johannes Benecke", "Veronika Bachfischer", "Joshua Hupfauer", "Philipp Arnold", "Conny Brandt", "Christoph Cordes", "Massimiliano Monticciollo"],
   "productionCompanies": ["Tilman Singer", "Wayne Godfrey", "Neon", "Spacemaker Productions", "Futur3 Film", "Film- und Medienstiftung NRW"],
+  "dateWatched": "2025-03-23",
   "themesKeywords": ["resort", "mute sibling", "German Alps", "body horror", "selective breeding", "bird people", "surreal visions", "eugenics"]
 },
 {
@@ -2873,11 +2836,11 @@
   "genre": ["Horror", "Mystery", "Thriller", "Psychological Horror"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-03-22",
+  "actors": ["Maika Monroe", "Nicolas Cage", "Blair Underwood", "Alicia Witt", "Michelle Choi-Lee", "Dakota Daulby", "Lauren Acala", "Kiernan Shipka", "Maila Hosie", "Jason William Day", "Lisa Chandler", "Ava Kelders", "Rryla McIntosh", "Carmel Amit", "Shafin Karim", "Trey Helten", "Daniel Bacon", "Vanessa Walsh"],
   "directors": ["Osgood Perkins"],
   "writers": ["Osgood Perkins"],
-  "actors": ["Maika Monroe", "Nicolas Cage", "Blair Underwood", "Alicia Witt", "Michelle Choi-Lee", "Dakota Daulby", "Lauren Acala", "Kiernan Shipka", "Maila Hosie", "Jason William Day", "Lisa Chandler", "Ava Kelders", "Rryla McIntosh", "Carmel Amit", "Shafin Karim", "Trey Helten", "Daniel Bacon", "Vanessa Walsh"],
   "productionCompanies": ["Nicolas Cage", "Dan Kagan", "Brian Kavanaugh-Jones", "Fred Berger", "Neon", "Saturn Films", "Oddfellows Entertainment", "Spacemaker Productions"],
+  "dateWatched": "2025-03-22",
   "themesKeywords": ["serial killer", "occult clues", "FBI investigation", "psychic visions", "retro aesthetic", "parental trauma", "creepy local"]
 },
 {
@@ -2888,11 +2851,11 @@
   "genre": ["Horror"],
   "bearHandsRating": 8,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-03-21",
+  "actors": ["Gina Philips", "Justin Long", "Jonathan Breck", "Patricia Belcher", "Brandon Smith", "Eileen Brennan", "Peggy Sheffield", "Jeffrey William Evans", "Patrick Cherry", "Jon Beshara", "Avis-Marie Barnes", "Steve Raulerson", "Tom Tarantini", "William Haze", "Kim Kahana", "Chris Shepardson", "Noel Maree", "Tim Phoenix"],
   "directors": ["Victor Salva"],
   "writers": ["Victor Salva"],
-  "actors": ["Gina Philips", "Justin Long", "Jonathan Breck", "Patricia Belcher", "Brandon Smith", "Eileen Brennan", "Peggy Sheffield", "Jeffrey William Evans", "Patrick Cherry", "Jon Beshara", "Avis-Marie Barnes", "Steve Raulerson", "Tom Tarantini", "William Haze", "Kim Kahana", "Chris Shepardson", "Noel Maree", "Tim Phoenix"],
   "productionCompanies": ["Francis Ford Coppola", "Tom Luse", "American Zoetrope", "Myriad Pictures", "United Artists"],
+  "dateWatched": "2025-03-21",
   "themesKeywords": ["flesh-eating creature", "road trip", "abandoned church", "ritualistic killing", "creature feature", "monster movie"]
 },
 {
@@ -2903,11 +2866,11 @@
   "genre": ["Action", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-03-14",
+  "actors": ["Keanu Reeves", "Sandra Bullock", "Dennis Hopper", "Joe Morton", "Jeff Daniels", "Alan Ruck", "Glenn Plummer", "Richard Lineback", "Beth Grant", "Hawthorne James", "Carlos Carrasco", "David Kriegel", "Natsuko Ohama", "Daniel Villarreal", "Simone Gad", "Loretta Jean", "Sherri Villanueva", "Margaret Medina"],
   "directors": ["Jan de Bont"],
   "writers": ["Graham Yost"],
-  "actors": ["Keanu Reeves", "Sandra Bullock", "Dennis Hopper", "Joe Morton", "Jeff Daniels", "Alan Ruck", "Glenn Plummer", "Richard Lineback", "Beth Grant", "Hawthorne James", "Carlos Carrasco", "David Kriegel", "Natsuko Ohama", "Daniel Villarreal", "Simone Gad", "Loretta Jean", "Sherri Villanueva", "Margaret Medina"],
   "productionCompanies": ["Mark Gordon", "Steve Perry", "The Mark Gordon Company", "20th Century Fox"],
+  "dateWatched": "2025-03-14",
   "themesKeywords": ["bomb on bus", "high-speed suspense", "hostage crisis", "SWAT team", "transport thriller"]
 },
 {
@@ -2918,11 +2881,11 @@
   "genre": ["Comedy", "Fantasy", "LGBT"],
   "bearHandsRating": 9,
   "hubbyBearRating": 8,
-  "dateWatched": "2025-03-08",
+  "actors": ["Julio Torres", "Tilda Swinton", "RZA", "Isabella Rossellini", "Catalina Saavedra", "James Scully", "Laith Nakli", "Spike Einbinder", "Logan J. Alarcon-Poucel", "Greta Lee", "Larry Owens", "Glo Tavarez", "Kelly McCormack", "Ronald Peet", "Greta Titelman", "Shakina Nayfack", "Theo Maltz"],
   "directors": ["Julio Torres"],
   "writers": ["Julio Torres"],
-  "actors": ["Julio Torres", "Tilda Swinton", "RZA", "Isabella Rossellini", "Catalina Saavedra", "James Scully", "Laith Nakli", "Spike Einbinder", "Logan J. Alarcon-Poucel", "Greta Lee", "Larry Owens", "Glo Tavarez", "Kelly McCormack", "Ronald Peet", "Greta Titelman", "Shakina Nayfack", "Theo Maltz"],
   "productionCompanies": ["Julio Torres", "Emma Stone", "Dave McCary", "Ali Herting", "Fruit Tree", "A24"],
+  "dateWatched": "2025-03-08",
   "themesKeywords": ["immigration bureaucracy", "surreal comedy", "toy design", "art world satire", "visa struggle", "FileMaker obsession", "cryogenics", "Latinx identity"]
 },
 {
@@ -2933,11 +2896,11 @@
   "genre": ["Comedy", "Family"],
   "bearHandsRating": 10,
   "hubbyBearRating": 10,
-  "dateWatched": "2025-03-07",
+  "actors": ["Robin Williams", "Sally Field", "Pierce Brosnan", "Harvey Fierstein", "Lisa Jakub", "Matthew Lawrence", "Mara Wilson", "Robert Prosky", "Anne Haney", "Scott Capurro", "Sydney Walker", "Joe Bellan", "Martin Mull", "Karen Kahn", "Eva Gholson", "James Cunningham", "Terence McGovern"],
   "directors": ["Chris Columbus"],
   "writers": ["Anne Fine", "Randi Mayem Singer", "Leslie Dixon"],
-  "actors": ["Robin Williams", "Sally Field", "Pierce Brosnan", "Harvey Fierstein", "Lisa Jakub", "Matthew Lawrence", "Mara Wilson", "Robert Prosky", "Anne Haney", "Scott Capurro", "Sydney Walker", "Joe Bellan", "Martin Mull", "Karen Kahn", "Eva Gholson", "James Cunningham", "Terence McGovern"],
   "productionCompanies": ["Robin Williams", "Marsha Garces Williams", "Mark Radcliffe", "Blue Wolf Productions", "20th Century Fox"],
+  "dateWatched": "2025-03-07",
   "themesKeywords": ["divorce", "custody battle", "disguise", "British nanny persona", "gender bending", "identity comedy", "cross dressing", "drag queen adjacent"]
 },
 {
@@ -2948,11 +2911,11 @@
   "genre": ["Action", "Drama", "Post-Apocalyptic"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-03-02",
+  "actors": ["Owen Teague", "Freya Allan", "Kevin Durand", "Peter Macon", "William H. Macy", "Eka Darville", "Travis Jeffery", "Lydia Peckham", "Neil Sandilands", "Ras-Samuel Lightning", "Sara Wiseman", "Kaden Hartcher", "Andy McPhee", "Karin Konoval", "Dichen Lachman", "Virginie Laverdure"],
   "directors": ["Wes Ball"],
   "writers": ["Josh Friedman", "Rick Jaffa", "Amanda Silver"],
-  "actors": ["Owen Teague", "Freya Allan", "Kevin Durand", "Peter Macon", "William H. Macy", "Eka Darville", "Travis Jeffery", "Lydia Peckham", "Neil Sandilands", "Ras-Samuel Lightning", "Sara Wiseman", "Kaden Hartcher", "Andy McPhee", "Karin Konoval", "Dichen Lachman", "Virginie Laverdure"],
   "productionCompanies": ["Wes Ball", "Rick Jaffa", "Amanda Silver", "Joe Hartwick Jr.", "Jason Reed", "20th Century Studios"],
+  "dateWatched": "2025-03-02",
   "themesKeywords": ["post-apocalypse", "ape society", "legacy of Caesar", "enslavement", "human extinction", "evolution", "forest reclamation", "coming-of-age"]
 },
 {
@@ -2963,11 +2926,11 @@
   "genre": ["Mystery", "Sci-Fi", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 9,
-  "dateWatched": "2025-03-01",
+  "actors": ["Emily Baldoni", "Maury Sterling", "Nicholas Brendon", "Elizabeth Gracen", "Lorene Scafaria", "Hugo Armstrong", "Alex Manugian", "Lauren Maher", "Aqueela Zoll", "John Glover"],
   "directors": ["James Ward Byrkit"],
   "writers": ["James Ward Byrkit"],
-  "actors": ["Emily Baldoni", "Maury Sterling", "Nicholas Brendon", "Elizabeth Gracen", "Lorene Scafaria", "Hugo Armstrong", "Alex Manugian", "Lauren Maher", "Aqueela Zoll", "John Glover"],
   "productionCompanies": ["Bellanova Films", "Ugly Duckling Films"],
+  "dateWatched": "2025-03-01",
   "themesKeywords": ["parallel realities", "comet event", "dinner party unraveling", "quantum realm", "identity confusion", "low-budget", "Schrodinger's box", "single location"]
 },
 {
@@ -2978,11 +2941,11 @@
   "genre": ["Horror", "Mystery", "Thriller"],
   "bearHandsRating": 7,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-02-23",
+  "actors": ["Linda Cardellini", "Raymond Cruz", "Patricia Velasquez", "Marisol Ramirez", "Sean Patrick Thomas", "Tony Amendola", "Jaynee-Lynne Kinchen", "Roman Christou", "Irene Keng", "Oliver Alexander", "Aiden Lewandowski", "Madeleine McGraw", "John Marshall Jones", "Andrew Tinpo Lee", "Emily Goss"],
   "directors": ["Michael Chaves"],
   "writers": ["Mikki Daughtry", "Tobias Iaconis"],
-  "actors": ["Linda Cardellini", "Raymond Cruz", "Patricia Velasquez", "Marisol Ramirez", "Sean Patrick Thomas", "Tony Amendola", "Jaynee-Lynne Kinchen", "Roman Christou", "Irene Keng", "Oliver Alexander", "Aiden Lewandowski", "Madeleine McGraw", "John Marshall Jones", "Andrew Tinpo Lee", "Emily Goss"],
   "productionCompanies": ["James Wan", "Gary Dauberman", "Emile Gladstone", "Atomic Monster", "New Line Cinema", "Warner Bros. Pictures"],
+  "dateWatched": "2025-02-23",
   "themesKeywords": ["Latin American folklore", "Mexican legend", "social worker", "widow", "cursed spirit", "child protective services", "Catholic exorcism", "James Wan", "Atomic Monster", "Conjuring universe"]
 },
 {
@@ -2993,11 +2956,11 @@
   "genre": ["Action", "Adventure", "Comedy", "Crime", "Mystery", "Thriller"],
   "bearHandsRating": 8,
   "hubbyBearRating": 7,
-  "dateWatched": "2025-02-22",
+  "actors": ["Jesse Eisenberg", "Mark Ruffalo", "Woody Harrelson", "Dave Franco", "Daniel Radcliffe", "Lizzy Caplan", "Jay Chou", "Sanaa Lathan", "Michael Caine", "Morgan Freeman", "David Warshofsky", "Tsai Chin", "Henry Lloyd-Hughes", "Richard Laing", "Alison Lintott", "Justine Wachsberger", "Catherine Shu", "Ben Lamb"],
   "directors": ["Jon M. Chu"],
   "writers": ["Ed Solomon"],
-  "actors": ["Jesse Eisenberg", "Mark Ruffalo", "Woody Harrelson", "Dave Franco", "Daniel Radcliffe", "Lizzy Caplan", "Jay Chou", "Sanaa Lathan", "Michael Caine", "Morgan Freeman", "David Warshofsky", "Tsai Chin", "Henry Lloyd-Hughes", "Richard Laing", "Alison Lintott", "Justine Wachsberger", "Catherine Shu", "Ben Lamb"],
   "productionCompanies": ["Alex Kurtzman", "Bobby Cohen", "Roberto Orci", "Secret Hideout", "Summit Entertainment", "K/O Paper Products", "Lionsgate"],
+  "dateWatched": "2025-02-22",
   "themesKeywords": ["illusionists", "heist", "revenge plot", "tech sabotage", "twin twist", "global stage magic", "FBI infiltration"]
 },
 {
@@ -3008,11 +2971,11 @@
   "genre": ["Crime", "Mystery", "Thriller"],
   "bearHandsRating": 9,
   "hubbyBearRating": 6,
-  "dateWatched": "2025-04-01",
+  "actors": ["Jesse Eisenberg", "Mark Ruffalo", "Woody Harrelson", "Isla Fisher", "Dave Franco", "Melanie Laurent", "Morgan Freeman", "Michael Caine", "Michael Kelly", "Common", "Jose Garcia", "Jessica Lindsey", "Caitriona Balfe", "Laura Cayouette", "Douglas M. Griffin", "Adam Shapiro"],
   "directors": ["Louis Leterrier"],
   "writers": ["Ed Solomon", "Boaz Yakin", "Edward Ricourt"],
-  "actors": ["Jesse Eisenberg", "Mark Ruffalo", "Woody Harrelson", "Isla Fisher", "Dave Franco", "Melanie Laurent", "Morgan Freeman", "Michael Caine", "Michael Kelly", "Common", "Jose Garcia", "Jessica Lindsey", "Caitriona Balfe", "Laura Cayouette", "Douglas M. Griffin", "Adam Shapiro"],
   "productionCompanies": ["Alex Kurtzman", "Bobby Cohen", "Roberto Orci", "Summit Entertainment", "K/O Paper Products", "Lionsgate"],
+  "dateWatched": "2025-04-01",
   "themesKeywords": ["illusionists", "heist", "sleight of hand", "FBI pursuit", "magic show", "Robin Hood spectacle"]
 },
 {
@@ -3023,11 +2986,11 @@
   "genre": ["Horror", "Slasher"],
   "bearHandsRating": 2,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-04-03",
+  "actors": ["Madelaine Petsch", "Froy Gutierrez", "Gabriel Basso", "Ema Horvath", "Ella Bruccoleri", "Richard Brake", "Pedro Leandro", "Rachel Shenton", "Ben Cartwright", "India Fowler", "Brooke Lena Johnson", "Miles Yekinni"],
   "directors": ["Renny Harlin"],
   "writers": ["Alan R. Cohen", "Alan Freedland", "Bryan Bertino"],
-  "actors": ["Madelaine Petsch", "Froy Gutierrez", "Gabriel Basso", "Ema Horvath", "Ella Bruccoleri", "Richard Brake", "Pedro Leandro", "Rachel Shenton", "Ben Cartwright", "India Fowler", "Brooke Lena Johnson", "Miles Yekinni"],
   "productionCompanies": ["Courtney Solomon", "Mark Canton", "Renny Harlin", "Lionsgate", "Foresight Unlimited", "Fifth Season"],
+  "dateWatched": "2025-04-03",
   "themesKeywords": ["masked killers", "home invasion", "cabin in the woods", "reboot"]
 },
 {
@@ -3038,11 +3001,11 @@
   "genre": ["Horror", "Thriller", "Mystery"],
   "bearHandsRating": 3,
   "hubbyBearRating": 3,
-  "dateWatched": "2025-04-02",
+  "actors": ["Liv Tyler", "Scott Speedman", "Gemma Ward", "Kip Weeks", "Laura Margolis", "Glenn Howerton", "Alex Fisher", "Peter Clayton-Luce", "Nick Barghini", "Shawn McClellan", "Jordan Orr"],
   "directors": ["Bryan Bertino"],
   "writers": ["Bryan Bertino"],
-  "actors": ["Liv Tyler", "Scott Speedman", "Gemma Ward", "Kip Weeks", "Laura Margolis", "Glenn Howerton", "Alex Fisher", "Peter Clayton-Luce", "Nick Barghini", "Shawn McClellan", "Jordan Orr"],
   "productionCompanies": ["Doug Davison", "Roy Lee", "Nathan Kahane", "Vertigo Entertainment", "Rogue Pictures", "Intrepid Pictures", "Universal Pictures"],
+  "dateWatched": "2025-04-02",
   "themesKeywords": ["home invasion", "masked killers", "cabin in the woods", "psychological torment"]
 }
 ]
