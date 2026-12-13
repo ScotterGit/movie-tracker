@@ -2,23 +2,6 @@
 {
   "hasReview": false,
   "reviewLink": null,
-  "title": "Breeder",
-  "year": 2026,
-  "genre": ["Horror", "Thriller"],
-  "bearHandsRating": 9,
-  "hubbyBearRating": 9,
-  "actors": ["Daniel Doheny", "Dot-Marie Jones", "Maddie Phillips", "Tanaya Beatty", "Lillian Doucet-Roche", "Isla Spencer", "Paige McGarvin", "John Murphy", "Rochelle Greenwood", "Carmen Moore"],
-  "directors": ["Alex Goyette"],
-  "writers": ["Alex Goyette"],
-  "producers": ["Chris Wilkinson", "Byron Austen Ashley", "K. Asher Levin", "Brian Mitchell", "Ian Start"],
-  "productionCompanies": ["Rabbits Black", "Hadron Films", "Mitchell & Start Films", "Four J Films"],
-  "posterPath": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-  "dateWatched": "2026-11-29",
-  "themesKeywords": ["sperm", "rape", "infertility", "held captive", "trapped in a house", "eugenics", "dog breeding"]
-},
-{
-  "hasReview": false,
-  "reviewLink": null,
   "title": "After the Hunt",
   "year": 2025,
   "genre": ["Drama"],
@@ -100,6 +83,23 @@
   "posterPath": "/mDHNIYBN4DEBKgHgbOjoSMGrpcW.jpg",
   "dateWatched": "2026-12-01",
   "themesKeywords": ["no resolution", "maid", "pretend psychic", "class issues", "socioeconomic status", "ignorant white people"]
+},
+{
+  "hasReview": false,
+  "reviewLink": null,
+  "title": "Breeder",
+  "year": 2026,
+  "genre": ["Horror", "Thriller"],
+  "bearHandsRating": 9,
+  "hubbyBearRating": 9,
+  "actors": ["Daniel Doheny", "Dot-Marie Jones", "Maddie Phillips", "Tanaya Beatty", "Lillian Doucet-Roche", "Isla Spencer", "Paige McGarvin", "John Murphy", "Rochelle Greenwood", "Carmen Moore"],
+  "directors": ["Alex Goyette"],
+  "writers": ["Alex Goyette"],
+  "producers": ["Chris Wilkinson", "Byron Austen Ashley", "K. Asher Levin", "Brian Mitchell", "Ian Start"],
+  "productionCompanies": ["Rabbits Black", "Hadron Films", "Mitchell & Start Films", "Four J Films"],
+  "posterPath": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+  "dateWatched": "2026-11-29",
+  "themesKeywords": ["sperm", "rape", "infertility", "held captive", "trapped in a house", "eugenics", "dog breeding"]
 },
 {
   "hasReview": false,
